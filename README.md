@@ -34,11 +34,6 @@ Gemini, aucun serveur.
 | `BATCH_SIZE` | `6` | plantes traitées par exécution |
 | `MODELS` | `gemini-4-hydrogen,gemini-3.8-flash` | rotation des modèles gratuits |
 | `SLEEP_SECONDS` | `6` | pause entre deux appels API |
-| `MAX_ATTEMPTS` | `5` | tentatives par plante |
-
-Avant chaque exécution, un ping léger teste chaque modèle (surcharge ou quota épuisé) :
-seuls les modèles en feu vert travaillent, et l'exécution s'arrête proprement si tous
-sont en feu rouge — reprise au prochain cycle, sans gaspillage.
 
 Le rythme dépend des quotas quotidiens gratuits : si tous les quotas du jour sont
 épuisés, l'exécution s'arrête proprement et reprend à la prochaine. À 6 par heure,

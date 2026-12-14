@@ -1,0 +1,112 @@
+{
+ "done": [
+  {
+   "slug": "parisette",
+   "name": "Parisette"
+  },
+  {
+   "slug": "jusquiame",
+   "name": "Jusquiame Noire"
+  },
+  {
+   "slug": "ipeca",
+   "name": "Ipéca"
+  },
+  {
+   "slug": "curare",
+   "name": "Curare"
+  },
+  {
+   "slug": "saule",
+   "name": "Saule blanc"
+  },
+  {
+   "slug": "if",
+   "name": "If commun"
+  },
+  {
+   "slug": "muguet",
+   "name": "Muguet"
+  },
+  {
+   "slug": "fraxinelle",
+   "name": "Fraxinelle"
+  },
+  {
+   "slug": "celeri",
+   "name": "Céleri"
+  },
+  {
+   "slug": "pavot-somnifere",
+   "name": "Pavot somnifère"
+  },
+  {
+   "slug": "abrus",
+   "name": "Abrus (Jéquirity)"
+  },
+  {
+   "slug": "aconit-napel",
+   "name": "Aconit napel"
+  },
+  {
+   "slug": "aristoloche",
+   "name": "Aristoloche clématite"
+  },
+  {
+   "slug": "belladone",
+   "name": "Belladone"
+  },
+  {
+   "slug": "feve",
+   "name": "Fève de Calabar"
+  },
+  {
+   "slug": "cigue3",
+   "name": "Grande ciguë"
+  },
+  {
+   "slug": "quinquina",
+   "name": "Quinquina"
+  },
+  {
+   "slug": "colchique",
+   "name": "Colchique dautomne"
+  },
+  {
+   "slug": "digitale-pourpre",
+   "name": "Digitale pourprée"
+  },
+  {
+   "slug": "stramoine",
+   "name": "Datura stramoine"
+  },
+  {
+   "slug": "seigle",
+   "name": "Ergot du seigle"
+  },
+  {
+   "slug": "armoise-annuelle",
+   "name": "Armoise"
+  },
+  {
+   "slug": "pervenche",
+   "name": "Pervenche"
+  },
+  {
+   "slug": "ephedra",
+   "name": "Éphédra (Ma Huang)"
+  },
+  {
+   "slug": "antennaire",
+   "name": "Antennaire dioïque",
+   "date": "2026-12-14",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "arum-italie",
+   "name": "Arum d'Italie",
+   "date": "2026-12-14",
+   "model": "gemini-3.8-flash"
+  }
+ ]
+}

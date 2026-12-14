@@ -14,6 +14,8 @@ from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PLANTS_FILE = os.path.join(ROOT, "plants.json")
 PROGRESS_FILE = os.path.join(ROOT, "progress.json")
+MANUAL_FILE = os.path.join(ROOT, "manual-done.json")
+PROGRESS_DIR = os.path.join(ROOT, "progress")
 EXAMPLES_DIR = os.path.join(ROOT, "examples")
 STORYBOARDS_DIR = os.path.join(ROOT, "storyboards")
 
@@ -40,9 +42,9 @@ def load_json(path, default):
 
 
 def pending_plants():
+    import progress as progress_view
     plants = load_json(PLANTS_FILE, [])
-    progress = load_json(PROGRESS_FILE, {})
-    done = {d["slug"] for d in progress.get("done", [])}
+    done = {d["slug"] for d in progress_view.collect_done()}
     todo = [
         p for p in plants
         if p["slug"] not in done
@@ -287,15 +289,16 @@ def main():
             continue
         path = os.path.join(STORYBOARDS_DIR, plant["slug"] + ".xlsx")
         write_xlsx(plant, story, path)
-        progress = load_json(PROGRESS_FILE, {"done": []})
-        progress.setdefault("done", []).append({
-            "slug": plant["slug"],
-            "name": plant["name"],
-            "date": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
-            "model": used_model,
-        })
-        with open(PROGRESS_FILE, "w", encoding="utf-8") as f:
-            json.dump(progress, f, ensure_ascii=False, indent=1)
+        os.makedirs(PROGRESS_DIR, exist_ok=True)
+        with open(os.path.join(PROGRESS_DIR, plant["slug"] + ".json"), "w", encoding="utf-8") as f:
+            json.dump({
+                "slug": plant["slug"],
+                "name": plant["name"],
+                "date": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+                "model": used_model,
+            }, f, ensure_ascii=False, indent=1)
+        import progress as progress_view
+        progress_view.rebuild()
         produced.append(plant["slug"])
         log(f"[{plant['slug']}] OK ({used_model})")
         time.sleep(sleep_seconds)

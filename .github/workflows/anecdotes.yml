@@ -24,6 +24,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Synchroniser avec la dernière version
+        run: git pull --rebase origin main || true
+
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -42,11 +45,16 @@ jobs:
         run: |
           git config user.name "anecdotes-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add storyboards progress.json
+          git add storyboards progress.json progress
           if git diff --cached --quiet; then
             echo "Aucun nouveau storyboard."
-          else
-            git commit -m "storyboards: lot du $(date -u '+%Y-%m-%d %H:%M') UTC"
-            git pull --rebase origin main
-            git push
+            exit 0
           fi
+          git commit -m "storyboards: lot du $(date -u '+%Y-%m-%d %H:%M') UTC"
+          git pull --rebase -X theirs origin main || { git rebase --abort; git rebase -X theirs origin/main; }
+          python generator/progress.py
+          git add progress.json
+          if ! git diff --cached --quiet; then
+            git commit -m "progress: synchronisation du registre"
+          fi
+          git push

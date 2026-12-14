@@ -1,4 +1,7 @@
 {
+ "total": 805,
+ "fait": 26,
+ "reste": 779,
  "done": [
   {
    "slug": "parisette",
@@ -108,6 +111,5 @@
    "date": "2026-12-14",
    "model": "gemini-3.8-flash"
   }
- ],
- "note": "Storyboards deja produit avant le bot (feuilles du classeur source). 'ephedra' = 'Éphédra (Ma Huang)' par déduction ; OLD Quinine = ancienne version de Quinquina (deja compte)."
+ ]
 }
