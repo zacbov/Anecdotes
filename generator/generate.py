@@ -92,12 +92,12 @@ Réponds UNIQUEMENT avec ce JSON, sans texte autour :
 {{"titre_video": "<titre accrocheur, phrase complète, pas le nom de la plante>", "rows": [{{"no": 1, "timecode": "00:00-01:15", "section": "INTRO – ...", "type": "VISUEL", "contenu": "...", "idee": ""}}, ...], "annexe": [{{"label": "...", "description": "...", "ou": "Où la trouver : ..."}}]}}"""
 
 
-def call_gemini(model, prompt, api_key, timeout=300):
+def call_gemini(model, prompt, api_key, timeout=480, max_output_tokens=65536):
     body = {
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
         "generationConfig": {
             "temperature": 0.85,
-            "maxOutputTokens": 65536,
+            "maxOutputTokens": max_output_tokens,
             "responseMimeType": "application/json",
         },
     }
@@ -115,6 +115,14 @@ def call_gemini(model, prompt, api_key, timeout=300):
         return None, {"status": e.code, "detail": detail}
     except Exception as e:
         return None, {"status": 0, "detail": str(e)[:300]}
+
+
+def model_ok(model, api_key):
+    payload, err = call_gemini(
+        model, 'Réponds uniquement avec {"ok": true}.', api_key,
+        timeout=60, max_output_tokens=16,
+    )
+    return err is None, (err or {}).get("status")
 
 
 def extract_json(payload):
@@ -225,12 +233,25 @@ def main():
     with open(os.path.join(EXAMPLES_DIR, "exemple-parisette.md"), encoding="utf-8") as f:
         example = f.read()
 
+    green = []
+    for model in models:
+        ok, status = model_ok(model, api_key)
+        log(f"ping {model} : {'FEU VERT' if ok else f'feu rouge ({status})'}")
+        if ok:
+            green.append(model)
+    if not green:
+        log("Aucun modèle disponible (surcharge ou quota épuisé). Run arrêté, reprise à la prochaine exécution.")
+        return
+
     produced, failed = [], []
     max_attempts = int(os.environ.get("MAX_ATTEMPTS", "5"))
     for plant in todo[:batch_size]:
+        if green and not any(model_ok(m, api_key)[0] for m in green):
+            log("Feu rouge avant ce storyboard : arrêt propre, le reste sera repris à la prochaine exécution.")
+            break
         story, used_model = None, None
         for attempt in range(1, max_attempts + 1):
-            model = models[(attempt - 1) % len(models)]
+            model = green[(attempt - 1) % len(green)]
             prompt = build_prompt(plant, example)
             if attempt > 1:
                 prompt += "\n\nTa réponse précédente était invalide : corrige et réponds à nouveau UNIQUEMENT avec le JSON attendu."
@@ -238,7 +259,15 @@ def main():
             payload, err = call_gemini(model, prompt, api_key)
             if err:
                 log(f"  échec API ({err['status']}) : {err['detail']}")
-                if err["status"] in (429, 500, 503, 0):
+                if err["status"] == 429:
+                    log(f"  {model} : quota du jour épuisé, retiré de la rotation.")
+                    if model in green:
+                        green.remove(model)
+                    if not green:
+                        log("Tous les modèles ont épuisé leur quota. Arrêt propre.")
+                        break
+                    continue
+                if err["status"] in (500, 503, 0):
                     time.sleep(min(10 * attempt, 40))
                     continue
                 break
