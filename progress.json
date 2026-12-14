@@ -95,6 +95,18 @@
   {
    "slug": "ephedra",
    "name": "Éphédra (Ma Huang)"
+  },
+  {
+   "slug": "antennaire",
+   "name": "Antennaire dioïque",
+   "date": "2026-12-14",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "arum-italie",
+   "name": "Arum d'Italie",
+   "date": "2026-12-14",
+   "model": "gemini-3.8-flash"
   }
  ],
  "note": "Storyboards deja produit avant le bot (feuilles du classeur source). 'ephedra' = 'Éphédra (Ma Huang)' par déduction ; OLD Quinine = ancienne version de Quinquina (deja compte)."
