@@ -226,18 +226,20 @@ def main():
         example = f.read()
 
     produced, failed = [], []
+    max_attempts = int(os.environ.get("MAX_ATTEMPTS", "5"))
     for plant in todo[:batch_size]:
         story, used_model = None, None
-        for attempt in range(1, len(models) + 2):
-            model = models[min(attempt - 1, len(models) - 1)]
+        for attempt in range(1, max_attempts + 1):
+            model = models[(attempt - 1) % len(models)]
             prompt = build_prompt(plant, example)
             if attempt > 1:
                 prompt += "\n\nTa réponse précédente était invalide : corrige et réponds à nouveau UNIQUEMENT avec le JSON attendu."
-            log(f"[{plant['slug']}] tentative {attempt} via {model}")
+            log(f"[{plant['slug']}] tentative {attempt}/{max_attempts} via {model}")
             payload, err = call_gemini(model, prompt, api_key)
             if err:
                 log(f"  échec API ({err['status']}) : {err['detail']}")
-                if err["status"] in (429, 500, 503):
+                if err["status"] in (429, 500, 503, 0):
+                    time.sleep(min(10 * attempt, 40))
                     continue
                 break
             candidate, parse_err = extract_json(payload)
