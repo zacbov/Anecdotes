@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 26,
- "reste": 779,
+ "fait": 30,
+ "reste": 775,
  "done": [
   {
    "slug": "parisette",
@@ -108,6 +108,30 @@
   {
    "slug": "arum-italie",
    "name": "Arum d'Italie",
+   "date": "2026-12-14",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "actee-grappes",
+   "name": "Actée à grappes noires",
+   "date": "2026-12-14",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "andrographis",
+   "name": "Andrographis",
+   "date": "2026-12-14",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "anthemis",
+   "name": "Anthémis des teinturiers",
+   "date": "2026-12-14",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "arachide",
+   "name": "Arachide",
    "date": "2026-12-14",
    "model": "gemini-3.8-flash"
   }
