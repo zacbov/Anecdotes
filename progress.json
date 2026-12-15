@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 35,
- "reste": 770,
+ "fait": 38,
+ "reste": 767,
  "done": [
   {
    "slug": "parisette",
@@ -148,8 +148,26 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "ayahuasca",
+   "name": "Ayahuasca",
+   "date": "2026-12-15",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "bacopa",
    "name": "Bacopa",
+   "date": "2026-12-15",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "bryone",
+   "name": "Bryone dioïque",
+   "date": "2026-12-15",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "encens",
+   "name": "Encens",
    "date": "2026-12-15",
    "model": "gemini-3.8-flash"
   },
