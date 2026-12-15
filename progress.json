@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 30,
- "reste": 775,
+ "fait": 31,
+ "reste": 774,
  "done": [
   {
    "slug": "parisette",
@@ -133,6 +133,12 @@
    "slug": "arachide",
    "name": "Arachide",
    "date": "2026-12-14",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "rooibos",
+   "name": "Rooibos",
+   "date": "2026-12-15",
    "model": "gemini-3.8-flash"
   }
  ]
