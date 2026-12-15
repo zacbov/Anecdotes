@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 33,
- "reste": 772,
+ "fait": 35,
+ "reste": 770,
  "done": [
   {
    "slug": "parisette",
@@ -144,6 +144,18 @@
   {
    "slug": "aucuba",
    "name": "Aucuba du Japon",
+   "date": "2026-12-15",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "bacopa",
+   "name": "Bacopa",
+   "date": "2026-12-15",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "margousier",
+   "name": "Margousier",
    "date": "2026-12-15",
    "model": "gemini-4-hydrogen"
   },
