@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 42,
- "reste": 763,
+ "fait": 43,
+ "reste": 762,
  "done": [
   {
    "slug": "parisette",
@@ -176,6 +176,12 @@
    "name": "Capselle bourse-à-pasteur",
    "date": "2026-12-15",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "centauree",
+   "name": "Petite centaurée",
+   "date": "2026-12-15",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "encens",
