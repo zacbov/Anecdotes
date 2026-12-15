@@ -248,12 +248,12 @@ def main():
     produced, failed = [], []
     max_attempts = int(os.environ.get("MAX_ATTEMPTS", "5"))
     for plant in todo[:batch_size]:
-        if green and not any(model_ok(m, api_key)[0] for m in green):
+        if not green or not any(model_ok(m, api_key)[0] for m in green):
             log("Feu rouge avant ce storyboard : arrêt propre, le reste sera repris à la prochaine exécution.")
             break
         story, used_model = None, None
         for attempt in range(1, max_attempts + 1):
-            model = green[(attempt - 1) % len(green)]
+            model = green[(attempt - 1) % max(len(green), 1)]
             prompt = build_prompt(plant, example)
             if attempt > 1:
                 prompt += "\n\nTa réponse précédente était invalide : corrige et réponds à nouveau UNIQUEMENT avec le JSON attendu."

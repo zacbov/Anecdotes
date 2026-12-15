@@ -2,7 +2,7 @@ name: Génération des storyboards
 
 on:
   schedule:
-    - cron: '40 * * * *'
+    - cron: '45 * * * *'
   workflow_dispatch:
     inputs:
       batch_size:
