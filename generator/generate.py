@@ -248,8 +248,8 @@ def main():
     produced, failed = [], []
     max_attempts = int(os.environ.get("MAX_ATTEMPTS", "5"))
     for plant in todo[:batch_size]:
-        if not green or not any(model_ok(m, api_key)[0] for m in green):
-            log("Feu rouge avant ce storyboard : arrêt propre, le reste sera repris à la prochaine exécution.")
+        if not green:
+            log("Tous les modèles ont épuisé leur quota. Arrêt propre.")
             break
         story, used_model = None, None
         for attempt in range(1, max_attempts + 1):
