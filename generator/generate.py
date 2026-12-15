@@ -113,10 +113,10 @@ def call_gemini(model, prompt, api_key, timeout=480, max_output_tokens=65536):
         with urllib.request.urlopen(req, timeout=timeout) as resp:
             return json.loads(resp.read().decode("utf-8")), None
     except urllib.error.HTTPError as e:
-        detail = e.read().decode("utf-8", "replace")[:300]
+        detail = e.read().decode("utf-8", "replace")[:1200]
         return None, {"status": e.code, "detail": detail}
     except Exception as e:
-        return None, {"status": 0, "detail": str(e)[:300]}
+        return None, {"status": 0, "detail": str(e)[:1200]}
 
 
 def model_ok(model, api_key):
