@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 38,
- "reste": 767,
+ "fait": 39,
+ "reste": 766,
  "done": [
   {
    "slug": "parisette",
@@ -162,6 +162,12 @@
   {
    "slug": "bryone",
    "name": "Bryone dioïque",
+   "date": "2026-12-15",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "callune",
+   "name": "Callune",
    "date": "2026-12-15",
    "model": "gemini-3.8-flash"
   },
