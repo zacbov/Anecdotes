@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 43,
- "reste": 762,
+ "fait": 45,
+ "reste": 760,
  "done": [
   {
    "slug": "parisette",
@@ -182,6 +182,18 @@
    "name": "Petite centaurée",
    "date": "2026-12-15",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "centella-asiatique",
+   "name": "Centella asiatique",
+   "date": "2026-12-15",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "chenopode",
+   "name": "Chénopode bon-Henri",
+   "date": "2026-12-15",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "encens",
