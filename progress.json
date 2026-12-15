@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 39,
- "reste": 766,
+ "fait": 42,
+ "reste": 763,
  "done": [
   {
    "slug": "parisette",
@@ -172,6 +172,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "capselle",
+   "name": "Capselle bourse-à-pasteur",
+   "date": "2026-12-15",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "encens",
    "name": "Encens",
    "date": "2026-12-15",
@@ -184,10 +190,22 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "populage",
+   "name": "Populage des marais",
+   "date": "2026-12-15",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "rooibos",
    "name": "Rooibos",
    "date": "2026-12-15",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "theier",
+   "name": "Théier",
+   "date": "2026-12-15",
+   "model": "gemini-4-hydrogen"
   }
  ]
 }
