@@ -119,13 +119,6 @@ def call_gemini(model, prompt, api_key, timeout=480, max_output_tokens=65536):
         return None, {"status": 0, "detail": str(e)[:1200]}
 
 
-def model_ok(model, api_key):
-    payload, err = call_gemini(
-        model, 'Réponds uniquement avec {"ok": true}.', api_key,
-        timeout=60, max_output_tokens=16,
-    )
-    return err is None, (err or {}).get("status")
-
 
 def extract_json(payload):
     try:
@@ -235,38 +228,32 @@ def main():
     with open(os.path.join(EXAMPLES_DIR, "exemple-parisette.md"), encoding="utf-8") as f:
         example = f.read()
 
-    green = []
-    for model in models:
-        ok, status = model_ok(model, api_key)
-        log(f"ping {model} : {'FEU VERT' if ok else f'feu rouge ({status})'}")
-        if ok:
-            green.append(model)
-    if not green:
-        log("Aucun modèle disponible (surcharge ou quota épuisé). Run arrêté, reprise à la prochaine exécution.")
-        return
+    keys = [k.strip() for k in api_key.split(",") if k.strip()]
+    pairs = [(model, key) for model in models for key in keys]
+    log(f"Rotation : {len(models)} modèle(s) × {len(keys)} clé(s), sans ping (un 429 ne consomme pas le quota journalier).")
 
     produced, failed = [], []
     max_attempts = int(os.environ.get("MAX_ATTEMPTS", "5"))
     for plant in todo[:batch_size]:
-        if not green:
-            log("Tous les modèles ont épuisé leur quota. Arrêt propre.")
+        if not pairs:
+            log("Toutes les paires modèle/clé ont épuisé leur quota. Arrêt propre.")
             break
         story, used_model = None, None
         for attempt in range(1, max_attempts + 1):
-            model = green[(attempt - 1) % max(len(green), 1)]
+            model, key = pairs[(attempt - 1) % max(len(pairs), 1)]
             prompt = build_prompt(plant, example)
             if attempt > 1:
                 prompt += "\n\nTa réponse précédente était invalide : corrige et réponds à nouveau UNIQUEMENT avec le JSON attendu."
-            log(f"[{plant['slug']}] tentative {attempt}/{max_attempts} via {model}")
-            payload, err = call_gemini(model, prompt, api_key)
+            log(f"[{plant['slug']}] tentative {attempt}/{max_attempts} via {model} (clé {keys.index(key) + 1})")
+            payload, err = call_gemini(model, prompt, key)
             if err:
                 log(f"  échec API ({err['status']}) : {err['detail']}")
                 if err["status"] == 429:
-                    log(f"  {model} : quota du jour épuisé, retiré de la rotation.")
-                    if model in green:
-                        green.remove(model)
-                    if not green:
-                        log("Tous les modèles ont épuisé leur quota. Arrêt propre.")
+                    log(f"  {model} : quota du jour épuisé sur cette clé, retirée de la rotation.")
+                    if (model, key) in pairs:
+                        pairs.remove((model, key))
+                    if not pairs:
+                        log("Toutes les paires modèle/clé ont épuisé leur quota. Arrêt propre.")
                         break
                     continue
                 if err["status"] in (500, 503, 0):
