@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 31,
- "reste": 774,
+ "fait": 33,
+ "reste": 772,
  "done": [
   {
    "slug": "parisette",
@@ -134,6 +134,18 @@
    "name": "Arachide",
    "date": "2026-12-14",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "asperge",
+   "name": "Asperge",
+   "date": "2026-12-15",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "aucuba",
+   "name": "Aucuba du Japon",
+   "date": "2026-12-15",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "rooibos",
