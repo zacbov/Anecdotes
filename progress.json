@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 79,
- "reste": 726,
+ "fait": 81,
+ "reste": 724,
  "done": [
   {
    "slug": "parisette",
@@ -338,6 +338,18 @@
    "name": "Encens",
    "date": "2026-12-15",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "euphorbe-bois",
+   "name": "Euphorbe des bois",
+   "date": "2026-12-16",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "fusain",
+   "name": "Fusain d'Europe",
+   "date": "2026-12-16",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "illet",
