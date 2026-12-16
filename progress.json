@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 56,
- "reste": 749,
+ "fait": 61,
+ "reste": 744,
  "done": [
   {
    "slug": "parisette",
@@ -232,6 +232,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "cotoneaster-horizontal",
+   "name": "Cotonéaster horizontal",
+   "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "cotoneaster",
    "name": "Cotonéaster de Franchet",
    "date": "2026-12-16",
@@ -240,6 +246,24 @@
   {
    "slug": "croton",
    "name": "Croton",
+   "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "curcuma",
+   "name": "Curcuma",
+   "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "cyclamen",
+   "name": "Cyclamen pourpre",
+   "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "dahlia",
+   "name": "Dahlia",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
   },
@@ -277,6 +301,12 @@
    "slug": "rooibos",
    "name": "Rooibos",
    "date": "2026-12-15",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "safran",
+   "name": "Safran",
+   "date": "2026-12-16",
    "model": "gemini-3.8-flash"
   },
   {
