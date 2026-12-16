@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 55,
- "reste": 750,
+ "fait": 56,
+ "reste": 749,
  "done": [
   {
    "slug": "parisette",
@@ -228,6 +228,12 @@
   {
    "slug": "cosmos",
    "name": "Cosmos sulfureux",
+   "date": "2026-12-16",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "cotoneaster",
+   "name": "Cotonéaster de Franchet",
    "date": "2026-12-16",
    "model": "gemini-4-hydrogen"
   },
