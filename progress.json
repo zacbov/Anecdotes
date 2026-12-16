@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 65,
- "reste": 740,
+ "fait": 70,
+ "reste": 735,
  "done": [
   {
    "slug": "parisette",
@@ -196,6 +196,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "cardere",
+   "name": "Cardère sauvage",
+   "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "centauree",
    "name": "Petite centaurée",
    "date": "2026-12-15",
@@ -222,6 +228,12 @@
   {
    "slug": "citronnier",
    "name": "Citronnier épineux",
+   "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "concombre",
+   "name": "Concombre d'âne",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
   },
@@ -276,6 +288,24 @@
   {
    "slug": "dieffenbachia",
    "name": "Dieffenbachia",
+   "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "digitale-jaune",
+   "name": "Digitale jaune",
+   "date": "2026-12-16",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "digitale-laineuse",
+   "name": "Digitale laineuse",
+   "date": "2026-12-16",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "echinacee",
+   "name": "Échinacée pourpre",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
   },
