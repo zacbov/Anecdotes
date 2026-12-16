@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 61,
- "reste": 744,
+ "fait": 65,
+ "reste": 740,
  "done": [
   {
    "slug": "parisette",
@@ -136,6 +136,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "artichaut",
+   "name": "Artichaut",
+   "date": "2026-12-16",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "asperge",
    "name": "Asperge",
    "date": "2026-12-15",
@@ -268,10 +274,22 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "dieffenbachia",
+   "name": "Dieffenbachia",
+   "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "encens",
    "name": "Encens",
    "date": "2026-12-15",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "illet",
+   "name": "Œillet des fleuristes",
+   "date": "2026-12-16",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "margousier",
@@ -288,6 +306,12 @@
   {
    "slug": "oranger",
    "name": "Oranger doux",
+   "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "pied",
+   "name": "Pied-d'alouette oriental",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
   },
