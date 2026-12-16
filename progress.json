@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 54,
- "reste": 751,
+ "fait": 55,
+ "reste": 750,
  "done": [
   {
    "slug": "parisette",
@@ -224,6 +224,12 @@
    "name": "Corroyère à feuilles de myrte",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "cosmos",
+   "name": "Cosmos sulfureux",
+   "date": "2026-12-16",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "croton",
