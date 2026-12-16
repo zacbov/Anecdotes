@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 53,
- "reste": 752,
+ "fait": 54,
+ "reste": 751,
  "done": [
   {
    "slug": "parisette",
@@ -216,6 +216,12 @@
   {
    "slug": "citronnier",
    "name": "Citronnier épineux",
+   "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "corroyere",
+   "name": "Corroyère à feuilles de myrte",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
   },
