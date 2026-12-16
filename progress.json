@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 45,
- "reste": 760,
+ "fait": 46,
+ "reste": 759,
  "done": [
   {
    "slug": "parisette",
@@ -194,6 +194,12 @@
    "name": "Chénopode bon-Henri",
    "date": "2026-12-15",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "chondrodendron",
+   "name": "Chondrodendron",
+   "date": "2026-12-16",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "encens",
