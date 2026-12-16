@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 51,
- "reste": 754,
+ "fait": 53,
+ "reste": 752,
  "done": [
   {
    "slug": "parisette",
@@ -238,6 +238,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "myrrhe",
+   "name": "Myrrhe",
+   "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "oranger",
    "name": "Oranger doux",
    "date": "2026-12-16",
@@ -260,6 +266,12 @@
    "name": "Théier",
    "date": "2026-12-15",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "vergerette",
+   "name": "Vergerette du Canada",
+   "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
   }
  ]
 }
