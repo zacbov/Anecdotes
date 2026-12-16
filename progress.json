@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 78,
- "reste": 727,
+ "fait": 79,
+ "reste": 726,
  "done": [
   {
    "slug": "parisette",
@@ -372,6 +372,12 @@
   {
    "slug": "panicaut",
    "name": "Panicaut maritime",
+   "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "pavot",
+   "name": "Pavot de Californie",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
   },
