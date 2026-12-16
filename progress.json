@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 77,
- "reste": 728,
+ "fait": 78,
+ "reste": 727,
  "done": [
   {
    "slug": "parisette",
@@ -240,6 +240,12 @@
   {
    "slug": "citronnier",
    "name": "Citronnier épineux",
+   "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "coca",
+   "name": "Coca",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
   },
