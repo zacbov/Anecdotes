@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 50,
- "reste": 755,
+ "fait": 51,
+ "reste": 754,
  "done": [
   {
    "slug": "parisette",
@@ -169,6 +169,12 @@
    "slug": "bryone",
    "name": "Bryone dioïque",
    "date": "2026-12-15",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "cafe",
+   "name": "Café arabica",
+   "date": "2026-12-16",
    "model": "gemini-3.8-flash"
   },
   {
