@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 47,
- "reste": 758,
+ "fait": 50,
+ "reste": 755,
  "done": [
   {
    "slug": "parisette",
@@ -208,6 +208,18 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "citronnier",
+   "name": "Citronnier épineux",
+   "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "croton",
+   "name": "Croton",
+   "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "encens",
    "name": "Encens",
    "date": "2026-12-15",
@@ -218,6 +230,12 @@
    "name": "Margousier",
    "date": "2026-12-15",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "oranger",
+   "name": "Oranger doux",
+   "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "populage",
