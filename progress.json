@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 76,
- "reste": 729,
+ "fait": 77,
+ "reste": 728,
  "done": [
   {
    "slug": "parisette",
@@ -343,6 +343,12 @@
    "slug": "margousier",
    "name": "Margousier",
    "date": "2026-12-15",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "mimule",
+   "name": "Mimule tacheté",
+   "date": "2026-12-16",
    "model": "gemini-4-hydrogen"
   },
   {
