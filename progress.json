@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 73,
- "reste": 732,
+ "fait": 75,
+ "reste": 730,
  "done": [
   {
    "slug": "parisette",
@@ -170,6 +170,12 @@
    "name": "Bigaradier",
    "date": "2026-12-16",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "bruyere",
+   "name": "Bruyère cendrée",
+   "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "bryone",
@@ -362,6 +368,12 @@
    "name": "Populage des marais",
    "date": "2026-12-15",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "prele",
+   "name": "Prêle des champs",
+   "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "rooibos",
