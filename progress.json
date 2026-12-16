@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 46,
- "reste": 759,
+ "fait": 47,
+ "reste": 758,
  "done": [
   {
    "slug": "parisette",
@@ -158,6 +158,12 @@
    "name": "Bacopa",
    "date": "2026-12-15",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "bigaradier",
+   "name": "Bigaradier",
+   "date": "2026-12-16",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "bryone",
