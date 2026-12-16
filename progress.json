@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 75,
- "reste": 730,
+ "fait": 76,
+ "reste": 729,
  "done": [
   {
    "slug": "parisette",
@@ -354,6 +354,12 @@
   {
    "slug": "oranger",
    "name": "Oranger doux",
+   "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "panicaut",
+   "name": "Panicaut maritime",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
   },
