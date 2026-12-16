@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 84,
- "reste": 721,
+ "fait": 85,
+ "reste": 720,
  "done": [
   {
    "slug": "parisette",
@@ -348,6 +348,12 @@
   {
    "slug": "euphorbe-cypres",
    "name": "Euphorbe petit-cyprès",
+   "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "euphorbe-epurge",
+   "name": "Euphorbe épurge",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
   },
