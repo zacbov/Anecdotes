@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 70,
- "reste": 735,
+ "fait": 73,
+ "reste": 732,
  "done": [
   {
    "slug": "parisette",
@@ -196,6 +196,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "cardamome",
+   "name": "Cardamome",
+   "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "cardere",
    "name": "Cardère sauvage",
    "date": "2026-12-16",
@@ -310,6 +316,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "eleutherocoque",
+   "name": "Éleuthérocoque",
+   "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "encens",
    "name": "Encens",
    "date": "2026-12-15",
@@ -372,6 +384,12 @@
   {
    "slug": "vergerette",
    "name": "Vergerette du Canada",
+   "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "viperine",
+   "name": "Vipérine de Russie",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
   }
