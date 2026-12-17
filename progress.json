@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 108,
- "reste": 697,
+ "fait": 109,
+ "reste": 696,
  "done": [
   {
    "slug": "parisette",
@@ -470,6 +470,12 @@
    "name": "Hellébore fétide",
    "date": "2026-12-17",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "houblon",
+   "name": "Houblon",
+   "date": "2026-12-17",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "illet",
