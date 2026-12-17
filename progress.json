@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 87,
- "reste": 718,
+ "fait": 88,
+ "reste": 717,
  "done": [
   {
    "slug": "parisette",
@@ -368,6 +368,12 @@
    "name": "Euphorbe des vallons",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "fenouil",
+   "name": "Fenouil",
+   "date": "2026-12-17",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "figuier",
