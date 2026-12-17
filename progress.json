@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 103,
- "reste": 702,
+ "fait": 106,
+ "reste": 699,
  "done": [
   {
    "slug": "parisette",
@@ -448,10 +448,28 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "hellebore-noir",
+   "name": "Hellébore noir",
+   "date": "2026-12-17",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "hellebore",
+   "name": "Hellébore fétide",
+   "date": "2026-12-17",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "illet",
    "name": "Œillet des fleuristes",
    "date": "2026-12-16",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "immortelle",
+   "name": "Immortelle d'Italie",
+   "date": "2026-12-17",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "lierre-grimpant",
