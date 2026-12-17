@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 93,
- "reste": 712,
+ "fait": 98,
+ "reste": 707,
  "done": [
   {
    "slug": "parisette",
@@ -178,6 +178,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "bourdaine",
+   "name": "Bourdaine",
+   "date": "2026-12-17",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "bruyere",
    "name": "Bruyère cendrée",
    "date": "2026-12-16",
@@ -284,6 +290,12 @@
    "name": "Cotonéaster de Franchet",
    "date": "2026-12-16",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "cotonnier",
+   "name": "Cotonnier herbacé",
+   "date": "2026-12-17",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "croton",
@@ -424,6 +436,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "lierre",
+   "name": "Lierre terrestre",
+   "date": "2026-12-17",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "margousier",
    "name": "Margousier",
    "date": "2026-12-15",
@@ -478,6 +496,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "reglisse",
+   "name": "Réglisse",
+   "date": "2026-12-17",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "reine",
    "name": "Reine des prés",
    "date": "2026-12-17",
@@ -493,6 +517,12 @@
    "slug": "safran",
    "name": "Safran",
    "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "soja",
+   "name": "Soja",
+   "date": "2026-12-17",
    "model": "gemini-3.8-flash"
   },
   {
