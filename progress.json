@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 98,
- "reste": 707,
+ "fait": 101,
+ "reste": 704,
  "done": [
   {
    "slug": "parisette",
@@ -428,6 +428,24 @@
    "name": "Ginkgo",
    "date": "2026-12-17",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "hamamelis",
+   "name": "Hamamélis de Virginie",
+   "date": "2026-12-17",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "harpagophytum",
+   "name": "Harpagophytum",
+   "date": "2026-12-17",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "helenie",
+   "name": "Hélénie d'automne",
+   "date": "2026-12-17",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "illet",
