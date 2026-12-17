@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 102,
- "reste": 703,
+ "fait": 103,
+ "reste": 702,
  "done": [
   {
    "slug": "parisette",
@@ -451,6 +451,12 @@
    "slug": "illet",
    "name": "Œillet des fleuristes",
    "date": "2026-12-16",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "lierre-grimpant",
+   "name": "Lierre grimpant",
+   "date": "2026-12-17",
    "model": "gemini-4-hydrogen"
   },
   {
