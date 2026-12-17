@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 88,
- "reste": 717,
+ "fait": 93,
+ "reste": 712,
  "done": [
   {
    "slug": "parisette",
@@ -145,6 +145,12 @@
    "slug": "asperge",
    "name": "Asperge",
    "date": "2026-12-15",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "asperule",
+   "name": "Aspérule odorante",
+   "date": "2026-12-17",
    "model": "gemini-4-hydrogen"
   },
   {
@@ -385,6 +391,30 @@
    "slug": "fusain",
    "name": "Fusain d'Europe",
    "date": "2026-12-16",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "garcinia",
+   "name": "Garcinia",
+   "date": "2026-12-17",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "genet",
+   "name": "Genêt des teinturiers",
+   "date": "2026-12-17",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "geranium",
+   "name": "Géranium herbe-à-Robert",
+   "date": "2026-12-17",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "ginkgo",
+   "name": "Ginkgo",
+   "date": "2026-12-17",
    "model": "gemini-4-hydrogen"
   },
   {
