@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 111,
- "reste": 694,
+ "fait": 112,
+ "reste": 693,
  "done": [
   {
    "slug": "parisette",
@@ -511,6 +511,12 @@
    "slug": "margousier",
    "name": "Margousier",
    "date": "2026-12-15",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "millepertuis-perfore",
+   "name": "Millepertuis perforé",
+   "date": "2026-12-17",
    "model": "gemini-4-hydrogen"
   },
   {
