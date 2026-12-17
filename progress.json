@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 101,
- "reste": 704,
+ "fait": 102,
+ "reste": 703,
  "done": [
   {
    "slug": "parisette",
@@ -548,6 +548,12 @@
    "name": "Théier",
    "date": "2026-12-15",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "tournesol",
+   "name": "Tournesol",
+   "date": "2026-12-17",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "vergerette",
