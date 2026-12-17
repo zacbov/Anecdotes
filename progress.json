@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 106,
- "reste": 699,
+ "fait": 107,
+ "reste": 698,
  "done": [
   {
    "slug": "parisette",
@@ -169,6 +169,12 @@
    "slug": "bacopa",
    "name": "Bacopa",
    "date": "2026-12-15",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "berce",
+   "name": "Berce du Caucase",
+   "date": "2026-12-17",
    "model": "gemini-3.8-flash"
   },
   {
