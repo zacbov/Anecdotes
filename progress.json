@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 85,
- "reste": 720,
+ "fait": 87,
+ "reste": 718,
  "done": [
   {
    "slug": "parisette",
@@ -370,6 +370,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "figuier",
+   "name": "Figuier",
+   "date": "2026-12-17",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "fusain",
    "name": "Fusain d'Europe",
    "date": "2026-12-16",
@@ -433,6 +439,12 @@
    "slug": "prele",
    "name": "Prêle des champs",
    "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "reine",
+   "name": "Reine des prés",
+   "date": "2026-12-17",
    "model": "gemini-3.8-flash"
   },
   {
