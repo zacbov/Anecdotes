@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 118,
- "reste": 687,
+ "fait": 121,
+ "reste": 684,
  "done": [
   {
    "slug": "parisette",
@@ -532,6 +532,18 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "laurier",
+   "name": "Laurier-sauce",
+   "date": "2026-12-18",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "lavande",
+   "name": "Lavande vraie",
+   "date": "2026-12-18",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "lierre-grimpant",
    "name": "Lierre grimpant",
    "date": "2026-12-17",
@@ -583,6 +595,12 @@
    "slug": "panicaut",
    "name": "Panicaut maritime",
    "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "pastel",
+   "name": "Pastel des teinturiers",
+   "date": "2026-12-18",
    "model": "gemini-3.8-flash"
   },
   {
