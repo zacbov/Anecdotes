@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 138,
- "reste": 667,
+ "fait": 139,
+ "reste": 666,
  "done": [
   {
    "slug": "parisette",
@@ -230,6 +230,12 @@
    "name": "Callune",
    "date": "2026-12-15",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "camomille",
+   "name": "Camomille matricaire",
+   "date": "2026-12-18",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "capselle",
