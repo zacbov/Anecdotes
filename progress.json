@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 141,
- "reste": 664,
+ "fait": 142,
+ "reste": 663,
  "done": [
   {
    "slug": "parisette",
@@ -662,6 +662,12 @@
    "name": "Mélilot officinal",
    "date": "2026-12-18",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "melisse",
+   "name": "Mélisse",
+   "date": "2026-12-18",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "millepertuis-perfore",
