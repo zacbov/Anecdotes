@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 113,
- "reste": 692,
+ "fait": 114,
+ "reste": 691,
  "done": [
   {
    "slug": "parisette",
@@ -476,6 +476,12 @@
    "name": "Houblon",
    "date": "2026-12-17",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "houx",
+   "name": "Houx",
+   "date": "2026-12-18",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "hysope",
