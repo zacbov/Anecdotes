@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 114,
- "reste": 691,
+ "fait": 118,
+ "reste": 687,
  "done": [
   {
    "slug": "parisette",
@@ -328,6 +328,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "cytise",
+   "name": "Cytise faux-ébénier",
+   "date": "2026-12-18",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "dahlia",
    "name": "Dahlia",
    "date": "2026-12-16",
@@ -430,6 +436,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "genevrier",
+   "name": "Genévrier sabine",
+   "date": "2026-12-18",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "geranium",
    "name": "Géranium herbe-à-Robert",
    "date": "2026-12-17",
@@ -505,6 +517,18 @@
    "slug": "jacinthe",
    "name": "Jacinthe d'Orient",
    "date": "2026-12-17",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "jasmin",
+   "name": "Jasmin officinal",
+   "date": "2026-12-18",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "lamier",
+   "name": "Lamier blanc",
+   "date": "2026-12-18",
    "model": "gemini-3.8-flash"
   },
   {
