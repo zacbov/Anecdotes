@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 142,
- "reste": 663,
+ "fait": 143,
+ "reste": 662,
  "done": [
   {
    "slug": "parisette",
@@ -668,6 +668,12 @@
    "name": "Mélisse",
    "date": "2026-12-18",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "menthe-verte",
+   "name": "Menthe verte",
+   "date": "2026-12-18",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "millepertuis-perfore",
