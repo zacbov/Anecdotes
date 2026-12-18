@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 140,
- "reste": 665,
+ "fait": 141,
+ "reste": 664,
  "done": [
   {
    "slug": "parisette",
@@ -656,6 +656,12 @@
    "name": "Mauve sylvestre",
    "date": "2026-12-18",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "melilot",
+   "name": "Mélilot officinal",
+   "date": "2026-12-18",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "millepertuis-perfore",
