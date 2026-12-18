@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 127,
- "reste": 678,
+ "fait": 129,
+ "reste": 676,
  "done": [
   {
    "slug": "parisette",
@@ -265,6 +265,18 @@
    "slug": "chenopode",
    "name": "Chénopode bon-Henri",
    "date": "2026-12-15",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "chevrefeuille-bois",
+   "name": "Chèvrefeuille des bois",
+   "date": "2026-12-18",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "chevrefeuille",
+   "name": "Chèvrefeuille du Japon",
+   "date": "2026-12-18",
    "model": "gemini-3.8-flash"
   },
   {
