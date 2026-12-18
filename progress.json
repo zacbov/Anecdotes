@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 130,
- "reste": 675,
+ "fait": 134,
+ "reste": 671,
  "done": [
   {
    "slug": "parisette",
@@ -604,6 +604,24 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "lyciet-chine",
+   "name": "Lyciet de Chine",
+   "date": "2026-12-18",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "lyciet",
+   "name": "Lyciet de Barbarie",
+   "date": "2026-12-18",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "lysimaque",
+   "name": "Lysimaque commune",
+   "date": "2026-12-18",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "margousier",
    "name": "Margousier",
    "date": "2026-12-15",
@@ -656,6 +674,12 @@
    "name": "Pavot de Californie",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "peyotl",
+   "name": "Peyotl",
+   "date": "2026-12-18",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "pied",
