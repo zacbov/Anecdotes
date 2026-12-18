@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 134,
- "reste": 671,
+ "fait": 137,
+ "reste": 668,
  "done": [
   {
    "slug": "parisette",
@@ -622,10 +622,22 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "mahonia",
+   "name": "Mahonia faux houx",
+   "date": "2026-12-18",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "margousier",
    "name": "Margousier",
    "date": "2026-12-15",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "mauve",
+   "name": "Mauve sylvestre",
+   "date": "2026-12-18",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "millepertuis-perfore",
@@ -721,6 +733,12 @@
    "slug": "safran",
    "name": "Safran",
    "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "salicaire",
+   "name": "Salicaire",
+   "date": "2026-12-18",
    "model": "gemini-3.8-flash"
   },
   {
