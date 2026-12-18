@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 137,
- "reste": 668,
+ "fait": 138,
+ "reste": 667,
  "done": [
   {
    "slug": "parisette",
@@ -624,6 +624,12 @@
   {
    "slug": "mahonia",
    "name": "Mahonia faux houx",
+   "date": "2026-12-18",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "mandragore",
+   "name": "Mandragore",
    "date": "2026-12-18",
    "model": "gemini-3.8-flash"
   },
