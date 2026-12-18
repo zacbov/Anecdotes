@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 121,
- "reste": 684,
+ "fait": 127,
+ "reste": 678,
  "done": [
   {
    "slug": "parisette",
@@ -118,6 +118,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "agripaume",
+   "name": "Agripaume",
+   "date": "2026-12-18",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "andrographis",
    "name": "Andrographis",
    "date": "2026-12-14",
@@ -158,6 +164,12 @@
    "name": "Aucuba du Japon",
    "date": "2026-12-15",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "aunee",
+   "name": "Aunée",
+   "date": "2026-12-18",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "ayahuasca",
@@ -556,6 +568,24 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "lin",
+   "name": "Lin cultivé",
+   "date": "2026-12-18",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "liveche",
+   "name": "Livèche",
+   "date": "2026-12-18",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "lomatia",
+   "name": "Lomatia tinctoria",
+   "date": "2026-12-18",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "margousier",
    "name": "Margousier",
    "date": "2026-12-15",
@@ -667,6 +697,12 @@
    "slug": "tournesol",
    "name": "Tournesol",
    "date": "2026-12-17",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "troene",
+   "name": "Troène commun",
+   "date": "2026-12-18",
    "model": "gemini-3.8-flash"
   },
   {
