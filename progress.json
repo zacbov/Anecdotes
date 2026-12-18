@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 129,
- "reste": 676,
+ "fait": 130,
+ "reste": 675,
  "done": [
   {
    "slug": "parisette",
@@ -272,6 +272,12 @@
    "name": "Chèvrefeuille des bois",
    "date": "2026-12-18",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "chevrefeuille-haies",
+   "name": "Chèvrefeuille des haies",
+   "date": "2026-12-18",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "chevrefeuille",
