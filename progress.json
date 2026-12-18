@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 139,
- "reste": 666,
+ "fait": 140,
+ "reste": 665,
  "done": [
   {
    "slug": "parisette",
@@ -139,6 +139,12 @@
    "slug": "arachide",
    "name": "Arachide",
    "date": "2026-12-14",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "arbre",
+   "name": "Arbre à thé",
+   "date": "2026-12-18",
    "model": "gemini-3.8-flash"
   },
   {
