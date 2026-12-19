@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 143,
- "reste": 662,
+ "fait": 144,
+ "reste": 661,
  "done": [
   {
    "slug": "parisette",
@@ -667,6 +667,12 @@
    "slug": "melisse",
    "name": "Mélisse",
    "date": "2026-12-18",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "menthe-poivree",
+   "name": "Menthe poivrée",
+   "date": "2026-12-19",
    "model": "gemini-3.8-flash"
   },
   {
