@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 176,
- "reste": 629,
+ "fait": 177,
+ "reste": 628,
  "done": [
   {
    "slug": "parisette",
@@ -127,6 +127,12 @@
    "slug": "andrographis",
    "name": "Andrographis",
    "date": "2026-12-14",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "anis",
+   "name": "Anis vert",
+   "date": "2026-12-19",
    "model": "gemini-3.8-flash"
   },
   {
