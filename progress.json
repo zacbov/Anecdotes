@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 197,
- "reste": 608,
+ "fait": 198,
+ "reste": 607,
  "done": [
   {
    "slug": "parisette",
@@ -284,6 +284,12 @@
    "name": "Cardère sauvage",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "cassis",
+   "name": "Cassis",
+   "date": "2026-12-19",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "centauree",
