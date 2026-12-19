@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 147,
- "reste": 658,
+ "fait": 152,
+ "reste": 653,
  "done": [
   {
    "slug": "parisette",
@@ -188,6 +188,12 @@
    "name": "Bacopa",
    "date": "2026-12-15",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "baumier",
+   "name": "Baumier du Pérou",
+   "date": "2026-12-19",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "berce",
@@ -718,9 +724,27 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "moringa",
+   "name": "Moringa",
+   "date": "2026-12-19",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "murier",
+   "name": "Mûrier noir",
+   "date": "2026-12-19",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "myrrhe",
    "name": "Myrrhe",
    "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "narcisse",
+   "name": "Narcisse des poètes",
+   "date": "2026-12-19",
    "model": "gemini-3.8-flash"
   },
   {
@@ -758,6 +782,12 @@
    "name": "Pied-d'alouette oriental",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "pois",
+   "name": "Pois mascate",
+   "date": "2026-12-19",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "populage",
