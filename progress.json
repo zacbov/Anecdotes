@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 144,
- "reste": 661,
+ "fait": 145,
+ "reste": 660,
  "done": [
   {
    "slug": "parisette",
@@ -565,6 +565,12 @@
    "slug": "jasmin",
    "name": "Jasmin officinal",
    "date": "2026-12-18",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "kratom",
+   "name": "Kratom",
+   "date": "2026-12-19",
    "model": "gemini-3.8-flash"
   },
   {
