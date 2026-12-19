@@ -207,7 +207,7 @@ def write_xlsx(plant, story, path):
 def main():
     api_key = os.environ.get("GEMINI_API_KEY", "")
     batch_size = int(os.environ.get("BATCH_SIZE", "6"))
-    models = [m.strip() for m in os.environ.get("MODELS", "gemini-4-hydrogen,gemini-3.8-flash").split(",") if m.strip()]
+    models = [m.strip() for m in os.environ.get("MODELS", "gemini-4-hydrogen,gemini-3.8-flash,gemini-4-helium").split(",") if m.strip()]
     sleep_seconds = float(os.environ.get("SLEEP_SECONDS", "6"))
     dry_run = "--dry-run" in sys.argv
 
@@ -258,6 +258,14 @@ def main():
                     continue
                 if err["status"] in (500, 503, 0):
                     time.sleep(min(10 * attempt, 40))
+                    continue
+                if err["status"] == 404:
+                    log(f"  {model} : modèle introuvable, retiré de la rotation.")
+                    if (model, key) in pairs:
+                        pairs.remove((model, key))
+                    if not pairs:
+                        log("Toutes les paires modèle/clé ont épuisé leur quota. Arrêt propre.")
+                        break
                     continue
                 break
             candidate, parse_err = extract_json(payload)
