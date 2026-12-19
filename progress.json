@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 168,
- "reste": 637,
+ "fait": 169,
+ "reste": 636,
  "done": [
   {
    "slug": "parisette",
@@ -822,6 +822,12 @@
   {
    "slug": "parietaire",
    "name": "Pariétaire",
+   "date": "2026-12-19",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "passiflore",
+   "name": "Passiflore",
    "date": "2026-12-19",
    "model": "gemini-3.8-flash"
   },
