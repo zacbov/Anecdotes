@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 167,
- "reste": 638,
+ "fait": 168,
+ "reste": 637,
  "done": [
   {
    "slug": "parisette",
@@ -948,6 +948,12 @@
   {
    "slug": "vigne",
    "name": "Vigne-vierge à 5 folioles",
+   "date": "2026-12-19",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "vigne2",
+   "name": "Vigne-vierge du Japon",
    "date": "2026-12-19",
    "model": "gemini-3.8-flash"
   },
