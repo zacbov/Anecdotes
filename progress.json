@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 177,
- "reste": 628,
+ "fait": 179,
+ "reste": 626,
  "done": [
   {
    "slug": "parisette",
@@ -610,6 +610,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "kava",
+   "name": "Kava",
+   "date": "2026-12-19",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "kratom",
    "name": "Kratom",
    "date": "2026-12-19",
@@ -889,6 +895,12 @@
    "slug": "pied",
    "name": "Pied-d'alouette oriental",
    "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "pin",
+   "name": "Pin sylvestre",
+   "date": "2026-12-19",
    "model": "gemini-3.8-flash"
   },
   {
