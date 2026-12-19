@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 158,
- "reste": 647,
+ "fait": 163,
+ "reste": 642,
  "done": [
   {
    "slug": "parisette",
@@ -328,6 +328,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "coquelicot",
+   "name": "Coquelicot",
+   "date": "2026-12-19",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "corroyere",
    "name": "Corroyère à feuilles de myrte",
    "date": "2026-12-16",
@@ -500,6 +506,12 @@
    "name": "Ginkgo",
    "date": "2026-12-17",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "ginseng",
+   "name": "Ginseng",
+   "date": "2026-12-19",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "hamamelis",
@@ -784,6 +796,18 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "origan",
+   "name": "Origan",
+   "date": "2026-12-19",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "pachypodium",
+   "name": "Pachypodium",
+   "date": "2026-12-19",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "panicaut",
    "name": "Panicaut maritime",
    "date": "2026-12-16",
@@ -811,6 +835,12 @@
    "slug": "pied",
    "name": "Pied-d'alouette oriental",
    "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "pivoine",
+   "name": "Pivoine officinale",
+   "date": "2026-12-19",
    "model": "gemini-3.8-flash"
   },
   {
