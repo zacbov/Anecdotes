@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 169,
- "reste": 636,
+ "fait": 175,
+ "reste": 630,
  "done": [
   {
    "slug": "parisette",
@@ -334,6 +334,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "coqueret",
+   "name": "Coqueret alkékenge",
+   "date": "2026-12-19",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "corroyere",
    "name": "Corroyère à feuilles de myrte",
    "date": "2026-12-16",
@@ -494,6 +500,12 @@
    "name": "Genévrier sabine",
    "date": "2026-12-18",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "geranium-rosat",
+   "name": "Géranium rosat",
+   "date": "2026-12-19",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "geranium",
@@ -814,6 +826,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "panais",
+   "name": "Panais",
+   "date": "2026-12-19",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "panicaut",
    "name": "Panicaut maritime",
    "date": "2026-12-16",
@@ -842,6 +860,12 @@
    "name": "Pavot de Californie",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "persil",
+   "name": "Persil",
+   "date": "2026-12-19",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "peyotl",
@@ -877,6 +901,12 @@
    "slug": "prele",
    "name": "Prêle des champs",
    "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "raisin",
+   "name": "Raisin d'Amérique",
+   "date": "2026-12-19",
    "model": "gemini-3.8-flash"
   },
   {
@@ -967,6 +997,12 @@
    "slug": "viperine",
    "name": "Vipérine de Russie",
    "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "yohimbe",
+   "name": "Yohimbe",
+   "date": "2026-12-19",
    "model": "gemini-3.8-flash"
   }
  ]
