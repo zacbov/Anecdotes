@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 163,
- "reste": 642,
+ "fait": 167,
+ "reste": 638,
  "done": [
   {
    "slug": "parisette",
@@ -802,6 +802,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "orthosiphon",
+   "name": "Orthosiphon",
+   "date": "2026-12-19",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "pachypodium",
    "name": "Pachypodium",
    "date": "2026-12-19",
@@ -811,6 +817,12 @@
    "slug": "panicaut",
    "name": "Panicaut maritime",
    "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "parietaire",
+   "name": "Pariétaire",
+   "date": "2026-12-19",
    "model": "gemini-3.8-flash"
   },
   {
@@ -925,6 +937,18 @@
    "slug": "vergerette",
    "name": "Vergerette du Canada",
    "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "vigne-vierge",
+   "name": "Vigne-vierge de Virginie",
+   "date": "2026-12-19",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "vigne",
+   "name": "Vigne-vierge à 5 folioles",
+   "date": "2026-12-19",
    "model": "gemini-3.8-flash"
   },
   {
