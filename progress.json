@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 179,
- "reste": 626,
+ "fait": 180,
+ "reste": 625,
  "done": [
   {
    "slug": "parisette",
@@ -914,6 +914,12 @@
    "name": "Pois mascate",
    "date": "2026-12-19",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "poivre",
+   "name": "Poivre noir",
+   "date": "2026-12-19",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "populage",
