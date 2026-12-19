@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 145,
- "reste": 660,
+ "fait": 146,
+ "reste": 659,
  "done": [
   {
    "slug": "parisette",
@@ -703,6 +703,12 @@
    "slug": "mimule",
    "name": "Mimule tacheté",
    "date": "2026-12-16",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "monarde",
+   "name": "Monarde écarlate",
+   "date": "2026-12-19",
    "model": "gemini-4-hydrogen"
   },
   {
