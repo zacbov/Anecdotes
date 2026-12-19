@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 180,
- "reste": 625,
+ "fait": 181,
+ "reste": 624,
  "done": [
   {
    "slug": "parisette",
@@ -906,6 +906,12 @@
   {
    "slug": "pivoine",
    "name": "Pivoine officinale",
+   "date": "2026-12-19",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "plantain",
+   "name": "Plantain des sables",
    "date": "2026-12-19",
    "model": "gemini-3.8-flash"
   },
