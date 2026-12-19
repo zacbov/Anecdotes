@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 193,
- "reste": 612,
+ "fait": 197,
+ "reste": 608,
  "done": [
   {
    "slug": "parisette",
@@ -520,6 +520,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "gaude",
+   "name": "Gaude",
+   "date": "2026-12-19",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "genet",
    "name": "Genêt des teinturiers",
    "date": "2026-12-17",
@@ -1006,6 +1012,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "rauwolfia",
+   "name": "Rauwolfia",
+   "date": "2026-12-19",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "reglisse",
    "name": "Réglisse",
    "date": "2026-12-17",
@@ -1016,6 +1028,18 @@
    "name": "Reine des prés",
    "date": "2026-12-17",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "rhododendron",
+   "name": "Rhododendron ferrugineux",
+   "date": "2026-12-19",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "rhubarbe",
+   "name": "Rhubarbe de Chine",
+   "date": "2026-12-19",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "rooibos",
