@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 175,
- "reste": 630,
+ "fait": 176,
+ "reste": 629,
  "done": [
   {
    "slug": "parisette",
@@ -584,6 +584,12 @@
    "name": "Immortelle d'Italie",
    "date": "2026-12-17",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "jaborandi",
+   "name": "Jaborandi",
+   "date": "2026-12-19",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "jacinthe",
