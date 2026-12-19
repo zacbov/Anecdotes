@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 187,
- "reste": 618,
+ "fait": 193,
+ "reste": 612,
  "done": [
   {
    "slug": "parisette",
@@ -226,6 +226,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "bouton",
+   "name": "Bouton d'or",
+   "date": "2026-12-19",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "bruyere",
    "name": "Bruyère cendrée",
    "date": "2026-12-16",
@@ -236,6 +242,12 @@
    "name": "Bryone dioïque",
    "date": "2026-12-15",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "buisson",
+   "name": "Buisson ardent",
+   "date": "2026-12-19",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "cafe",
@@ -488,6 +500,12 @@
    "name": "Figuier",
    "date": "2026-12-17",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "fougere",
+   "name": "Fougère aigle",
+   "date": "2026-12-19",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "fusain",
@@ -960,6 +978,24 @@
   {
    "slug": "primevere",
    "name": "Primevère officinale",
+   "date": "2026-12-19",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "prunellier",
+   "name": "Prunellier",
+   "date": "2026-12-19",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "pulsatille",
+   "name": "Pulsatille",
+   "date": "2026-12-19",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "radis",
+   "name": "Radis noir",
    "date": "2026-12-19",
    "model": "gemini-4-helium"
   },
