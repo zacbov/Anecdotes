@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 146,
- "reste": 659,
+ "fait": 147,
+ "reste": 658,
  "done": [
   {
    "slug": "parisette",
@@ -710,6 +710,12 @@
    "name": "Monarde écarlate",
    "date": "2026-12-19",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "monstera",
+   "name": "Monstera",
+   "date": "2026-12-19",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "myrrhe",
