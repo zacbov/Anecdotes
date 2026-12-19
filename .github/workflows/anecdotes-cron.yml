@@ -38,7 +38,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           BATCH_SIZE: ${{ github.event.inputs.batch_size || '6' }}
-          MODELS: gemini-4-hydrogen,gemini-3.8-flash
+          MODELS: gemini-4-hydrogen,gemini-3.8-flash,gemini-4-helium
         run: python generator/generate.py
 
       - name: Commiter les nouveaux storyboards
