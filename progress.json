@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 152,
- "reste": 653,
+ "fait": 158,
+ "reste": 647,
  "done": [
   {
    "slug": "parisette",
@@ -586,6 +586,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "laurier-rose",
+   "name": "Laurier-rose",
+   "date": "2026-12-19",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "laurier",
    "name": "Laurier-sauce",
    "date": "2026-12-18",
@@ -742,8 +748,32 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "nanthe",
+   "name": "Œnanthe safranée",
+   "date": "2026-12-19",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "narcisse",
    "name": "Narcisse des poètes",
+   "date": "2026-12-19",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "noni",
+   "name": "Noni",
+   "date": "2026-12-19",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "olivier",
+   "name": "Olivier",
+   "date": "2026-12-19",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "onagre",
+   "name": "Onagre bisannuelle",
    "date": "2026-12-19",
    "model": "gemini-3.8-flash"
   },
@@ -835,6 +865,12 @@
    "slug": "soja",
    "name": "Soja",
    "date": "2026-12-17",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "tabac",
+   "name": "Tabac",
+   "date": "2026-12-19",
    "model": "gemini-3.8-flash"
   },
   {
