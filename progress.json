@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 181,
- "reste": 624,
+ "fait": 187,
+ "reste": 618,
  "done": [
   {
    "slug": "parisette",
@@ -328,6 +328,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "coleus",
+   "name": "Coleus de Forskal",
+   "date": "2026-12-19",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "concombre",
    "name": "Concombre d'âne",
    "date": "2026-12-16",
@@ -628,6 +634,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "laurier-cerise",
+   "name": "Laurier-cerise",
+   "date": "2026-12-19",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "laurier-rose",
    "name": "Laurier-rose",
    "date": "2026-12-19",
@@ -910,6 +922,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "plantain-majeur",
+   "name": "Plantain majeur",
+   "date": "2026-12-19",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "plantain",
    "name": "Plantain des sables",
    "date": "2026-12-19",
@@ -938,6 +956,12 @@
    "name": "Prêle des champs",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "primevere",
+   "name": "Primevère officinale",
+   "date": "2026-12-19",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "raisin",
@@ -974,6 +998,18 @@
    "name": "Salicaire",
    "date": "2026-12-18",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "sceau-salomon",
+   "name": "Sceau-de-Salomon odorant",
+   "date": "2026-12-19",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "sceau",
+   "name": "Sceau-de-Salomon multiflore",
+   "date": "2026-12-19",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "soja",
