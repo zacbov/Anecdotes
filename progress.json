@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 247,
- "reste": 558,
+ "fait": 248,
+ "reste": 557,
  "done": [
   {
    "slug": "parisette",
@@ -282,6 +282,12 @@
   {
    "slug": "camomille2",
    "name": "Grande camomille",
+   "date": "2026-12-20",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "canneberge",
+   "name": "Canneberge",
    "date": "2026-12-20",
    "model": "gemini-3.8-flash"
   },
