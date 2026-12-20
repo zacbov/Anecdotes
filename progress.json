@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 235,
- "reste": 570,
+ "fait": 238,
+ "reste": 567,
  "done": [
   {
    "slug": "parisette",
@@ -248,6 +248,12 @@
    "name": "Buisson ardent",
    "date": "2026-12-19",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "cacaoyer",
+   "name": "Cacaoyer",
+   "date": "2026-12-20",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "cafe",
@@ -1316,6 +1322,18 @@
    "name": "Théier",
    "date": "2026-12-15",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "thuya",
+   "name": "Thuya du Canada",
+   "date": "2026-12-20",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "thym",
+   "name": "Thym",
+   "date": "2026-12-20",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "tournesol",
