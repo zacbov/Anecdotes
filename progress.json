@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 248,
- "reste": 557,
+ "fait": 249,
+ "reste": 556,
  "done": [
   {
    "slug": "parisette",
@@ -955,6 +955,12 @@
    "slug": "myrrhe",
    "name": "Myrrhe",
    "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "myrtille",
+   "name": "Myrtille",
+   "date": "2026-12-20",
    "model": "gemini-3.8-flash"
   },
   {
