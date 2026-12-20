@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 209,
- "reste": 596,
+ "fait": 215,
+ "reste": 590,
  "done": [
   {
    "slug": "parisette",
@@ -1120,6 +1120,24 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "santoline",
+   "name": "Santoline petit-cyprès",
+   "date": "2026-12-20",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "saponaire",
+   "name": "Saponaire",
+   "date": "2026-12-20",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "sarriette",
+   "name": "Sarriette des montagnes",
+   "date": "2026-12-20",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "sauge-sclaree",
    "name": "Sauge sclarée",
    "date": "2026-12-20",
@@ -1148,6 +1166,24 @@
    "name": "Soja",
    "date": "2026-12-17",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "sureau-noir",
+   "name": "Sureau noir",
+   "date": "2026-12-20",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "sureau-rouge",
+   "name": "Sureau rouge",
+   "date": "2026-12-20",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "sureau",
+   "name": "Sureau yèble",
+   "date": "2026-12-20",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "tabac",
