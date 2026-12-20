@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 232,
- "reste": 573,
+ "fait": 234,
+ "reste": 571,
  "done": [
   {
    "slug": "parisette",
@@ -266,6 +266,12 @@
    "name": "Camomille matricaire",
    "date": "2026-12-18",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "camomille2",
+   "name": "Grande camomille",
+   "date": "2026-12-20",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "capselle",
@@ -1290,6 +1296,12 @@
   {
    "slug": "tamier",
    "name": "Tamier commun",
+   "date": "2026-12-20",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "tanaisie",
+   "name": "Tanaisie",
    "date": "2026-12-20",
    "model": "gemini-4-helium"
   },
