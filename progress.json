@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 240,
- "reste": 565,
+ "fait": 243,
+ "reste": 562,
  "done": [
   {
    "slug": "parisette",
@@ -284,6 +284,12 @@
    "name": "Capselle bourse-à-pasteur",
    "date": "2026-12-15",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "capucine",
+   "name": "Capucine",
+   "date": "2026-12-20",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "cardamome",
@@ -1357,6 +1363,18 @@
    "slug": "troene",
    "name": "Troène commun",
    "date": "2026-12-18",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "tussilage",
+   "name": "Tussilage",
+   "date": "2026-12-20",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "tylophora",
+   "name": "Tylophora",
+   "date": "2026-12-20",
    "model": "gemini-3.8-flash"
   },
   {
