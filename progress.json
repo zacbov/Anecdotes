@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 222,
- "reste": 583,
+ "fait": 228,
+ "reste": 577,
  "done": [
   {
    "slug": "parisette",
@@ -304,6 +304,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "cerisier",
+   "name": "Cerisier d'amour",
+   "date": "2026-12-20",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "chardon",
    "name": "Chardon-Marie",
    "date": "2026-12-20",
@@ -454,6 +460,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "douce",
+   "name": "Douce-amère",
+   "date": "2026-12-20",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "echinacee",
    "name": "Échinacée pourpre",
    "date": "2026-12-16",
@@ -559,6 +571,12 @@
    "slug": "gaude",
    "name": "Gaude",
    "date": "2026-12-19",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "genet-espagne",
+   "name": "Genêt d'Espagne",
+   "date": "2026-12-20",
    "model": "gemini-4-helium"
   },
   {
@@ -892,6 +910,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "noix",
+   "name": "Noix vomique",
+   "date": "2026-12-20",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "noni",
    "name": "Noni",
    "date": "2026-12-19",
@@ -1208,6 +1232,18 @@
    "name": "Soja",
    "date": "2026-12-17",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "sophora",
+   "name": "Sophora du Japon",
+   "date": "2026-12-20",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "sorbier",
+   "name": "Sorbier des oiseleurs",
+   "date": "2026-12-20",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "sureau-noir",
