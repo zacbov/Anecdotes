@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 249,
- "reste": 556,
+ "fait": 250,
+ "reste": 555,
  "done": [
   {
    "slug": "parisette",
@@ -1412,6 +1412,12 @@
    "name": "Tylophora",
    "date": "2026-12-20",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "valeriane",
+   "name": "Valériane",
+   "date": "2026-12-20",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "vergerette",
