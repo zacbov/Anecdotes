@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 243,
- "reste": 562,
+ "fait": 246,
+ "reste": 559,
  "done": [
   {
    "slug": "parisette",
@@ -122,6 +122,12 @@
    "name": "Agripaume",
    "date": "2026-12-18",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "ajonc",
+   "name": "Ajonc d'Europe",
+   "date": "2026-12-20",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "andrographis",
@@ -646,6 +652,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "griffe",
+   "name": "Griffe du chat",
+   "date": "2026-12-20",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "hamamelis",
    "name": "Hamamélis de Virginie",
    "date": "2026-12-17",
@@ -745,6 +757,12 @@
    "slug": "kratom",
    "name": "Kratom",
    "date": "2026-12-19",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "laitue",
+   "name": "Laitue de mer",
+   "date": "2026-12-20",
    "model": "gemini-3.8-flash"
   },
   {
