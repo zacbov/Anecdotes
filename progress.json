@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 229,
- "reste": 576,
+ "fait": 232,
+ "reste": 573,
  "done": [
   {
    "slug": "parisette",
@@ -370,6 +370,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "consoude",
+   "name": "Consoude",
+   "date": "2026-12-20",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "coquelicot",
    "name": "Coquelicot",
    "date": "2026-12-19",
@@ -668,6 +674,12 @@
    "name": "Hysope",
    "date": "2026-12-18",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "iboga",
+   "name": "Iboga",
+   "date": "2026-12-20",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "illet",
@@ -1274,6 +1286,12 @@
    "name": "Tabac",
    "date": "2026-12-19",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "tamier",
+   "name": "Tamier commun",
+   "date": "2026-12-20",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "theier",
