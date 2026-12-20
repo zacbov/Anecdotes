@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 215,
- "reste": 590,
+ "fait": 221,
+ "reste": 584,
  "done": [
   {
    "slug": "parisette",
@@ -301,6 +301,12 @@
    "slug": "centella-asiatique",
    "name": "Centella asiatique",
    "date": "2026-12-15",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "chardon",
+   "name": "Chardon-Marie",
+   "date": "2026-12-20",
    "model": "gemini-3.8-flash"
   },
   {
@@ -622,6 +628,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "herbe",
+   "name": "Herbe aux chantres",
+   "date": "2026-12-20",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "houblon",
    "name": "Houblon",
    "date": "2026-12-17",
@@ -842,6 +854,12 @@
    "name": "Moringa",
    "date": "2026-12-19",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "moutarde",
+   "name": "Moutarde blanche",
+   "date": "2026-12-20",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "murier",
@@ -1120,6 +1138,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "salsepareille",
+   "name": "Salsepareille",
+   "date": "2026-12-20",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "santoline",
    "name": "Santoline petit-cyprès",
    "date": "2026-12-20",
@@ -1160,6 +1184,18 @@
    "name": "Sceau-de-Salomon multiflore",
    "date": "2026-12-19",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "sene",
+   "name": "Séné",
+   "date": "2026-12-20",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "senecon",
+   "name": "Séneçon commun",
+   "date": "2026-12-20",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "soja",
