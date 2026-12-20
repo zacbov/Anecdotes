@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 239,
- "reste": 566,
+ "fait": 240,
+ "reste": 565,
  "done": [
   {
    "slug": "parisette",
@@ -1272,6 +1272,12 @@
   {
    "slug": "sorbier",
    "name": "Sorbier des oiseleurs",
+   "date": "2026-12-20",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "sumac",
+   "name": "Sumac vénéneux",
    "date": "2026-12-20",
    "model": "gemini-4-helium"
   },
