@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 250,
- "reste": 555,
+ "fait": 251,
+ "reste": 554,
  "done": [
   {
    "slug": "parisette",
@@ -1418,6 +1418,12 @@
    "name": "Valériane",
    "date": "2026-12-20",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "veratre",
+   "name": "Vératre blanc",
+   "date": "2026-12-20",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "vergerette",
