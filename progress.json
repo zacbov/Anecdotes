@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 246,
- "reste": 559,
+ "fait": 247,
+ "reste": 558,
  "done": [
   {
    "slug": "parisette",
@@ -1004,6 +1004,12 @@
    "name": "Orthosiphon",
    "date": "2026-12-19",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "ortie",
+   "name": "Ortie dioïque",
+   "date": "2026-12-20",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "pachypodium",
