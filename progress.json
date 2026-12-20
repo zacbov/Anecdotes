@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 203,
- "reste": 602,
+ "fait": 209,
+ "reste": 596,
  "done": [
   {
    "slug": "parisette",
@@ -518,6 +518,18 @@
    "name": "Fougère aigle",
    "date": "2026-12-19",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "fragon",
+   "name": "Fragon",
+   "date": "2026-12-20",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "framboisier",
+   "name": "Framboisier",
+   "date": "2026-12-20",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "fusain",
@@ -1060,6 +1072,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "ricin",
+   "name": "Ricin",
+   "date": "2026-12-20",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "robinier",
    "name": "Robinier faux-acacia",
    "date": "2026-12-20",
@@ -1084,6 +1102,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "rue",
+   "name": "Rue fétide",
+   "date": "2026-12-20",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "safran",
    "name": "Safran",
    "date": "2026-12-16",
@@ -1094,6 +1118,18 @@
    "name": "Salicaire",
    "date": "2026-12-18",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "sauge-sclaree",
+   "name": "Sauge sclarée",
+   "date": "2026-12-20",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "sauge",
+   "name": "Sauge officinale",
+   "date": "2026-12-20",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "sceau-salomon",
