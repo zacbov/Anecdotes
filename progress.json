@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 238,
- "reste": 567,
+ "fait": 239,
+ "reste": 566,
  "done": [
   {
    "slug": "parisette",
@@ -1332,6 +1332,12 @@
   {
    "slug": "thym",
    "name": "Thym",
+   "date": "2026-12-20",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "tilleul",
+   "name": "Tilleul à grandes feuilles",
    "date": "2026-12-20",
    "model": "gemini-4-helium"
   },
