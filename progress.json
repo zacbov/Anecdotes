@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 234,
- "reste": 571,
+ "fait": 235,
+ "reste": 570,
  "done": [
   {
    "slug": "parisette",
@@ -614,6 +614,12 @@
    "name": "Géranium herbe-à-Robert",
    "date": "2026-12-17",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "germandree",
+   "name": "Germandrée petit-chêne",
+   "date": "2026-12-20",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "ginkgo",
