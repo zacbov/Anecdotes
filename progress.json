@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 198,
- "reste": 607,
+ "fait": 203,
+ "reste": 602,
  "done": [
   {
    "slug": "parisette",
@@ -454,6 +454,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "eglantier",
+   "name": "Églantier",
+   "date": "2026-12-20",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "eleutherocoque",
    "name": "Éleuthérocoque",
    "date": "2026-12-16",
@@ -517,6 +523,12 @@
    "slug": "fusain",
    "name": "Fusain d'Europe",
    "date": "2026-12-16",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "garance",
+   "name": "Garance des teinturiers",
+   "date": "2026-12-20",
    "model": "gemini-4-hydrogen"
   },
   {
@@ -1045,6 +1057,24 @@
    "slug": "rhubarbe",
    "name": "Rhubarbe de Chine",
    "date": "2026-12-19",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "robinier",
+   "name": "Robinier faux-acacia",
+   "date": "2026-12-20",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "romarin",
+   "name": "Romarin",
+   "date": "2026-12-20",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "ronce",
+   "name": "Ronce",
+   "date": "2026-12-20",
    "model": "gemini-4-helium"
   },
   {
