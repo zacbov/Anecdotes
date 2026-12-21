@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 272,
- "reste": 533,
+ "fait": 276,
+ "reste": 529,
  "done": [
   {
    "slug": "parisette",
@@ -388,6 +388,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "cigue",
+   "name": "Cigüe vireuse",
+   "date": "2026-12-21",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "citronnier",
    "name": "Citronnier épineux",
    "date": "2026-12-16",
@@ -700,6 +706,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "guarana",
+   "name": "Guarana",
+   "date": "2026-12-21",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "gui",
    "name": "Gui",
    "date": "2026-12-21",
@@ -838,6 +850,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "laurier-jaune",
+   "name": "Laurier jaune",
+   "date": "2026-12-21",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "laurier-rose",
    "name": "Laurier-rose",
    "date": "2026-12-19",
@@ -932,6 +950,12 @@
    "name": "Margousier",
    "date": "2026-12-15",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "mate",
+   "name": "Maté",
+   "date": "2026-12-21",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "mauve",
