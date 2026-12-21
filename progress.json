@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 258,
- "reste": 547,
+ "fait": 262,
+ "reste": 543,
  "done": [
   {
    "slug": "parisette",
@@ -164,6 +164,12 @@
    "name": "Artichaut",
    "date": "2026-12-16",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "ashwagandha",
+   "name": "Ashwagandha",
+   "date": "2026-12-21",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "asperge",
@@ -658,10 +664,22 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "glycine",
+   "name": "Glycine de Chine",
+   "date": "2026-12-21",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "griffe",
    "name": "Griffe du chat",
    "date": "2026-12-20",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "gui",
+   "name": "Gui",
+   "date": "2026-12-21",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "hamamelis",
@@ -1142,6 +1160,12 @@
    "name": "Poivre noir",
    "date": "2026-12-19",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "poivrier",
+   "name": "Poivrier du Sichuan",
+   "date": "2026-12-21",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "populage",
