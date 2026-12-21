@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 270,
- "reste": 535,
+ "fait": 271,
+ "reste": 534,
  "done": [
   {
    "slug": "parisette",
@@ -896,6 +896,12 @@
    "name": "Lyciet de Barbarie",
    "date": "2026-12-18",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "lys",
+   "name": "Lys (genre Lilium)",
+   "date": "2026-12-21",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "lysimaque",
