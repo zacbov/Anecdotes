@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 251,
- "reste": 554,
+ "fait": 252,
+ "reste": 553,
  "done": [
   {
    "slug": "parisette",
@@ -914,6 +914,12 @@
    "name": "Mimule tacheté",
    "date": "2026-12-16",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "molene",
+   "name": "Molène bouillon-blanc",
+   "date": "2026-12-21",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "monarde",
