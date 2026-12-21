@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 252,
- "reste": 553,
+ "fait": 258,
+ "reste": 547,
  "done": [
   {
    "slug": "parisette",
@@ -1072,10 +1072,28 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "pensee",
+   "name": "Pensée sauvage",
+   "date": "2026-12-21",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "persil",
    "name": "Persil",
    "date": "2026-12-19",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "pervenche2",
+   "name": "Grande pervenche",
+   "date": "2026-12-21",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "pervenche3",
+   "name": "Petite pervenche",
+   "date": "2026-12-21",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "peyotl",
@@ -1454,6 +1472,24 @@
    "name": "Vigne-vierge du Japon",
    "date": "2026-12-19",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "violette",
+   "name": "Violette odorante",
+   "date": "2026-12-21",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "viorne-tin",
+   "name": "Viorne tin",
+   "date": "2026-12-21",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "viorne",
+   "name": "Viorne obier",
+   "date": "2026-12-21",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "viperine",
