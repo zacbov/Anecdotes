@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 262,
- "reste": 543,
+ "fait": 266,
+ "reste": 539,
  "done": [
   {
    "slug": "parisette",
@@ -610,6 +610,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "gattilier",
+   "name": "Gattilier",
+   "date": "2026-12-21",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "gaude",
    "name": "Gaude",
    "date": "2026-12-19",
@@ -650,6 +656,12 @@
    "name": "Germandrée petit-chêne",
    "date": "2026-12-20",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "gingembre",
+   "name": "Gingembre",
+   "date": "2026-12-21",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "ginkgo",
@@ -770,6 +782,12 @@
    "name": "Jasmin officinal",
    "date": "2026-12-18",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "jujubier",
+   "name": "Jujubier",
+   "date": "2026-12-21",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "kava",
@@ -1496,6 +1514,12 @@
    "name": "Vigne-vierge du Japon",
    "date": "2026-12-19",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "vigne3",
+   "name": "Vigne",
+   "date": "2026-12-21",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "violette",
