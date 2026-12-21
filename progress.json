@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 280,
- "reste": 525,
+ "fait": 281,
+ "reste": 524,
  "done": [
   {
    "slug": "parisette",
@@ -637,6 +637,12 @@
    "slug": "gaude",
    "name": "Gaude",
    "date": "2026-12-19",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "gaultherie",
+   "name": "Gaulthérie couchée",
+   "date": "2026-12-21",
    "model": "gemini-4-helium"
   },
   {
