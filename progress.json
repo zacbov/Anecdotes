@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 282,
- "reste": 523,
+ "fait": 283,
+ "reste": 522,
  "done": [
   {
    "slug": "parisette",
@@ -608,6 +608,12 @@
    "name": "Framboisier",
    "date": "2026-12-20",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "frene",
+   "name": "Frêne élevé",
+   "date": "2026-12-21",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "fusain",
