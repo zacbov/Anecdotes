@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 277,
- "reste": 528,
+ "fait": 280,
+ "reste": 525,
  "done": [
   {
    "slug": "parisette",
@@ -390,6 +390,12 @@
   {
    "slug": "cigue",
    "name": "Cigüe vireuse",
+   "date": "2026-12-21",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "cigue2",
+   "name": "Petite cigüe",
    "date": "2026-12-21",
    "model": "gemini-4-helium"
   },
@@ -898,6 +904,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "lis",
+   "name": "Lis glorieux",
+   "date": "2026-12-21",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "liveche",
    "name": "Livèche",
    "date": "2026-12-18",
@@ -1130,6 +1142,12 @@
    "name": "Pachypodium",
    "date": "2026-12-19",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "palmier",
+   "name": "Palmier de Floride",
+   "date": "2026-12-21",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "panais",
