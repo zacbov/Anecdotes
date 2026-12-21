@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 276,
- "reste": 529,
+ "fait": 277,
+ "reste": 528,
  "done": [
   {
    "slug": "parisette",
@@ -722,6 +722,12 @@
    "name": "Hamamélis de Virginie",
    "date": "2026-12-17",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "harmel",
+   "name": "Harmel",
+   "date": "2026-12-21",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "harpagophytum",
