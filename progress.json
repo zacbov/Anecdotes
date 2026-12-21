@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 281,
- "reste": 524,
+ "fait": 282,
+ "reste": 523,
  "done": [
   {
    "slug": "parisette",
@@ -1226,6 +1226,12 @@
    "name": "Pied-d'alouette oriental",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "piloselle",
+   "name": "Piloselle",
+   "date": "2026-12-21",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "pin",
