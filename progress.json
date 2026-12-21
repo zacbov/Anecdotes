@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 266,
- "reste": 539,
+ "fait": 268,
+ "reste": 537,
  "done": [
   {
    "slug": "parisette",
@@ -116,6 +116,12 @@
    "name": "Actée à grappes noires",
    "date": "2026-12-14",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "adonis",
+   "name": "Adonis printanier",
+   "date": "2026-12-21",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "agripaume",
@@ -678,6 +684,12 @@
   {
    "slug": "glycine",
    "name": "Glycine de Chine",
+   "date": "2026-12-21",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "gratiole",
+   "name": "Gratiole officinale",
    "date": "2026-12-21",
    "model": "gemini-4-helium"
   },
