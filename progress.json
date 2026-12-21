@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 269,
- "reste": 536,
+ "fait": 270,
+ "reste": 535,
  "done": [
   {
    "slug": "parisette",
@@ -878,6 +878,12 @@
    "name": "Lomatia tinctoria",
    "date": "2026-12-18",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "lupin",
+   "name": "Lupin (genre Lupinus)",
+   "date": "2026-12-21",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "lyciet-chine",
