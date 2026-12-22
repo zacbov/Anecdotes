@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 318,
- "reste": 487,
+ "fait": 321,
+ "reste": 484,
  "done": [
   {
    "slug": "parisette",
@@ -182,6 +182,12 @@
    "name": "Artichaut",
    "date": "2026-12-16",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "asaret",
+   "name": "Asaret d'Europe",
+   "date": "2026-12-22",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "ashwagandha",
@@ -548,6 +554,12 @@
    "name": "Curcuma",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "cyclamen-naples",
+   "name": "Cyclamen de Naples",
+   "date": "2026-12-22",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "cyclamen",
@@ -1808,6 +1820,12 @@
    "name": "Vergerette du Canada",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "veronique",
+   "name": "Véronique",
+   "date": "2026-12-22",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "vigne-vierge",
