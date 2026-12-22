@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 290,
- "reste": 515,
+ "fait": 294,
+ "reste": 511,
  "done": [
   {
    "slug": "parisette",
@@ -520,6 +520,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "daphne",
+   "name": "Daphné lauréole",
+   "date": "2026-12-22",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "dieffenbachia",
    "name": "Dieffenbachia",
    "date": "2026-12-16",
@@ -788,6 +794,12 @@
    "name": "Hellébore fétide",
    "date": "2026-12-17",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "hellebore2",
+   "name": "Hellébore",
+   "date": "2026-12-22",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "herbe",
@@ -1252,6 +1264,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "pied-alouette",
+   "name": "Pied-d'alouette",
+   "date": "2026-12-22",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "pied",
    "name": "Pied-d'alouette oriental",
    "date": "2026-12-16",
@@ -1316,6 +1334,12 @@
    "name": "Populage des marais",
    "date": "2026-12-15",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "pothos",
+   "name": "Pothos",
+   "date": "2026-12-22",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "prele",
