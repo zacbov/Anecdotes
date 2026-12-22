@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 296,
- "reste": 509,
+ "fait": 299,
+ "reste": 506,
  "done": [
   {
    "slug": "parisette",
@@ -254,6 +254,12 @@
    "name": "Bouton d'or",
    "date": "2026-12-19",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "brugmansia",
+   "name": "Brugmansia",
+   "date": "2026-12-22",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "bruyere",
@@ -1114,6 +1120,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "muscadier",
+   "name": "Muscadier",
+   "date": "2026-12-22",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "myrrhe",
    "name": "Myrrhe",
    "date": "2026-12-16",
@@ -1633,6 +1645,12 @@
    "slug": "tilleul",
    "name": "Tilleul à grandes feuilles",
    "date": "2026-12-20",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "tomate",
+   "name": "Tomate",
+   "date": "2026-12-22",
    "model": "gemini-4-helium"
   },
   {
