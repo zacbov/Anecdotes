@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 309,
- "reste": 496,
+ "fait": 311,
+ "reste": 494,
  "done": [
   {
    "slug": "parisette",
@@ -607,6 +607,12 @@
    "slug": "encens",
    "name": "Encens",
    "date": "2026-12-15",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "eucalyptus",
+   "name": "Eucalyptus",
+   "date": "2026-12-22",
    "model": "gemini-3.8-flash"
   },
   {
@@ -1478,6 +1484,12 @@
    "name": "Reine des prés",
    "date": "2026-12-17",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "renouee",
+   "name": "Renouée du Japon",
+   "date": "2026-12-22",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "rhododendron",
