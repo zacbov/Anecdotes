@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 294,
- "reste": 511,
+ "fait": 296,
+ "reste": 509,
  "done": [
   {
    "slug": "parisette",
@@ -434,6 +434,12 @@
    "name": "Colocasia (taro)",
    "date": "2026-12-22",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "coloquinte",
+   "name": "Coloquinte",
+   "date": "2026-12-22",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "concombre",
@@ -1368,6 +1374,12 @@
   {
    "slug": "prunier",
    "name": "Prunier d'Afrique",
+   "date": "2026-12-22",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "psilocybe",
+   "name": "Psilocybe",
    "date": "2026-12-22",
    "model": "gemini-4-helium"
   },
