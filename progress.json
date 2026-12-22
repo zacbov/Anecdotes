@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 311,
- "reste": 494,
+ "fait": 313,
+ "reste": 492,
  "done": [
   {
    "slug": "parisette",
@@ -658,6 +658,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "fougere-male",
+   "name": "Fougère mâle",
+   "date": "2026-12-22",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "fougere",
    "name": "Fougère aigle",
    "date": "2026-12-19",
@@ -1243,6 +1249,12 @@
    "slug": "ortie",
    "name": "Ortie dioïque",
    "date": "2026-12-20",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "osmonde",
+   "name": "Osmonde royale",
+   "date": "2026-12-22",
    "model": "gemini-4-helium"
   },
   {
