@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 315,
- "reste": 490,
+ "fait": 317,
+ "reste": 488,
  "done": [
   {
    "slug": "parisette",
@@ -250,6 +250,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "ble",
+   "name": "Blé tendre",
+   "date": "2026-12-22",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "bourdaine",
    "name": "Bourdaine",
    "date": "2026-12-17",
@@ -374,6 +380,12 @@
    "name": "Centella asiatique",
    "date": "2026-12-15",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "centranthe",
+   "name": "Centranthe rouge",
+   "date": "2026-12-22",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "cerisier",
