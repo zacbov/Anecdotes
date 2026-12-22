@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 307,
- "reste": 498,
+ "fait": 309,
+ "reste": 496,
  "done": [
   {
    "slug": "parisette",
@@ -1018,6 +1018,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "luzerne",
+   "name": "Luzerne",
+   "date": "2026-12-22",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "lyciet-chine",
    "name": "Lyciet de Chine",
    "date": "2026-12-18",
@@ -1706,6 +1712,12 @@
    "name": "Tournesol",
    "date": "2026-12-17",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "trefle",
+   "name": "Trèfle des prés",
+   "date": "2026-12-22",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "troene",
