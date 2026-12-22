@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 305,
- "reste": 500,
+ "fait": 307,
+ "reste": 498,
  "done": [
   {
    "slug": "parisette",
@@ -145,6 +145,12 @@
    "slug": "andrographis",
    "name": "Andrographis",
    "date": "2026-12-14",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "anemone",
+   "name": "Anémone des bois",
+   "date": "2026-12-22",
    "model": "gemini-3.8-flash"
   },
   {
@@ -878,6 +884,12 @@
    "name": "Jaborandi",
    "date": "2026-12-19",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "jacinthe-bois",
+   "name": "Jacinthe des bois",
+   "date": "2026-12-22",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "jacinthe",
