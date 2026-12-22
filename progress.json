@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 300,
- "reste": 505,
+ "fait": 302,
+ "reste": 503,
  "done": [
   {
    "slug": "parisette",
@@ -470,6 +470,18 @@
    "name": "Coqueret alkékenge",
    "date": "2026-12-19",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "coriandre",
+   "name": "Coriandre",
+   "date": "2026-12-22",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "cornouiller",
+   "name": "Cornouiller sanguin",
+   "date": "2026-12-22",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "corroyere",
