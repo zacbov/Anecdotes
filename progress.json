@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 317,
- "reste": 488,
+ "fait": 318,
+ "reste": 487,
  "done": [
   {
    "slug": "parisette",
@@ -1328,6 +1328,12 @@
    "name": "Pensée sauvage",
    "date": "2026-12-21",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "perce",
+   "name": "Perce-neige",
+   "date": "2026-12-22",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "persil",
