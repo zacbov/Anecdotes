@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 284,
- "reste": 521,
+ "fait": 286,
+ "reste": 519,
  "done": [
   {
    "slug": "parisette",
@@ -280,6 +280,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "caladium",
+   "name": "Caladium",
+   "date": "2026-12-22",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "callune",
    "name": "Callune",
    "date": "2026-12-15",
@@ -416,6 +422,12 @@
    "name": "Coleus de Forskal",
    "date": "2026-12-19",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "colocasia",
+   "name": "Colocasia (taro)",
+   "date": "2026-12-22",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "concombre",
