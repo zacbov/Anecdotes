@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 286,
- "reste": 519,
+ "fait": 290,
+ "reste": 515,
  "done": [
   {
    "slug": "parisette",
@@ -134,6 +134,12 @@
    "name": "Ajonc d'Europe",
    "date": "2026-12-20",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "alocasia",
+   "name": "Alocasia",
+   "date": "2026-12-22",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "andrographis",
@@ -1240,6 +1246,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "philodendron",
+   "name": "Philodendron",
+   "date": "2026-12-22",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "pied",
    "name": "Pied-d'alouette oriental",
    "date": "2026-12-16",
@@ -1310,6 +1322,12 @@
    "name": "Prêle des champs",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "primevere-obconique",
+   "name": "Primevère obconique",
+   "date": "2026-12-22",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "primevere",
@@ -1501,6 +1519,12 @@
    "slug": "sorbier",
    "name": "Sorbier des oiseleurs",
    "date": "2026-12-20",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "spatiphyllum",
+   "name": "Spatiphyllum",
+   "date": "2026-12-22",
    "model": "gemini-4-helium"
   },
   {
