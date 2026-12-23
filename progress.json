@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 337,
- "reste": 468,
+ "fait": 338,
+ "reste": 467,
  "done": [
   {
    "slug": "parisette",
@@ -1184,6 +1184,12 @@
    "name": "Margousier",
    "date": "2026-12-15",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "marguerite",
+   "name": "Marguerite commune",
+   "date": "2026-12-23",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "mate",
