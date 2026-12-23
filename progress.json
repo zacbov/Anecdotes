@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 342,
- "reste": 463,
+ "fait": 344,
+ "reste": 461,
  "done": [
   {
    "slug": "parisette",
@@ -182,6 +182,12 @@
    "name": "Anthémis des teinturiers",
    "date": "2026-12-14",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "arabette",
+   "name": "Arabette du Caucase",
+   "date": "2026-12-23",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "arachide",
@@ -728,6 +734,12 @@
    "name": "Fougère du chêne",
    "date": "2026-12-23",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "fougere-femelle",
+   "name": "Fougère femelle",
+   "date": "2026-12-23",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "fougere-male",
