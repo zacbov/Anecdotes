@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 321,
- "reste": 484,
+ "fait": 322,
+ "reste": 483,
  "done": [
   {
    "slug": "parisette",
@@ -110,6 +110,12 @@
    "name": "Arum d'Italie",
    "date": "2026-12-14",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "acore",
+   "name": "Acore graminé",
+   "date": "2026-12-23",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "actee-grappes",
