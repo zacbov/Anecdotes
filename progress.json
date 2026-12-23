@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 336,
- "reste": 469,
+ "fait": 337,
+ "reste": 468,
  "done": [
   {
    "slug": "parisette",
@@ -1081,6 +1081,12 @@
    "slug": "lierre",
    "name": "Lierre terrestre",
    "date": "2026-12-17",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "lilas",
+   "name": "Lilas commun",
+   "date": "2026-12-23",
    "model": "gemini-3.8-flash"
   },
   {
