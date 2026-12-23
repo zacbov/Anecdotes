@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 333,
- "reste": 472,
+ "fait": 336,
+ "reste": 469,
  "done": [
   {
    "slug": "parisette",
@@ -538,6 +538,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "coronille",
+   "name": "Coronille de Valence",
+   "date": "2026-12-23",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "corroyere",
    "name": "Corroyère à feuilles de myrte",
    "date": "2026-12-16",
@@ -596,6 +602,12 @@
    "name": "Cytise faux-ébénier",
    "date": "2026-12-18",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "dactyle",
+   "name": "Dactyle aggloméré",
+   "date": "2026-12-23",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "dahlia",
@@ -734,6 +746,12 @@
    "name": "Fragon",
    "date": "2026-12-20",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "fraisier",
+   "name": "Fraisier des bois",
+   "date": "2026-12-23",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "framboisier",
