@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 322,
- "reste": 483,
+ "fait": 324,
+ "reste": 481,
  "done": [
   {
    "slug": "parisette",
@@ -158,6 +158,12 @@
    "name": "Anémone des bois",
    "date": "2026-12-22",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "angelique",
+   "name": "Angélique des bois",
+   "date": "2026-12-23",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "anis",
@@ -860,6 +866,12 @@
    "name": "Hélénie d'automne",
    "date": "2026-12-17",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "heliantheme",
+   "name": "Hélianthème",
+   "date": "2026-12-23",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "hellebore-noir",
