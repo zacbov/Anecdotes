@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 344,
- "reste": 461,
+ "fait": 348,
+ "reste": 457,
  "done": [
   {
    "slug": "parisette",
@@ -256,6 +256,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "baguenaudier",
+   "name": "Baguenaudier",
+   "date": "2026-12-23",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "baumier",
    "name": "Baumier du Pérou",
    "date": "2026-12-19",
@@ -296,6 +302,12 @@
    "name": "Bouton d'or",
    "date": "2026-12-19",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "brome",
+   "name": "Brome stérile",
+   "date": "2026-12-23",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "brugmansia",
@@ -370,6 +382,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "canne",
+   "name": "Canne à sucre",
+   "date": "2026-12-23",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "canneberge",
    "name": "Canneberge",
    "date": "2026-12-20",
@@ -385,6 +403,12 @@
    "slug": "capucine",
    "name": "Capucine",
    "date": "2026-12-20",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "cardamome-noire",
+   "name": "Cardamome noire",
+   "date": "2026-12-23",
    "model": "gemini-4-helium"
   },
   {
