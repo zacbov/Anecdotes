@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 330,
- "reste": 475,
+ "fait": 332,
+ "reste": 473,
  "done": [
   {
    "slug": "parisette",
@@ -1474,6 +1474,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "plaqueminier",
+   "name": "Plaqueminier (Kaki)",
+   "date": "2026-12-23",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "pois",
    "name": "Pois mascate",
    "date": "2026-12-19",
@@ -1705,6 +1711,12 @@
    "slug": "sceau",
    "name": "Sceau-de-Salomon multiflore",
    "date": "2026-12-19",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "scutellaire",
+   "name": "Scutellaire de Baïkal",
+   "date": "2026-12-23",
    "model": "gemini-4-helium"
   },
   {
