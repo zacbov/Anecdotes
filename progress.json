@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 332,
- "reste": 473,
+ "fait": 333,
+ "reste": 472,
  "done": [
   {
    "slug": "parisette",
@@ -1777,6 +1777,12 @@
    "slug": "sureau",
    "name": "Sureau yèble",
    "date": "2026-12-20",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "sureau2",
+   "name": "Sureau noir 'Aurea'",
+   "date": "2026-12-23",
    "model": "gemini-4-helium"
   },
   {
