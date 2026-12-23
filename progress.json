@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 338,
- "reste": 467,
+ "fait": 341,
+ "reste": 464,
  "done": [
   {
    "slug": "parisette",
@@ -1330,6 +1330,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "noyer",
+   "name": "Noyer commun",
+   "date": "2026-12-23",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "olivier",
    "name": "Olivier",
    "date": "2026-12-19",
@@ -1393,6 +1399,12 @@
    "slug": "panicaut",
    "name": "Panicaut maritime",
    "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "paquerette",
+   "name": "Pâquerette vivace",
+   "date": "2026-12-23",
    "model": "gemini-3.8-flash"
   },
   {
@@ -1484,6 +1496,12 @@
    "name": "Pin sylvestre",
    "date": "2026-12-19",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "pissenlit",
+   "name": "Pissenlit officinal",
+   "date": "2026-12-23",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "pivoine",
