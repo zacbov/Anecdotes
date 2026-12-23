@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 324,
- "reste": 481,
+ "fait": 326,
+ "reste": 479,
  "done": [
   {
    "slug": "parisette",
@@ -302,6 +302,12 @@
    "name": "Bryone dioïque",
    "date": "2026-12-15",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "bugle",
+   "name": "Bugle rampante",
+   "date": "2026-12-23",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "buisson",
@@ -1064,6 +1070,12 @@
    "name": "Lomatia tinctoria",
    "date": "2026-12-18",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "luculia",
+   "name": "Luculia",
+   "date": "2026-12-23",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "lupin",
