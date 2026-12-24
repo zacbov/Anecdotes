@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 393,
- "reste": 412,
+ "fait": 394,
+ "reste": 411,
  "done": [
   {
    "slug": "parisette",
@@ -1537,6 +1537,12 @@
    "slug": "narcisse",
    "name": "Narcisse des poètes",
    "date": "2026-12-19",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "nielle",
+   "name": "Nielle des blés",
+   "date": "2026-12-24",
    "model": "gemini-3.8-flash"
   },
   {
