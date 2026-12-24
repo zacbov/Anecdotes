@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 391,
- "reste": 414,
+ "fait": 392,
+ "reste": 413,
  "done": [
   {
    "slug": "parisette",
@@ -139,6 +139,12 @@
    "slug": "adonis",
    "name": "Adonis printanier",
    "date": "2026-12-21",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "agave",
+   "name": "Agave d'Amérique",
+   "date": "2026-12-24",
    "model": "gemini-4-helium"
   },
   {
