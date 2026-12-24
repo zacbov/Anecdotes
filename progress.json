@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 387,
- "reste": 418,
+ "fait": 388,
+ "reste": 417,
  "done": [
   {
    "slug": "parisette",
@@ -752,6 +752,12 @@
    "name": "Encens",
    "date": "2026-12-15",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "erable",
+   "name": "Érable sycomore",
+   "date": "2026-12-24",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "eucalyptus",
