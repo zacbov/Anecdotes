@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 382,
- "reste": 423,
+ "fait": 383,
+ "reste": 422,
  "done": [
   {
    "slug": "parisette",
@@ -2005,6 +2005,12 @@
    "slug": "scutellaire",
    "name": "Scutellaire de Baïkal",
    "date": "2026-12-23",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "selagine",
+   "name": "Sélagine",
+   "date": "2026-12-24",
    "model": "gemini-4-helium"
   },
   {
