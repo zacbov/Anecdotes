@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 365,
- "reste": 440,
+ "fait": 371,
+ "reste": 434,
  "done": [
   {
    "slug": "parisette",
@@ -688,6 +688,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "dent",
+   "name": "Dent-de-chien",
+   "date": "2026-12-24",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "dieffenbachia",
    "name": "Dieffenbachia",
    "date": "2026-12-16",
@@ -1246,6 +1252,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "liseron",
+   "name": "Liseron des champs",
+   "date": "2026-12-24",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "liveche",
    "name": "Livèche",
    "date": "2026-12-18",
@@ -1288,6 +1300,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "lycoris",
+   "name": "Lycoris rouge",
+   "date": "2026-12-24",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "lys",
    "name": "Lys (genre Lilium)",
    "date": "2026-12-21",
@@ -1298,6 +1316,12 @@
    "name": "Lysimaque commune",
    "date": "2026-12-18",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "magnolia",
+   "name": "Magnolia officinal",
+   "date": "2026-12-24",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "mahonia",
@@ -1396,6 +1420,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "monnaie",
+   "name": "Monnaie du Pape",
+   "date": "2026-12-24",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "monstera",
    "name": "Monstera",
    "date": "2026-12-19",
@@ -1430,6 +1460,12 @@
    "name": "Muscadier",
    "date": "2026-12-22",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "muscari",
+   "name": "Muscari d'Arménie",
+   "date": "2026-12-24",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "myrrhe",
