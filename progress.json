@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 395,
- "reste": 410,
+ "fait": 396,
+ "reste": 409,
  "done": [
   {
    "slug": "parisette",
@@ -1567,6 +1567,12 @@
    "slug": "noyer",
    "name": "Noyer commun",
    "date": "2026-12-23",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "oignon",
+   "name": "Oignon",
+   "date": "2026-12-24",
    "model": "gemini-4-helium"
   },
   {
