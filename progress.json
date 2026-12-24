@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 349,
- "reste": 456,
+ "fait": 350,
+ "reste": 455,
  "done": [
   {
    "slug": "parisette",
@@ -488,6 +488,12 @@
    "name": "Chèvrefeuille du Japon",
    "date": "2026-12-18",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "chiendent",
+   "name": "Chiendent commun",
+   "date": "2026-12-24",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "chondrodendron",
