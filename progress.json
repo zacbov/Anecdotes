@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 380,
- "reste": 425,
+ "fait": 382,
+ "reste": 423,
  "done": [
   {
    "slug": "parisette",
@@ -1990,6 +1990,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "scolopendre",
+   "name": "Scolopendre",
+   "date": "2026-12-24",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "scrofulaire",
    "name": "Scrofulaire noueuse",
    "date": "2026-12-24",
@@ -2030,6 +2036,12 @@
    "name": "Sorbier des oiseleurs",
    "date": "2026-12-20",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "sorgho",
+   "name": "Sorgho",
+   "date": "2026-12-24",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "spatiphyllum",
