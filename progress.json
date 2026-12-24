@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 396,
- "reste": 409,
+ "fait": 398,
+ "reste": 407,
  "done": [
   {
    "slug": "parisette",
@@ -158,6 +158,18 @@
    "name": "Aigremoine eupatoire",
    "date": "2026-12-24",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "ail-cultive",
+   "name": "Ail cultivé",
+   "date": "2026-12-24",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "ail-ours",
+   "name": "Ail des ours",
+   "date": "2026-12-24",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "ajonc",
