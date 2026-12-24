@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 394,
- "reste": 411,
+ "fait": 395,
+ "reste": 410,
  "done": [
   {
    "slug": "parisette",
@@ -163,6 +163,12 @@
    "slug": "ajonc",
    "name": "Ajonc d'Europe",
    "date": "2026-12-20",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "alchemille",
+   "name": "Alchémille commune",
+   "date": "2026-12-24",
    "model": "gemini-4-helium"
   },
   {
