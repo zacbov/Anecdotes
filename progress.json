@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 392,
- "reste": 413,
+ "fait": 393,
+ "reste": 412,
  "done": [
   {
    "slug": "parisette",
@@ -152,6 +152,12 @@
    "name": "Agripaume",
    "date": "2026-12-18",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "aigremoine",
+   "name": "Aigremoine eupatoire",
+   "date": "2026-12-24",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "ajonc",
