@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 353,
- "reste": 452,
+ "fait": 359,
+ "reste": 446,
  "done": [
   {
    "slug": "parisette",
@@ -400,6 +400,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "capillaire",
+   "name": "Capillaire de Montpellier",
+   "date": "2026-12-24",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "capselle",
    "name": "Capselle bourse-à-pasteur",
    "date": "2026-12-15",
@@ -517,6 +523,12 @@
    "slug": "cigue2",
    "name": "Petite cigüe",
    "date": "2026-12-21",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "citronnelle",
+   "name": "Citronnelle de Madagascar",
+   "date": "2026-12-24",
    "model": "gemini-4-helium"
   },
   {
@@ -838,6 +850,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "gaillet",
+   "name": "Gaillet croisette",
+   "date": "2026-12-24",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "garance",
    "name": "Garance des teinturiers",
    "date": "2026-12-20",
@@ -886,6 +904,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "gentiane",
+   "name": "Gentiane jaune",
+   "date": "2026-12-24",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "geranium-rosat",
    "name": "Géranium rosat",
    "date": "2026-12-19",
@@ -920,6 +944,12 @@
    "name": "Ginseng",
    "date": "2026-12-19",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "giroflee",
+   "name": "Giroflée des murailles",
+   "date": "2026-12-24",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "glycine",
@@ -1616,6 +1646,12 @@
    "name": "Poivrier du Sichuan",
    "date": "2026-12-21",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "polystic",
+   "name": "Polystic à soies",
+   "date": "2026-12-24",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "pomme",
