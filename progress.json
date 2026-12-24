@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 383,
- "reste": 422,
+ "fait": 384,
+ "reste": 421,
  "done": [
   {
    "slug": "parisette",
@@ -284,6 +284,12 @@
    "name": "Bigaradier",
    "date": "2026-12-16",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "bignone",
+   "name": "Bignone à vrilles",
+   "date": "2026-12-24",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "ble",
