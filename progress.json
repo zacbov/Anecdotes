@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 351,
- "reste": 454,
+ "fait": 353,
+ "reste": 452,
  "done": [
   {
    "slug": "parisette",
@@ -550,6 +550,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "compagnon",
+   "name": "Compagnon blanc",
+   "date": "2026-12-24",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "concombre",
    "name": "Concombre d'âne",
    "date": "2026-12-16",
@@ -800,6 +806,12 @@
    "name": "Fragon",
    "date": "2026-12-20",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "fraisier-indes",
+   "name": "Fraisier des Indes",
+   "date": "2026-12-24",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "fraisier",
