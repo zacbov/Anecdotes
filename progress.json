@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 375,
- "reste": 430,
+ "fait": 380,
+ "reste": 425,
  "done": [
   {
    "slug": "parisette",
@@ -1594,6 +1594,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "parasol",
+   "name": "Parasol chinois",
+   "date": "2026-12-24",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "parietaire",
    "name": "Pariétaire",
    "date": "2026-12-19",
@@ -1894,6 +1900,18 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "roquette",
+   "name": "Roquette vivace",
+   "date": "2026-12-24",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "roseau",
+   "name": "Roseau commun",
+   "date": "2026-12-24",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "rue",
    "name": "Rue fétide",
    "date": "2026-12-20",
@@ -1915,6 +1933,12 @@
    "slug": "salsepareille",
    "name": "Salsepareille",
    "date": "2026-12-20",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "salsifis",
+   "name": "Salsifis cultivé",
+   "date": "2026-12-24",
    "model": "gemini-4-helium"
   },
   {
@@ -1963,6 +1987,12 @@
    "slug": "sceau",
    "name": "Sceau-de-Salomon multiflore",
    "date": "2026-12-19",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "scrofulaire",
+   "name": "Scrofulaire noueuse",
+   "date": "2026-12-24",
    "model": "gemini-4-helium"
   },
   {
