@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 385,
- "reste": 420,
+ "fait": 387,
+ "reste": 418,
  "done": [
   {
    "slug": "parisette",
@@ -542,6 +542,12 @@
    "name": "Citronnier épineux",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "cladonie",
+   "name": "Cladonie poudrière",
+   "date": "2026-12-24",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "coca",
@@ -2060,6 +2066,12 @@
    "name": "Spatiphyllum",
    "date": "2026-12-22",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "sphaigne",
+   "name": "Sphaigne des marais",
+   "date": "2026-12-24",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "sumac",
