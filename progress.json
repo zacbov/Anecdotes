@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 388,
- "reste": 417,
+ "fait": 390,
+ "reste": 415,
  "done": [
   {
    "slug": "parisette",
@@ -110,6 +110,18 @@
    "name": "Arum d'Italie",
    "date": "2026-12-14",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "achillee",
+   "name": "Achillée millefeuille",
+   "date": "2026-12-24",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "aconit",
+   "name": "Aconit tue-loup",
+   "date": "2026-12-24",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "acore",
