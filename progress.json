@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 390,
- "reste": 415,
+ "fait": 391,
+ "reste": 414,
  "done": [
   {
    "slug": "parisette",
@@ -1381,6 +1381,12 @@
    "slug": "marguerite",
    "name": "Marguerite commune",
    "date": "2026-12-23",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "marronnier",
+   "name": "Marronnier d'Inde",
+   "date": "2026-12-24",
    "model": "gemini-4-helium"
   },
   {
