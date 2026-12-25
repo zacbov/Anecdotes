@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 409,
- "reste": 396,
+ "fait": 415,
+ "reste": 390,
  "done": [
   {
    "slug": "parisette",
@@ -109,6 +109,12 @@
    "slug": "arum-italie",
    "name": "Arum d'Italie",
    "date": "2026-12-14",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "absinthe",
+   "name": "Absinthe",
+   "date": "2026-12-25",
    "model": "gemini-3.8-flash"
   },
   {
@@ -274,10 +280,28 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "armoise",
+   "name": "Armoise commune",
+   "date": "2026-12-25",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "arnica",
+   "name": "Arnica des montagnes",
+   "date": "2026-12-25",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "artichaut",
    "name": "Artichaut",
    "date": "2026-12-16",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "arum-tachete",
+   "name": "Arum tacheté",
+   "date": "2026-12-25",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "asaret",
@@ -374,6 +398,12 @@
    "name": "Blé tendre",
    "date": "2026-12-22",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "bouleau",
+   "name": "Bouleau verruqueux",
+   "date": "2026-12-25",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "bourdaine",
@@ -842,6 +872,12 @@
    "name": "Encens",
    "date": "2026-12-15",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "epine",
+   "name": "Épine-vinette",
+   "date": "2026-12-25",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "erable",
