@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 443,
- "reste": 362,
+ "fait": 444,
+ "reste": 361,
  "done": [
   {
    "slug": "parisette",
@@ -1447,6 +1447,12 @@
    "slug": "kratom",
    "name": "Kratom",
    "date": "2026-12-19",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "lactaire",
+   "name": "Lactaire délicieux",
+   "date": "2026-12-25",
    "model": "gemini-3.8-flash"
   },
   {
