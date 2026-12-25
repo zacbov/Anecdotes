@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 432,
- "reste": 373,
+ "fait": 434,
+ "reste": 371,
  "done": [
   {
    "slug": "parisette",
@@ -200,6 +200,18 @@
    "name": "Alocasia",
    "date": "2026-12-22",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "amanite-tue",
+   "name": "Amanite tue-mouches",
+   "date": "2026-12-25",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "amanite",
+   "name": "Amanite des Césars",
+   "date": "2026-12-25",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "ambroisie",
