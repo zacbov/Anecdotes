@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 444,
- "reste": 361,
+ "fait": 445,
+ "reste": 360,
  "done": [
   {
    "slug": "parisette",
@@ -1514,6 +1514,12 @@
    "name": "Lavande vraie",
    "date": "2026-12-18",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "lepiote",
+   "name": "Lépiote élevée",
+   "date": "2026-12-25",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "lierre-grimpant",
