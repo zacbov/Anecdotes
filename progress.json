@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 419,
- "reste": 386,
+ "fait": 422,
+ "reste": 383,
  "done": [
   {
    "slug": "parisette",
@@ -400,6 +400,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "bleuet",
+   "name": "Bleuet",
+   "date": "2026-12-25",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "bouleau",
    "name": "Bouleau verruqueux",
    "date": "2026-12-25",
@@ -574,6 +580,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "carvi",
+   "name": "Carvi",
+   "date": "2026-12-25",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "cassis",
    "name": "Cassis",
    "date": "2026-12-19",
@@ -608,6 +620,12 @@
    "name": "Cerisier d'amour",
    "date": "2026-12-20",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "chanvre",
+   "name": "Chanvre",
+   "date": "2026-12-25",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "chardon",
