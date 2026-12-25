@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 439,
- "reste": 366,
+ "fait": 440,
+ "reste": 365,
  "done": [
   {
    "slug": "parisette",
@@ -2480,6 +2480,12 @@
    "name": "Troène commun",
    "date": "2026-12-18",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "trompette",
+   "name": "Trompette des morts",
+   "date": "2026-12-25",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "tulipe",
