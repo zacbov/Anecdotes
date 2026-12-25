@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 445,
- "reste": 360,
+ "fait": 446,
+ "reste": 359,
  "done": [
   {
    "slug": "parisette",
@@ -1748,6 +1748,12 @@
    "name": "Morelle noire",
    "date": "2026-12-20",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "morille",
+   "name": "Morille conique",
+   "date": "2026-12-25",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "moringa",
