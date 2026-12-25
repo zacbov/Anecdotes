@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 415,
- "reste": 390,
+ "fait": 419,
+ "reste": 386,
  "done": [
   {
    "slug": "parisette",
@@ -412,6 +412,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "bourrache",
+   "name": "Bourrache",
+   "date": "2026-12-25",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "bouton",
    "name": "Bouton d'or",
    "date": "2026-12-19",
@@ -445,6 +451,12 @@
    "slug": "bugle",
    "name": "Bugle rampante",
    "date": "2026-12-23",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "buis",
+   "name": "Buis commun",
+   "date": "2026-12-25",
    "model": "gemini-4-helium"
   },
   {
@@ -1600,6 +1612,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "moutarde-noire",
+   "name": "Moutarde noire",
+   "date": "2026-12-25",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "moutarde",
    "name": "Moutarde blanche",
    "date": "2026-12-20",
@@ -2222,6 +2240,12 @@
    "name": "Sorgho",
    "date": "2026-12-24",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "souci",
+   "name": "Souci officinal",
+   "date": "2026-12-25",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "spatiphyllum",
