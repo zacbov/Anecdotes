@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 399,
- "reste": 406,
+ "fait": 404,
+ "reste": 401,
  "done": [
   {
    "slug": "parisette",
@@ -190,10 +190,28 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "ambroisie",
+   "name": "Ambroisie à feuilles d'armoise",
+   "date": "2026-12-25",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "amicie",
    "name": "Amicie",
    "date": "2026-12-23",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "ammi",
+   "name": "Ammi élevé",
+   "date": "2026-12-25",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "ancolie",
+   "name": "Ancolie commune",
+   "date": "2026-12-25",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "andrographis",
@@ -212,6 +230,12 @@
    "name": "Angélique des bois",
    "date": "2026-12-23",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "angelique2",
+   "name": "Angélique officinale",
+   "date": "2026-12-25",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "anis",
@@ -1058,6 +1082,12 @@
    "name": "Gui",
    "date": "2026-12-21",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "guimauve",
+   "name": "Guimauve officinale",
+   "date": "2026-12-25",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "hamamelis",
