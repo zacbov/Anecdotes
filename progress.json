@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 426,
- "reste": 379,
+ "fait": 432,
+ "reste": 373,
  "done": [
   {
    "slug": "parisette",
@@ -145,6 +145,12 @@
    "slug": "adonis",
    "name": "Adonis printanier",
    "date": "2026-12-21",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "agaric",
+   "name": "Agaric champêtre",
+   "date": "2026-12-25",
    "model": "gemini-4-helium"
   },
   {
@@ -328,6 +334,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "aubepine",
+   "name": "Aubépine",
+   "date": "2026-12-25",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "aucuba",
    "name": "Aucuba du Japon",
    "date": "2026-12-15",
@@ -402,6 +414,12 @@
   {
    "slug": "bleuet",
    "name": "Bleuet",
+   "date": "2026-12-25",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "bois",
+   "name": "Bois-joli",
    "date": "2026-12-25",
    "model": "gemini-4-helium"
   },
@@ -718,10 +736,22 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "citrouille",
+   "name": "Citrouille",
+   "date": "2026-12-25",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "cladonie",
    "name": "Cladonie poudrière",
    "date": "2026-12-24",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "clematite",
+   "name": "Clématite des haies",
+   "date": "2026-12-25",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "coca",
@@ -1088,6 +1118,12 @@
    "name": "Gaulthérie couchée",
    "date": "2026-12-21",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "genet-balais",
+   "name": "Genêt à balais",
+   "date": "2026-12-25",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "genet-espagne",
