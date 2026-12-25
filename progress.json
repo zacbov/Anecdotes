@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 442,
- "reste": 363,
+ "fait": 443,
+ "reste": 362,
  "done": [
   {
    "slug": "parisette",
@@ -1988,6 +1988,12 @@
    "name": "Pied-d'alouette",
    "date": "2026-12-22",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "pied-mouton",
+   "name": "Pied-de-mouton",
+   "date": "2026-12-25",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "pied",
