@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 422,
- "reste": 383,
+ "fait": 426,
+ "reste": 379,
  "done": [
   {
    "slug": "parisette",
@@ -508,6 +508,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "camomille-romaine",
+   "name": "Camomille romaine",
+   "date": "2026-12-25",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "camomille",
    "name": "Camomille matricaire",
    "date": "2026-12-18",
@@ -634,6 +640,18 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "chataignier",
+   "name": "Châtaignier",
+   "date": "2026-12-25",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "chelidoine",
+   "name": "Grande chélidoine",
+   "date": "2026-12-25",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "chenopode",
    "name": "Chénopode bon-Henri",
    "date": "2026-12-15",
@@ -655,6 +673,12 @@
    "slug": "chevrefeuille",
    "name": "Chèvrefeuille du Japon",
    "date": "2026-12-18",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "chicoree",
+   "name": "Chicorée sauvage",
+   "date": "2026-12-25",
    "model": "gemini-3.8-flash"
   },
   {
