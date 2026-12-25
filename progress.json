@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 438,
- "reste": 367,
+ "fait": 439,
+ "reste": 366,
  "done": [
   {
    "slug": "parisette",
@@ -860,6 +860,12 @@
    "name": "Corroyère à feuilles de myrte",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "cortinaire",
+   "name": "Cortinaire couleur de rocou",
+   "date": "2026-12-25",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "cosmos",
