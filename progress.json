@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 440,
- "reste": 365,
+ "fait": 442,
+ "reste": 363,
  "done": [
   {
    "slug": "parisette",
@@ -1126,6 +1126,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "galere",
+   "name": "Galère marginée",
+   "date": "2026-12-25",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "garance",
    "name": "Garance des teinturiers",
    "date": "2026-12-20",
@@ -1280,6 +1286,12 @@
    "name": "Guimauve officinale",
    "date": "2026-12-25",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "gyromitre",
+   "name": "Gyromitre",
+   "date": "2026-12-25",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "hamamelis",
