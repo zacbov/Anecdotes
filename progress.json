@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 404,
- "reste": 401,
+ "fait": 409,
+ "reste": 396,
  "done": [
   {
    "slug": "parisette",
@@ -262,6 +262,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "arbousier",
+   "name": "Arbousier",
+   "date": "2026-12-25",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "arbre",
    "name": "Arbre à thé",
    "date": "2026-12-18",
@@ -325,6 +331,12 @@
    "slug": "baguenaudier",
    "name": "Baguenaudier",
    "date": "2026-12-23",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "bardane",
+   "name": "Grande bardane",
+   "date": "2026-12-25",
    "model": "gemini-4-helium"
   },
   {
@@ -409,6 +421,12 @@
    "slug": "buisson",
    "name": "Buisson ardent",
    "date": "2026-12-19",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "busserole",
+   "name": "Busserole",
+   "date": "2026-12-25",
    "model": "gemini-4-helium"
   },
   {
@@ -536,6 +554,12 @@
    "name": "Centranthe rouge",
    "date": "2026-12-22",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "cerfeuil",
+   "name": "Cerfeuil sauvage",
+   "date": "2026-12-25",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "cerisier",
@@ -1928,6 +1952,12 @@
    "name": "Radis noir",
    "date": "2026-12-19",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "raifort",
+   "name": "Raifort",
+   "date": "2026-12-25",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "raisin",
