@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 434,
- "reste": 371,
+ "fait": 435,
+ "reste": 370,
  "done": [
   {
    "slug": "parisette",
@@ -199,6 +199,12 @@
    "slug": "alocasia",
    "name": "Alocasia",
    "date": "2026-12-22",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "amanite-phalloide",
+   "name": "Amanite phalloïde",
+   "date": "2026-12-25",
    "model": "gemini-3.8-flash"
   },
   {
