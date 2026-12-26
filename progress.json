@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 499,
- "reste": 306,
+ "fait": 501,
+ "reste": 304,
  "done": [
   {
    "slug": "parisette",
@@ -526,10 +526,22 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "bolet-elegant",
+   "name": "Bolet élégant",
+   "date": "2026-12-26",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "bolet-granule",
    "name": "Bolet granulé",
    "date": "2026-12-26",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "bolet-jaune",
+   "name": "Bolet jaune",
+   "date": "2026-12-26",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "bolet-orange",
