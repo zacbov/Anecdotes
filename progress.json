@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 454,
- "reste": 351,
+ "fait": 455,
+ "reste": 350,
  "done": [
   {
    "slug": "parisette",
@@ -2030,6 +2030,12 @@
    "name": "Philodendron",
    "date": "2026-12-22",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "pholiote",
+   "name": "Pholiote cylindrique",
+   "date": "2026-12-26",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "pied-alouette",
