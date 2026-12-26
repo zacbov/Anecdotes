@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 496,
- "reste": 309,
+ "fait": 498,
+ "reste": 307,
  "done": [
   {
    "slug": "parisette",
@@ -2332,6 +2332,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "pleurote",
+   "name": "Pleurote de l'olivier",
+   "date": "2026-12-26",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "pois",
    "name": "Pois mascate",
    "date": "2026-12-19",
@@ -2695,6 +2701,12 @@
    "slug": "sphaigne",
    "name": "Sphaigne des marais",
    "date": "2026-12-24",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "strophaire",
+   "name": "Strophaire vert-de-gris",
+   "date": "2026-12-26",
    "model": "gemini-3.8-flash"
   },
   {
