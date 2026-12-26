@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 467,
- "reste": 338,
+ "fait": 473,
+ "reste": 332,
  "done": [
   {
    "slug": "parisette",
@@ -254,6 +254,12 @@
    "name": "Amanite phalloïde",
    "date": "2026-12-25",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "amanite-proche",
+   "name": "Amanite proche",
+   "date": "2026-12-26",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "amanite-rougissante",
@@ -511,6 +517,18 @@
    "slug": "bois",
    "name": "Bois-joli",
    "date": "2026-12-25",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "bolet-pied",
+   "name": "Bolet à pied rouge",
+   "date": "2026-12-26",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "bolet-satan",
+   "name": "Bolet de Satan",
+   "date": "2026-12-26",
    "model": "gemini-4-helium"
   },
   {
@@ -860,6 +878,12 @@
    "name": "Cladonie poudrière",
    "date": "2026-12-24",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "clathre",
+   "name": "Clathre rouge",
+   "date": "2026-12-26",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "clematite",
@@ -1852,6 +1876,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "mousseron",
+   "name": "Mousseron de la Saint-Georges",
+   "date": "2026-12-26",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "moutarde-noire",
    "name": "Moutarde noire",
    "date": "2026-12-25",
@@ -2090,6 +2120,12 @@
    "name": "Peyotl",
    "date": "2026-12-18",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "pezize-bleue",
+   "name": "Pézize bleue du bois",
+   "date": "2026-12-26",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "pezize",
