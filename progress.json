@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 491,
- "reste": 314,
+ "fait": 495,
+ "reste": 310,
  "done": [
   {
    "slug": "parisette",
@@ -522,6 +522,12 @@
   {
    "slug": "bolet-bai",
    "name": "Bolet bai",
+   "date": "2026-12-26",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "bolet-orange",
+   "name": "Bolet orangé",
    "date": "2026-12-26",
    "model": "gemini-4-helium"
   },
@@ -1726,6 +1732,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "lepiote-brun",
+   "name": "Lépiote brun rosâtre",
+   "date": "2026-12-26",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "lepiote",
    "name": "Lépiote élevée",
    "date": "2026-12-25",
@@ -2839,6 +2851,18 @@
    "slug": "verveine-citronnelle",
    "name": "Verveine citronnelle",
    "date": "2026-12-25",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "vesse-loup",
+   "name": "Vesse-de-loup perlée",
+   "date": "2026-12-26",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "vesse",
+   "name": "Vesse-de-loup hérisson",
+   "date": "2026-12-26",
    "model": "gemini-4-helium"
   },
   {
