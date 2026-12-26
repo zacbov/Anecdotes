@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 502,
- "reste": 303,
+ "fait": 503,
+ "reste": 302,
  "done": [
   {
    "slug": "parisette",
@@ -560,6 +560,12 @@
    "name": "Bolet à pied rouge",
    "date": "2026-12-26",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "bolet-pruine",
+   "name": "Bolet pruiné",
+   "date": "2026-12-26",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "bolet-satan",
