@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 483,
- "reste": 322,
+ "fait": 486,
+ "reste": 319,
  "done": [
   {
    "slug": "parisette",
@@ -517,6 +517,12 @@
    "slug": "bois",
    "name": "Bois-joli",
    "date": "2026-12-25",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "bolet-bai",
+   "name": "Bolet bai",
+   "date": "2026-12-26",
    "model": "gemini-4-helium"
   },
   {
@@ -1480,6 +1486,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "hebelome",
+   "name": "Hébélome radicant",
+   "date": "2026-12-26",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "helenie",
    "name": "Hélénie d'automne",
    "date": "2026-12-17",
@@ -1544,6 +1556,12 @@
    "name": "Houx",
    "date": "2026-12-18",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "hypholome",
+   "name": "Hypholome en touffe",
+   "date": "2026-12-26",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "hysope",
