@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 508,
- "reste": 297,
+ "fait": 509,
+ "reste": 296,
  "done": [
   {
    "slug": "parisette",
@@ -1034,6 +1034,12 @@
    "name": "Coronille de Valence",
    "date": "2026-12-23",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "corroyere-japon",
+   "name": "Corroyère du Japon",
+   "date": "2026-12-26",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "corroyere",
