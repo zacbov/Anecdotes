@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 452,
- "reste": 353,
+ "fait": 454,
+ "reste": 351,
  "done": [
   {
    "slug": "parisette",
@@ -148,10 +148,22 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "agaric-bois",
+   "name": "Agaric des bois",
+   "date": "2026-12-26",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "agaric-forets",
    "name": "Agaric des forêts",
    "date": "2026-12-26",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "agaric-jaunissant",
+   "name": "Agaric jaunissant",
+   "date": "2026-12-26",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "agaric",
