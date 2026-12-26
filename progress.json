@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 503,
- "reste": 302,
+ "fait": 504,
+ "reste": 301,
  "done": [
   {
    "slug": "parisette",
@@ -1261,6 +1261,12 @@
    "slug": "fenouil",
    "name": "Fenouil",
    "date": "2026-12-17",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "ferule",
+   "name": "Férule commune",
+   "date": "2026-12-26",
    "model": "gemini-4-hydrogen"
   },
   {
