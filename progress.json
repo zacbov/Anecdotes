@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 488,
- "reste": 317,
+ "fait": 490,
+ "reste": 315,
  "done": [
   {
    "slug": "parisette",
@@ -1640,6 +1640,18 @@
    "name": "Kratom",
    "date": "2026-12-19",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "laccaire-laque",
+   "name": "Laccaire laqué",
+   "date": "2026-12-26",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "laccaire",
+   "name": "Laccaire améthyste",
+   "date": "2026-12-26",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "lactaire",
