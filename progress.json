@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 456,
- "reste": 349,
+ "fait": 462,
+ "reste": 343,
  "done": [
   {
    "slug": "parisette",
@@ -220,6 +220,36 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "amanite-citrine",
+   "name": "Amanite citrine",
+   "date": "2026-12-26",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "amanite-epaisse",
+   "name": "Amanite épaisse",
+   "date": "2026-12-26",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "amanite-fauve",
+   "name": "Amanite fauve",
+   "date": "2026-12-26",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "amanite-ovoide",
+   "name": "Amanite ovoïde",
+   "date": "2026-12-26",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "amanite-panthere",
+   "name": "Amanite panthère",
+   "date": "2026-12-26",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "amanite-phalloide",
    "name": "Amanite phalloïde",
    "date": "2026-12-25",
@@ -236,6 +266,12 @@
    "name": "Amanite des Césars",
    "date": "2026-12-25",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "amanite2",
+   "name": "Amanite citrine blanche",
+   "date": "2026-12-26",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "ambroisie",
