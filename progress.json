@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 495,
- "reste": 310,
+ "fait": 496,
+ "reste": 309,
  "done": [
   {
    "slug": "parisette",
@@ -1218,6 +1218,12 @@
   {
    "slug": "fausse",
    "name": "Fausse girolle",
+   "date": "2026-12-26",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "faux",
+   "name": "Faux mousseron",
    "date": "2026-12-26",
    "model": "gemini-4-helium"
   },
