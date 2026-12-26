@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 462,
- "reste": 343,
+ "fait": 467,
+ "reste": 338,
  "done": [
   {
    "slug": "parisette",
@@ -256,9 +256,21 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "amanite-rougissante",
+   "name": "Amanite rougissante",
+   "date": "2026-12-26",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "amanite-tue",
    "name": "Amanite tue-mouches",
    "date": "2026-12-25",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "amanite-vireuse",
+   "name": "Amanite vireuse",
+   "date": "2026-12-26",
    "model": "gemini-3.8-flash"
   },
   {
@@ -356,6 +368,12 @@
    "name": "Arbre à thé",
    "date": "2026-12-18",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "armillaire",
+   "name": "Armillaire couleur de miel",
+   "date": "2026-12-26",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "armoise",
@@ -710,6 +728,18 @@
    "name": "Centranthe rouge",
    "date": "2026-12-22",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "cepe-bronze",
+   "name": "Cèpe bronzé",
+   "date": "2026-12-26",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "cepe-ete",
+   "name": "Cèpe d'été",
+   "date": "2026-12-26",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "cepe",
