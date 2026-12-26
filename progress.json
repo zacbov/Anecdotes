@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 448,
- "reste": 357,
+ "fait": 449,
+ "reste": 356,
  "done": [
   {
    "slug": "parisette",
@@ -2270,6 +2270,12 @@
    "name": "Rue fétide",
    "date": "2026-12-20",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "russule",
+   "name": "Russule charbonnière",
+   "date": "2026-12-26",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "safran",
