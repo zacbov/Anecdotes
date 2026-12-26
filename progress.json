@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 449,
- "reste": 356,
+ "fait": 450,
+ "reste": 355,
  "done": [
   {
    "slug": "parisette",
@@ -2539,6 +2539,12 @@
    "slug": "trompette",
    "name": "Trompette des morts",
    "date": "2026-12-25",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "truffe",
+   "name": "Truffe noire du Périgord",
+   "date": "2026-12-26",
    "model": "gemini-4-helium"
   },
   {
