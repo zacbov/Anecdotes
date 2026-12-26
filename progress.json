@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 479,
- "reste": 326,
+ "fait": 483,
+ "reste": 322,
  "done": [
   {
    "slug": "parisette",
@@ -778,6 +778,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "chanterelle",
+   "name": "Chanterelle en tube",
+   "date": "2026-12-26",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "chanvre",
    "name": "Chanvre",
    "date": "2026-12-25",
@@ -1138,6 +1144,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "entolome",
+   "name": "Entolome livide",
+   "date": "2026-12-26",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "epine",
    "name": "Épine-vinette",
    "date": "2026-12-25",
@@ -1190,6 +1202,12 @@
    "name": "Euphorbe des vallons",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "fausse",
+   "name": "Fausse girolle",
+   "date": "2026-12-26",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "fenouil",
@@ -1394,6 +1412,12 @@
    "name": "Glycine de Chine",
    "date": "2026-12-21",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "gomphide",
+   "name": "Gomphide glutineux",
+   "date": "2026-12-26",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "gratiole",
