@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 506,
- "reste": 299,
+ "fait": 508,
+ "reste": 297,
  "done": [
   {
    "slug": "parisette",
@@ -1126,6 +1126,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "dame",
+   "name": "Dame-d'onze-heures",
+   "date": "2026-12-26",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "daphne",
    "name": "Daphné lauréole",
    "date": "2026-12-22",
@@ -1141,6 +1147,12 @@
    "slug": "dieffenbachia",
    "name": "Dieffenbachia",
    "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "digitale-grandes",
+   "name": "Digitale à grandes fleurs",
+   "date": "2026-12-26",
    "model": "gemini-3.8-flash"
   },
   {
