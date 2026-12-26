@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 450,
- "reste": 355,
+ "fait": 451,
+ "reste": 354,
  "done": [
   {
    "slug": "parisette",
@@ -439,6 +439,12 @@
    "slug": "bois",
    "name": "Bois-joli",
    "date": "2026-12-25",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "bolet",
+   "name": "Bolet à chair jaune",
+   "date": "2026-12-26",
    "model": "gemini-4-helium"
   },
   {
