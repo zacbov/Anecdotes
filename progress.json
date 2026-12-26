@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 451,
- "reste": 354,
+ "fait": 452,
+ "reste": 353,
  "done": [
   {
    "slug": "parisette",
@@ -146,6 +146,12 @@
    "name": "Adonis printanier",
    "date": "2026-12-21",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "agaric-forets",
+   "name": "Agaric des forêts",
+   "date": "2026-12-26",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "agaric",
