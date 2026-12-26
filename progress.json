@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 473,
- "reste": 332,
+ "fait": 479,
+ "reste": 326,
  "done": [
   {
    "slug": "parisette",
@@ -892,6 +892,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "clitocybe",
+   "name": "Clitocybe blanchi",
+   "date": "2026-12-26",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "coca",
    "name": "Coca",
    "date": "2026-12-16",
@@ -901,6 +907,12 @@
    "slug": "coleus",
    "name": "Coleus de Forskal",
    "date": "2026-12-19",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "collybie",
+   "name": "Collybie beurrée",
+   "date": "2026-12-26",
    "model": "gemini-4-helium"
   },
   {
@@ -932,6 +944,12 @@
    "name": "Consoude",
    "date": "2026-12-20",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "coprin-noir",
+   "name": "Coprin noir d'encre",
+   "date": "2026-12-26",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "coprin",
@@ -974,6 +992,18 @@
    "name": "Corroyère à feuilles de myrte",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "cortinaire-semi",
+   "name": "Cortinaire semi-sanguin",
+   "date": "2026-12-26",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "cortinaire-violet",
+   "name": "Cortinaire violet",
+   "date": "2026-12-26",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "cortinaire",
@@ -1814,6 +1844,12 @@
    "name": "Menthe verte",
    "date": "2026-12-18",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "meunier",
+   "name": "Meunier",
+   "date": "2026-12-26",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "millepertuis-perfore",
