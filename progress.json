@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 490,
- "reste": 315,
+ "fait": 491,
+ "reste": 314,
  "done": [
   {
    "slug": "parisette",
@@ -1652,6 +1652,12 @@
    "name": "Laccaire améthyste",
    "date": "2026-12-26",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "lactaire-toison",
+   "name": "Lactaire à toison",
+   "date": "2026-12-26",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "lactaire",
