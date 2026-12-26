@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 455,
- "reste": 350,
+ "fait": 456,
+ "reste": 349,
  "done": [
   {
    "slug": "parisette",
@@ -2024,6 +2024,12 @@
    "name": "Peyotl",
    "date": "2026-12-18",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "pezize",
+   "name": "Pézize orangée",
+   "date": "2026-12-26",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "philodendron",
