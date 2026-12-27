@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 532,
- "reste": 273,
+ "fait": 538,
+ "reste": 267,
  "done": [
   {
    "slug": "parisette",
@@ -412,6 +412,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "arum-corne",
+   "name": "Arum en corne",
+   "date": "2026-12-27",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "arum-tachete",
    "name": "Arum tacheté",
    "date": "2026-12-25",
@@ -650,6 +656,12 @@
    "name": "Bugle rampante",
    "date": "2026-12-23",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "buglosse-alkanet",
+   "name": "Buglosse d'Alkanet",
+   "date": "2026-12-27",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "buglosse",
@@ -1192,6 +1204,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "davana",
+   "name": "Davana",
+   "date": "2026-12-27",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "dent",
    "name": "Dent-de-chien",
    "date": "2026-12-24",
@@ -1528,6 +1546,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "gingembre-japon",
+   "name": "Gingembre du Japon",
+   "date": "2026-12-27",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "gingembre",
    "name": "Gingembre",
    "date": "2026-12-21",
@@ -1724,6 +1748,12 @@
    "name": "Iboga",
    "date": "2026-12-20",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "igname",
+   "name": "Igname de Chine",
+   "date": "2026-12-27",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "illet",
@@ -2053,6 +2083,12 @@
    "slug": "melisse",
    "name": "Mélisse",
    "date": "2026-12-18",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "menthe-corse",
+   "name": "Menthe de Corse",
+   "date": "2026-12-27",
    "model": "gemini-3.8-flash"
   },
   {
