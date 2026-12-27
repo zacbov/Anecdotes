@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 513,
- "reste": 292,
+ "fait": 514,
+ "reste": 291,
  "done": [
   {
    "slug": "parisette",
@@ -1214,6 +1214,12 @@
    "name": "Entolome livide",
    "date": "2026-12-26",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "epiaire-laineuse",
+   "name": "Épiaire laineuse de Byzance",
+   "date": "2026-12-27",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "epine",
