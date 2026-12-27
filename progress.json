@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 570,
- "reste": 235,
+ "fait": 571,
+ "reste": 234,
  "done": [
   {
    "slug": "parisette",
@@ -3194,6 +3194,12 @@
    "name": "Thuya du Canada",
    "date": "2026-12-20",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "thym-chevelu",
+   "name": "Thym chevelu",
+   "date": "2026-12-27",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "thym",
