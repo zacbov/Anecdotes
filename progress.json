@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 547,
- "reste": 258,
+ "fait": 553,
+ "reste": 252,
  "done": [
   {
    "slug": "parisette",
@@ -500,6 +500,12 @@
    "name": "Baie de saule",
    "date": "2026-12-27",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "baptisie",
+   "name": "Baptisie australis",
+   "date": "2026-12-27",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "bardane",
@@ -1030,6 +1036,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "cognassier",
+   "name": "Cognassier du Japon",
+   "date": "2026-12-27",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "coleus",
    "name": "Coleus de Forskal",
    "date": "2026-12-19",
@@ -1288,6 +1300,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "edgeworthia",
+   "name": "Edgeworthia chrysantha",
+   "date": "2026-12-27",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "eglantier",
    "name": "Églantier",
    "date": "2026-12-20",
@@ -1320,6 +1338,12 @@
   {
    "slug": "epiaire-laineuse",
    "name": "Épiaire laineuse de Byzance",
+   "date": "2026-12-27",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "epiaire-marais",
+   "name": "Épiaire des marais",
    "date": "2026-12-27",
    "model": "gemini-4-helium"
   },
@@ -2488,6 +2512,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "petasite",
+   "name": "Pétasite officinal",
+   "date": "2026-12-27",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "peyotl",
    "name": "Peyotl",
    "date": "2026-12-18",
@@ -3055,6 +3085,12 @@
    "slug": "tanaisie",
    "name": "Tanaisie",
    "date": "2026-12-20",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "tasmannia",
+   "name": "Tasmannia aromatique (Poivre de Tasmanie)",
+   "date": "2026-12-27",
    "model": "gemini-4-helium"
   },
   {
