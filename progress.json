@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 560,
- "reste": 245,
+ "fait": 562,
+ "reste": 243,
  "done": [
   {
    "slug": "parisette",
@@ -144,6 +144,12 @@
   {
    "slug": "actee-gros",
    "name": "Actée à gros pédicelles",
+   "date": "2026-12-27",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "actee-rouge",
+   "name": "Actée rouge",
    "date": "2026-12-27",
    "model": "gemini-4-hydrogen"
   },
@@ -3128,6 +3134,12 @@
    "name": "Tasmannia aromatique (Poivre de Tasmanie)",
    "date": "2026-12-27",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "the",
+   "name": "Thé du Labrador",
+   "date": "2026-12-27",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "theier",
