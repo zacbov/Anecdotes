@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 571,
- "reste": 234,
+ "fait": 572,
+ "reste": 233,
  "done": [
   {
    "slug": "parisette",
@@ -3200,6 +3200,12 @@
    "name": "Thym chevelu",
    "date": "2026-12-27",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "thym-linalol",
+   "name": "Thym à linalol",
+   "date": "2026-12-27",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "thym",
