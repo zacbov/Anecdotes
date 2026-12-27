@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 510,
- "reste": 295,
+ "fait": 511,
+ "reste": 294,
  "done": [
   {
    "slug": "parisette",
@@ -2605,6 +2605,12 @@
    "slug": "roseau",
    "name": "Roseau commun",
    "date": "2026-12-24",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "rouiou",
+   "name": "Rouiou (Bois rouge de la Réunion)",
+   "date": "2026-12-27",
    "model": "gemini-4-helium"
   },
   {
