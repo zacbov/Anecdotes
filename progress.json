@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 558,
- "reste": 247,
+ "fait": 560,
+ "reste": 245,
  "done": [
   {
    "slug": "parisette",
@@ -140,6 +140,12 @@
    "name": "Actée à grappes noires",
    "date": "2026-12-14",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "actee-gros",
+   "name": "Actée à gros pédicelles",
+   "date": "2026-12-27",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "adonis",
@@ -2647,6 +2653,12 @@
    "slug": "pleurote",
    "name": "Pleurote de l'olivier",
    "date": "2026-12-26",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "podophylle",
+   "name": "Podophylle américain",
+   "date": "2026-12-27",
    "model": "gemini-4-hydrogen"
   },
   {
