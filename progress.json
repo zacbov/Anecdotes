@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 564,
- "reste": 241,
+ "fait": 569,
+ "reste": 236,
  "done": [
   {
    "slug": "parisette",
@@ -121,6 +121,12 @@
    "slug": "achillee",
    "name": "Achillée millefeuille",
    "date": "2026-12-24",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "aconit-carmichael",
+   "name": "Aconit de Carmichael",
+   "date": "2026-12-27",
    "model": "gemini-4-helium"
   },
   {
@@ -368,6 +374,12 @@
    "name": "Angélique officinale",
    "date": "2026-12-25",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "anis-etoile",
+   "name": "Anis étoilé de Floride",
+   "date": "2026-12-27",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "anis",
@@ -776,6 +788,12 @@
    "name": "Grande camomille",
    "date": "2026-12-20",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "camphrier",
+   "name": "Camphrier",
+   "date": "2026-12-27",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "canne",
@@ -1814,6 +1832,12 @@
    "name": "Houx",
    "date": "2026-12-18",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "hydrangea",
+   "name": "Hydrangea du Japon",
+   "date": "2026-12-27",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "hypholome",
@@ -3175,6 +3199,12 @@
    "slug": "tilleul",
    "name": "Tilleul à grandes feuilles",
    "date": "2026-12-20",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "tolmie",
+   "name": "Tolmie de Menzies",
+   "date": "2026-12-27",
    "model": "gemini-4-helium"
   },
   {
