@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 572,
- "reste": 233,
+ "fait": 573,
+ "reste": 232,
  "done": [
   {
    "slug": "parisette",
@@ -2222,6 +2222,12 @@
    "name": "Mélisse",
    "date": "2026-12-18",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "menthe-coq",
+   "name": "Menthe coq (Balsamite)",
+   "date": "2026-12-27",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "menthe-corse",
