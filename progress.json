@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 543,
- "reste": 262,
+ "fait": 547,
+ "reste": 258,
  "done": [
   {
    "slug": "parisette",
@@ -208,6 +208,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "airelle",
+   "name": "Airelle rouge (Lingonberry)",
+   "date": "2026-12-27",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "ajonc",
    "name": "Ajonc d'Europe",
    "date": "2026-12-20",
@@ -326,6 +332,12 @@
    "name": "Andrographis",
    "date": "2026-12-14",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "andromede",
+   "name": "Andromède à feuilles de polium",
+   "date": "2026-12-27",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "anemone",
@@ -722,6 +734,12 @@
    "name": "Callune",
    "date": "2026-12-15",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "camarine",
+   "name": "Camarine noire",
+   "date": "2026-12-27",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "camomille-romaine",
@@ -2539,6 +2557,12 @@
    "slug": "pissenlit",
    "name": "Pissenlit officinal",
    "date": "2026-12-23",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "pivoine-arbre",
+   "name": "Pivoine en arbre",
+   "date": "2026-12-27",
    "model": "gemini-4-helium"
   },
   {
