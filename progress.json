@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 520,
- "reste": 285,
+ "fait": 526,
+ "reste": 279,
  "done": [
   {
    "slug": "parisette",
@@ -470,6 +470,12 @@
    "name": "Baguenaudier",
    "date": "2026-12-23",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "baie",
+   "name": "Baie de saule",
+   "date": "2026-12-27",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "bardane",
@@ -1180,6 +1186,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "dicliptera",
+   "name": "Dicliptera suberecta",
+   "date": "2026-12-27",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "dieffenbachia",
    "name": "Dieffenbachia",
    "date": "2026-12-16",
@@ -1237,6 +1249,12 @@
    "slug": "entolome",
    "name": "Entolome livide",
    "date": "2026-12-26",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "ephedra-vert",
+   "name": "Éphédra vert",
+   "date": "2026-12-27",
    "model": "gemini-4-hydrogen"
   },
   {
@@ -2020,6 +2038,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "menthe-glaciale",
+   "name": "Menthe glaciale",
+   "date": "2026-12-27",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "menthe-poivree",
    "name": "Menthe poivrée",
    "date": "2026-12-19",
@@ -2506,6 +2530,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "potentille-feuilles",
+   "name": "Potentille à feuilles de sauge",
+   "date": "2026-12-27",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "pothos",
    "name": "Pothos",
    "date": "2026-12-22",
@@ -2552,6 +2582,12 @@
    "name": "Pulsatille",
    "date": "2026-12-19",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "pyrethre",
+   "name": "Pyrèthre de Dalmatie",
+   "date": "2026-12-27",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "radis",
