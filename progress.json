@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 563,
- "reste": 242,
+ "fait": 564,
+ "reste": 241,
  "done": [
   {
    "slug": "parisette",
@@ -2942,6 +2942,12 @@
    "name": "Saponaire",
    "date": "2026-12-20",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "sarcococca",
+   "name": "Sarcococca à feuilles de fragon",
+   "date": "2026-12-27",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "sarrasin",
