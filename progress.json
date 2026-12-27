@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 562,
- "reste": 243,
+ "fait": 563,
+ "reste": 242,
  "done": [
   {
    "slug": "parisette",
@@ -1273,6 +1273,12 @@
    "slug": "dent",
    "name": "Dent-de-chien",
    "date": "2026-12-24",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "dichroa",
+   "name": "Dichroa fébrifuge",
+   "date": "2026-12-27",
    "model": "gemini-4-hydrogen"
   },
   {
