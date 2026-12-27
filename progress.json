@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 574,
- "reste": 231,
+ "fait": 575,
+ "reste": 230,
  "done": [
   {
    "slug": "parisette",
@@ -1008,6 +1008,12 @@
   {
    "slug": "ciboule-chine",
    "name": "Ciboule de Chine",
+   "date": "2026-12-27",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "ciboulette",
+   "name": "Ciboulette",
    "date": "2026-12-27",
    "model": "gemini-4-hydrogen"
   },
