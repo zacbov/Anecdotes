@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 575,
- "reste": 230,
+ "fait": 577,
+ "reste": 228,
  "done": [
   {
    "slug": "parisette",
@@ -2230,6 +2230,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "menthe-buddleia",
+   "name": "Menthe Buddleia",
+   "date": "2026-12-27",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "menthe-coq",
    "name": "Menthe coq (Balsamite)",
    "date": "2026-12-27",
@@ -2443,6 +2449,12 @@
    "slug": "orge",
    "name": "Orge commune",
    "date": "2026-12-24",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "origan-dictame",
+   "name": "Origan dictame de Crète",
+   "date": "2026-12-27",
    "model": "gemini-4-helium"
   },
   {
