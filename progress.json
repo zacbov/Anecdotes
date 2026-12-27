@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 553,
- "reste": 252,
+ "fait": 558,
+ "reste": 247,
  "done": [
   {
    "slug": "parisette",
@@ -1036,6 +1036,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "cochleaire",
+   "name": "Cochléaire officinale",
+   "date": "2026-12-27",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "cognassier",
    "name": "Cognassier du Japon",
    "date": "2026-12-27",
@@ -1972,6 +1978,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "lepechinie",
+   "name": "Lépéchinie à fleurs nombreuses",
+   "date": "2026-12-27",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "lepiote-brun",
    "name": "Lépiote brun rosâtre",
    "date": "2026-12-26",
@@ -2030,6 +2042,12 @@
    "name": "Livèche",
    "date": "2026-12-18",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "lobelie",
+   "name": "Lobélie siphilitique",
+   "date": "2026-12-27",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "lomatia",
@@ -2570,6 +2588,12 @@
    "name": "Pied-d'alouette oriental",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "pieris",
+   "name": "Pieris du Japon",
+   "date": "2026-12-27",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "piloselle",
@@ -3175,6 +3199,12 @@
    "slug": "valeriane",
    "name": "Valériane",
    "date": "2026-12-20",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "veratre-noir",
+   "name": "Vératre noir",
+   "date": "2026-12-27",
    "model": "gemini-4-helium"
   },
   {
