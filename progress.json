@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 509,
- "reste": 296,
+ "fait": 510,
+ "reste": 295,
  "done": [
   {
    "slug": "parisette",
@@ -2192,6 +2192,12 @@
    "name": "Oseille commune",
    "date": "2026-12-24",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "oseille2",
+   "name": "Grande Oseille",
+   "date": "2026-12-27",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "osmonde",
