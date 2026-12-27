@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 526,
- "reste": 279,
+ "fait": 532,
+ "reste": 273,
  "done": [
   {
    "slug": "parisette",
@@ -176,6 +176,12 @@
    "name": "Agave d'Amérique",
    "date": "2026-12-24",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "agripaume-orientale",
+   "name": "Agripaume orientale",
+   "date": "2026-12-27",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "agripaume",
@@ -916,6 +922,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "chrysantheme",
+   "name": "Chrysanthème à grandes fleurs",
+   "date": "2026-12-27",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "cigue",
    "name": "Cigüe vireuse",
    "date": "2026-12-21",
@@ -1508,6 +1520,12 @@
    "name": "Germandrée petit-chêne",
    "date": "2026-12-20",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "gingembre-himalaya",
+   "name": "Gingembre de l'Himalaya",
+   "date": "2026-12-27",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "gingembre",
@@ -2362,6 +2380,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "persicaire",
+   "name": "Persicaire odorante",
+   "date": "2026-12-27",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "persil",
    "name": "Persil",
    "date": "2026-12-19",
@@ -2770,6 +2794,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "sauge-caradonna",
+   "name": "Sauge 'Caradonna'",
+   "date": "2026-12-27",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "sauge-sclaree",
    "name": "Sauge sclarée",
    "date": "2026-12-20",
@@ -2828,6 +2858,12 @@
    "name": "Séneçon commun",
    "date": "2026-12-20",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "shiso",
+   "name": "Shiso",
+   "date": "2026-12-27",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "soja",
