@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 569,
- "reste": 236,
+ "fait": 570,
+ "reste": 235,
  "done": [
   {
    "slug": "parisette",
@@ -817,6 +817,12 @@
    "slug": "capillaire",
    "name": "Capillaire de Montpellier",
    "date": "2026-12-24",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "caprier",
+   "name": "Câprier commun",
+   "date": "2026-12-27",
    "model": "gemini-3.8-flash"
   },
   {
