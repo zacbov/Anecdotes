@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 573,
- "reste": 232,
+ "fait": 574,
+ "reste": 231,
  "done": [
   {
    "slug": "parisette",
@@ -2900,6 +2900,12 @@
    "name": "Romarin",
    "date": "2026-12-20",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "romarin2",
+   "name": "Romarin officinal",
+   "date": "2026-12-27",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "ronce",
