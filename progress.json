@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 538,
- "reste": 267,
+ "fait": 543,
+ "reste": 262,
  "done": [
   {
    "slug": "parisette",
@@ -856,6 +856,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "cerinthe",
+   "name": "Cerinthe majeur",
+   "date": "2026-12-27",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "cerisier",
    "name": "Cerisier d'amour",
    "date": "2026-12-20",
@@ -936,6 +942,12 @@
   {
    "slug": "chrysantheme",
    "name": "Chrysanthème à grandes fleurs",
+   "date": "2026-12-27",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "ciboule-chine",
+   "name": "Ciboule de Chine",
    "date": "2026-12-27",
    "model": "gemini-4-hydrogen"
   },
@@ -1720,6 +1732,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "hetre",
+   "name": "Hêtre commun",
+   "date": "2026-12-27",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "houblon",
    "name": "Houblon",
    "date": "2026-12-17",
@@ -1790,6 +1808,12 @@
    "name": "Jacinthe d'Orient",
    "date": "2026-12-17",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "jasmin-hiver",
+   "name": "Jasmin d'hiver",
+   "date": "2026-12-27",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "jasmin",
@@ -2012,6 +2036,12 @@
    "name": "Lys (genre Lilium)",
    "date": "2026-12-21",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "lysimachia",
+   "name": "Lysimachia nummulaire (Jin Qian Cao)",
+   "date": "2026-12-27",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "lysimaque",
