@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 620,
- "reste": 185,
+ "fait": 621,
+ "reste": 184,
  "done": [
   {
    "slug": "parisette",
@@ -1400,6 +1400,12 @@
    "name": "Digitale laineuse",
    "date": "2026-12-16",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "disanthe",
+   "name": "Disanthe",
+   "date": "2026-12-28",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "douce",
