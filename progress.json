@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 584,
- "reste": 221,
+ "fait": 588,
+ "reste": 217,
  "done": [
   {
    "slug": "parisette",
@@ -224,6 +224,12 @@
    "name": "Ail des ours",
    "date": "2026-12-24",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "ail-rocambole",
+   "name": "Ail rocambole",
+   "date": "2026-12-28",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "ail-vignes",
@@ -781,6 +787,12 @@
    "slug": "camarine",
    "name": "Camarine noire",
    "date": "2026-12-27",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "cameline",
+   "name": "Caméline cultivée",
+   "date": "2026-12-28",
    "model": "gemini-4-helium"
   },
   {
@@ -1436,6 +1448,12 @@
    "name": "Érémure",
    "date": "2026-12-27",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "estragon",
+   "name": "Estragon français",
+   "date": "2026-12-28",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "eucalyptus",
@@ -2762,6 +2780,12 @@
    "name": "Podophylle américain",
    "date": "2026-12-27",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "poireau-vignes",
+   "name": "Poireau des vignes",
+   "date": "2026-12-28",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "pois",
