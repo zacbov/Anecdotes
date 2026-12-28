@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 618,
- "reste": 187,
+ "fait": 619,
+ "reste": 186,
  "done": [
   {
    "slug": "parisette",
@@ -3008,6 +3008,12 @@
    "name": "Pyrèthre de Dalmatie",
    "date": "2026-12-27",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "pyrthred",
+   "name": "Pyrèthre de Dalmatie (variété)",
+   "date": "2026-12-28",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "radis",
