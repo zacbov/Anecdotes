@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 578,
- "reste": 227,
+ "fait": 579,
+ "reste": 226,
  "done": [
   {
    "slug": "parisette",
@@ -2234,6 +2234,12 @@
    "name": "Menthe Buddleia",
    "date": "2026-12-27",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "menthe-citron",
+   "name": "Menthe citron",
+   "date": "2026-12-28",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "menthe-coq",
