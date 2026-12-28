@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 577,
- "reste": 228,
+ "fait": 578,
+ "reste": 227,
  "done": [
   {
    "slug": "parisette",
@@ -2252,6 +2252,12 @@
    "name": "Menthe glaciale",
    "date": "2026-12-27",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "menthe-marocaine",
+   "name": "Menthe marocaine",
+   "date": "2026-12-28",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "menthe-poivree",
