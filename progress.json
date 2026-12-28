@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 594,
- "reste": 211,
+ "fait": 600,
+ "reste": 205,
  "done": [
   {
    "slug": "parisette",
@@ -266,6 +266,12 @@
    "name": "Alocasia",
    "date": "2026-12-22",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "amandier",
+   "name": "Amandier nain",
+   "date": "2026-12-28",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "amanite-citrine",
@@ -3220,6 +3226,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "souchet",
+   "name": "Souchet comestible (Chufa)",
+   "date": "2026-12-28",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "souci",
    "name": "Souci officinal",
    "date": "2026-12-25",
@@ -3328,6 +3340,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "thym-herisse",
+   "name": "Thym hérissé",
+   "date": "2026-12-28",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "thym-linalol",
    "name": "Thym à linalol",
    "date": "2026-12-27",
@@ -3338,6 +3356,12 @@
    "name": "Thym luisant",
    "date": "2026-12-28",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "thym-thymol",
+   "name": "Thym à thymol",
+   "date": "2026-12-28",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "thym",
@@ -3394,6 +3418,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "tubereuse",
+   "name": "Tubéreuse",
+   "date": "2026-12-28",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "tulipe",
    "name": "Tulipe",
    "date": "2026-12-22",
@@ -3439,6 +3469,12 @@
    "slug": "veronique",
    "name": "Véronique",
    "date": "2026-12-22",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "verveine-citronnee",
+   "name": "Verveine citronnée",
+   "date": "2026-12-28",
    "model": "gemini-4-helium"
   },
   {
