@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 614,
- "reste": 191,
+ "fait": 616,
+ "reste": 189,
  "done": [
   {
    "slug": "parisette",
@@ -2275,6 +2275,18 @@
    "slug": "magnolia",
    "name": "Magnolia officinal",
    "date": "2026-12-24",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "magnolia2",
+   "name": "Magnolia à grandes feuilles",
+   "date": "2026-12-28",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "magnoliad",
+   "name": "Magnolia de Chine",
+   "date": "2026-12-28",
    "model": "gemini-4-helium"
   },
   {
