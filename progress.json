@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 617,
- "reste": 188,
+ "fait": 618,
+ "reste": 187,
  "done": [
   {
    "slug": "parisette",
@@ -2329,6 +2329,12 @@
    "slug": "marronnier",
    "name": "Marronnier d'Inde",
    "date": "2026-12-24",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "marrubebl",
+   "name": "Marrube blanc",
+   "date": "2026-12-28",
    "model": "gemini-4-helium"
   },
   {
