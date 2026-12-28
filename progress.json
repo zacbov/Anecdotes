@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 616,
- "reste": 189,
+ "fait": 617,
+ "reste": 188,
  "done": [
   {
    "slug": "parisette",
@@ -842,6 +842,12 @@
    "name": "Canneberge",
    "date": "2026-12-20",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "cannedej",
+   "name": "Canne-de-jonc",
+   "date": "2026-12-28",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "cannelier",
