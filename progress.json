@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 579,
- "reste": 226,
+ "fait": 584,
+ "reste": 221,
  "done": [
   {
    "slug": "parisette",
@@ -226,6 +226,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "ail-vignes",
+   "name": "Ail des vignes",
+   "date": "2026-12-28",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "airelle",
    "name": "Airelle rouge (Lingonberry)",
    "date": "2026-12-27",
@@ -236,6 +242,12 @@
    "name": "Ajonc d'Europe",
    "date": "2026-12-20",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "ajowan",
+   "name": "Ajowan (Trachyspermum ammi)",
+   "date": "2026-12-28",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "alchemille",
@@ -1408,6 +1420,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "erable-sucre",
+   "name": "Érable à sucre",
+   "date": "2026-12-28",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "erable",
    "name": "Érable sycomore",
    "date": "2026-12-24",
@@ -2233,6 +2251,12 @@
    "slug": "menthe-buddleia",
    "name": "Menthe Buddleia",
    "date": "2026-12-27",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "menthe-chinoise",
+   "name": "Menthe chinoise",
+   "date": "2026-12-28",
    "model": "gemini-4-helium"
   },
   {
@@ -3248,6 +3272,12 @@
    "name": "Thym à linalol",
    "date": "2026-12-27",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "thym-luisant",
+   "name": "Thym luisant",
+   "date": "2026-12-28",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "thym",
