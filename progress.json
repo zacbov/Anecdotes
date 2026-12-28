@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 622,
- "reste": 183,
+ "fait": 623,
+ "reste": 182,
  "done": [
   {
    "slug": "parisette",
@@ -1837,6 +1837,12 @@
    "slug": "guimauve",
    "name": "Guimauve officinale",
    "date": "2026-12-25",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "gunneradu",
+   "name": "Gunnera du Chili",
+   "date": "2026-12-28",
    "model": "gemini-4-helium"
   },
   {
