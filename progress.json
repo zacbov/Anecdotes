@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 619,
- "reste": 186,
+ "fait": 620,
+ "reste": 185,
  "done": [
   {
    "slug": "parisette",
@@ -3079,6 +3079,12 @@
    "slug": "rhubarbe",
    "name": "Rhubarbe de Chine",
    "date": "2026-12-19",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "rhubarbed",
+   "name": "Rhubarbe de Chine palmée",
+   "date": "2026-12-28",
    "model": "gemini-4-helium"
   },
   {
