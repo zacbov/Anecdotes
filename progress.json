@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 606,
- "reste": 199,
+ "fait": 607,
+ "reste": 198,
  "done": [
   {
    "slug": "parisette",
@@ -3390,6 +3390,12 @@
   {
    "slug": "thym-luisant",
    "name": "Thym luisant",
+   "date": "2026-12-28",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "thym-serpolet",
+   "name": "Thym serpolet",
    "date": "2026-12-28",
    "model": "gemini-3.8-flash"
   },
