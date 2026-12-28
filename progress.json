@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 611,
- "reste": 194,
+ "fait": 614,
+ "reste": 191,
  "done": [
   {
    "slug": "parisette",
@@ -1216,6 +1216,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "cornouille",
+   "name": "Cornouiller du Canada",
+   "date": "2026-12-28",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "cornouiller",
    "name": "Cornouiller sanguin",
    "date": "2026-12-22",
@@ -1952,6 +1958,12 @@
    "name": "Œillet des fleuristes",
    "date": "2026-12-16",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "illicium",
+   "name": "Illicium à 3 coques (Anis étoilé faux)",
+   "date": "2026-12-28",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "immortelle",
@@ -3361,6 +3373,12 @@
    "slug": "tanaisie",
    "name": "Tanaisie",
    "date": "2026-12-20",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "tapiocade",
+   "name": "Tapioca de Graham",
+   "date": "2026-12-28",
    "model": "gemini-4-helium"
   },
   {
