@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 588,
- "reste": 217,
+ "fait": 594,
+ "reste": 211,
  "done": [
   {
    "slug": "parisette",
@@ -556,6 +556,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "basilic",
+   "name": "Basilic commun",
+   "date": "2026-12-28",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "baumier",
    "name": "Baumier du Pérou",
    "date": "2026-12-19",
@@ -895,6 +901,18 @@
    "slug": "cassis",
    "name": "Cassis",
    "date": "2026-12-19",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "centauree-blanchatre",
+   "name": "Centaurée blanchâtre",
+   "date": "2026-12-28",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "centauree-scabieuse",
+   "name": "Centaurée scabieuse",
+   "date": "2026-12-28",
    "model": "gemini-4-helium"
   },
   {
@@ -2272,6 +2290,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "menthe-champs",
+   "name": "Menthe des champs",
+   "date": "2026-12-28",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "menthe-chinoise",
    "name": "Menthe chinoise",
    "date": "2026-12-28",
@@ -2636,6 +2660,12 @@
    "name": "Persicaire odorante",
    "date": "2026-12-27",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "persil-tubereux",
+   "name": "Persil tubéreux",
+   "date": "2026-12-28",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "persil",
@@ -3007,6 +3037,12 @@
    "slug": "roseau",
    "name": "Roseau commun",
    "date": "2026-12-24",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "rosier",
+   "name": "Rosier de Damas",
+   "date": "2026-12-28",
    "model": "gemini-4-helium"
   },
   {
