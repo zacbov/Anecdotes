@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 600,
- "reste": 205,
+ "fait": 606,
+ "reste": 199,
  "done": [
   {
    "slug": "parisette",
@@ -1558,6 +1558,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "flouve",
+   "name": "Flouve odorante",
+   "date": "2026-12-28",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "fougere-chene",
    "name": "Fougère du chêne",
    "date": "2026-12-23",
@@ -1610,6 +1616,12 @@
    "name": "Frêne élevé",
    "date": "2026-12-21",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "fuchsia-rampant",
+   "name": "Fuchsia rampant",
+   "date": "2026-12-28",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "fusain",
@@ -2086,10 +2098,22 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "lavande-aspic",
+   "name": "Lavande aspic",
+   "date": "2026-12-28",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "lavande",
    "name": "Lavande vraie",
    "date": "2026-12-18",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "lentisque",
+   "name": "Lentisque (Pistachier lentisque)",
+   "date": "2026-12-28",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "lepechinie",
@@ -3148,6 +3172,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "savonnier",
+   "name": "Savonnier (Arbre à savon)",
+   "date": "2026-12-28",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "sceau-salomon",
    "name": "Sceau-de-Salomon odorant",
    "date": "2026-12-19",
@@ -3332,6 +3362,12 @@
    "name": "Thuya du Canada",
    "date": "2026-12-20",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "thym-balkans",
+   "name": "Thym des Balkans",
+   "date": "2026-12-28",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "thym-chevelu",
