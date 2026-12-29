@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 628,
- "reste": 177,
+ "fait": 629,
+ "reste": 176,
  "done": [
   {
    "slug": "parisette",
@@ -1633,6 +1633,12 @@
    "slug": "fraisier",
    "name": "Fraisier des bois",
    "date": "2026-12-23",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "fraisierd",
+   "name": "Fraisier des jardins",
+   "date": "2026-12-29",
    "model": "gemini-4-helium"
   },
   {
