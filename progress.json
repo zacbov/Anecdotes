@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 625,
- "reste": 180,
+ "fait": 628,
+ "reste": 177,
  "done": [
   {
    "slug": "parisette",
@@ -242,6 +242,12 @@
    "name": "Airelle rouge (Lingonberry)",
    "date": "2026-12-27",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "aizoace",
+   "name": "Aizoacée (genre indéterminé)",
+   "date": "2026-12-29",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "ajonc",
@@ -2380,6 +2386,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "melon",
+   "name": "Melon",
+   "date": "2026-12-29",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "menthe-buddleia",
    "name": "Menthe Buddleia",
    "date": "2026-12-27",
@@ -3331,6 +3343,12 @@
    "slug": "snduma",
    "name": "Séné du Maryland",
    "date": "2026-12-28",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "snecon",
+   "name": "Sénecon à grosses billes",
+   "date": "2026-12-29",
    "model": "gemini-3.8-flash"
   },
   {
