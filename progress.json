@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 624,
- "reste": 181,
+ "fait": 625,
+ "reste": 180,
  "done": [
   {
    "slug": "parisette",
@@ -2791,6 +2791,12 @@
    "slug": "petasite",
    "name": "Pétasite officinal",
    "date": "2026-12-27",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "peuplierb",
+   "name": "Peuplier baumier",
+   "date": "2026-12-29",
    "model": "gemini-4-helium"
   },
   {
