@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 629,
- "reste": 176,
+ "fait": 630,
+ "reste": 175,
  "done": [
   {
    "slug": "parisette",
@@ -1880,6 +1880,12 @@
    "name": "Harpagophytum",
    "date": "2026-12-17",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "haworthia",
+   "name": "Haworthia à fleurs blanches",
+   "date": "2026-12-30",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "hebelome",
