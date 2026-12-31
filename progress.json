@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 699,
- "reste": 106,
+ "fait": 700,
+ "reste": 105,
  "done": [
   {
    "slug": "parisette",
@@ -3038,6 +3038,12 @@
    "name": "Palmier de Floride",
    "date": "2026-12-21",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "palmier2",
+   "name": "Palmier à filaments / Washingtonia du désert",
+   "date": "2026-12-31",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "panais",
