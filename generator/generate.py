@@ -175,7 +175,7 @@ def validate(story):
 def write_xlsx(plant, story, path):
     wb = Workbook()
     ws = wb.active
-    ws.title = plant["name"][:31] or "Storyboard"
+    ws.title = re.sub(r"[/\\?*\[\]:]", " ", plant["name"]).strip()[:31] or "Storyboard"
     ws["A1"] = f"STORYBOARD EGO — {plant['name']} — {story.get('titre_video', '')}"
     ws["A1"].font = Font(bold=True, size=13)
     ws.merge_cells("A1:F1")
