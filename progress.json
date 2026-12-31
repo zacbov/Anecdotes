@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 660,
- "reste": 145,
+ "fait": 666,
+ "reste": 139,
  "done": [
   {
    "slug": "parisette",
@@ -548,6 +548,12 @@
    "name": "Aspérule odorante",
    "date": "2026-12-17",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "astrophytu",
+   "name": "Astrophytum (bonnet d'évêque)",
+   "date": "2026-12-31",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "aubepine",
@@ -1374,6 +1380,12 @@
   {
    "slug": "couronned",
    "name": "Couronne du Christ",
+   "date": "2026-12-31",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "crassulao",
+   "name": "Crassula orbiculaire",
    "date": "2026-12-31",
    "model": "gemini-4-helium"
   },
@@ -2228,6 +2240,12 @@
    "name": "Laccaire améthyste",
    "date": "2026-12-26",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "lachenalia",
+   "name": "Lachenalia de Stayner",
+   "date": "2026-12-31",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "lactaire-toison",
@@ -3586,6 +3604,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "stapelia",
+   "name": "Stapelia (fleur-étoile de mer)",
+   "date": "2026-12-31",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "stapeliah",
    "name": "Stapelia hardyi (fleur-étoile de mer)",
    "date": "2026-12-31",
@@ -3794,6 +3818,18 @@
    "name": "Tussilage",
    "date": "2026-12-20",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "tylecodo2",
+   "name": "Tylecodon singularis",
+   "date": "2026-12-31",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "tylecodon",
+   "name": "Tylecodon de Buchholz",
+   "date": "2026-12-31",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "tylophora",
