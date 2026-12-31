@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 683,
- "reste": 122,
+ "fait": 688,
+ "reste": 117,
  "done": [
   {
    "slug": "parisette",
@@ -464,6 +464,12 @@
    "name": "Anthémis des teinturiers",
    "date": "2026-12-14",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "apteniaco",
+   "name": "Aptenia cordifolia (ficoïde rampante)",
+   "date": "2026-12-31",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "arabette",
@@ -1414,6 +1420,18 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "crassula",
+   "name": "Crassula 'Pangolin'",
+   "date": "2026-12-31",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "crassula2",
+   "name": "Crassula pellucide marginée",
+   "date": "2026-12-31",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "crassulao",
    "name": "Crassula orbiculaire",
    "date": "2026-12-31",
@@ -1568,6 +1586,12 @@
    "name": "Douce-amère",
    "date": "2026-12-20",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "echeveria",
+   "name": "Echeveria 'Neon Breaker'",
+   "date": "2026-12-31",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "echinacee",
@@ -2899,6 +2923,12 @@
    "slug": "oranger",
    "name": "Oranger doux",
    "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "oreillede",
+   "name": "Oreille de lapin / Panda plant",
+   "date": "2026-12-31",
    "model": "gemini-3.8-flash"
   },
   {
