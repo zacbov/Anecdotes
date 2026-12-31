@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 648,
- "reste": 157,
+ "fait": 654,
+ "reste": 151,
  "done": [
   {
    "slug": "parisette",
@@ -260,6 +260,12 @@
    "name": "Ajowan (Trachyspermum ammi)",
    "date": "2026-12-28",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "albucaen",
+   "name": "Albuca en tire-bouchon",
+   "date": "2026-12-31",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "alchemille",
@@ -805,6 +811,12 @@
    "slug": "caille",
    "name": "Caille-lait jaune",
    "date": "2026-12-22",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "caillouxv",
+   "name": "Cailloux vivants",
+   "date": "2026-12-31",
    "model": "gemini-4-helium"
   },
   {
@@ -1460,6 +1472,12 @@
    "name": "Disanthe",
    "date": "2026-12-28",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "dorotheant",
+   "name": "Dorotheanthus (ficoïde)",
+   "date": "2026-12-31",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "douce",
@@ -2716,6 +2734,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "notocactus",
+   "name": "Notocactus/Parodia (espèce indéterminée)",
+   "date": "2026-12-31",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "noyer",
    "name": "Noyer commun",
    "date": "2026-12-23",
@@ -2864,6 +2888,12 @@
    "name": "Paxille enroulé",
    "date": "2026-12-25",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "pelargoniu",
+   "name": "Pelargonium (espèce indéterminée)",
+   "date": "2026-12-31",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "pelargonium",
@@ -3344,6 +3374,12 @@
    "name": "Salsifis cultivé",
    "date": "2026-12-24",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "sansevieri",
+   "name": "Sansevieria concinna",
+   "date": "2026-12-31",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "santoline",
