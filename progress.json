@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 688,
- "reste": 117,
+ "fait": 690,
+ "reste": 115,
  "done": [
   {
    "slug": "parisette",
@@ -1585,6 +1585,12 @@
    "slug": "douce",
    "name": "Douce-amère",
    "date": "2026-12-20",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "echeveri2",
+   "name": "Echeveria 'Vincent Catto'",
+   "date": "2026-12-31",
    "model": "gemini-3.8-flash"
   },
   {
@@ -3344,6 +3350,12 @@
    "name": "Prunier d'Afrique",
    "date": "2026-12-22",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "pseudobomb",
+   "name": "Pseudobombax / Faux pochote",
+   "date": "2026-12-31",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "psilocybe",
