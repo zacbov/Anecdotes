@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 636,
- "reste": 169,
+ "fait": 642,
+ "reste": 163,
  "done": [
   {
    "slug": "parisette",
@@ -350,6 +350,12 @@
    "name": "Amanite citrine blanche",
    "date": "2026-12-26",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "amaryllis",
+   "name": "Amaryllis / Belladonna lily",
+   "date": "2026-12-31",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "ambroisie",
@@ -1186,6 +1192,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "collierde",
+   "name": "Collier de rubis / Crassula perforée",
+   "date": "2026-12-31",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "collybie",
    "name": "Collybie beurrée",
    "date": "2026-12-26",
@@ -1328,6 +1340,12 @@
    "name": "Cotonnier herbacé",
    "date": "2026-12-17",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "crinumde",
+   "name": "Crinum de Moore",
+   "date": "2026-12-31",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "croton",
@@ -1534,6 +1552,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "eucalypt2",
+   "name": "Eucalyptus citronné",
+   "date": "2026-12-31",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "eucalyptus",
    "name": "Eucalyptus",
    "date": "2026-12-22",
@@ -1609,6 +1633,12 @@
    "slug": "figuier",
    "name": "Figuier",
    "date": "2026-12-17",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "fleurdes",
+   "name": "Fleur de sang à fleurs multiples",
+   "date": "2026-12-31",
    "model": "gemini-4-hydrogen"
   },
   {
@@ -1717,6 +1747,12 @@
    "slug": "garcinia",
    "name": "Garcinia",
    "date": "2026-12-17",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "gardnia",
+   "name": "Gardénia",
+   "date": "2026-12-31",
    "model": "gemini-4-hydrogen"
   },
   {
