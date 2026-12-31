@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 654,
- "reste": 151,
+ "fait": 660,
+ "reste": 145,
  "done": [
   {
    "slug": "parisette",
@@ -166,6 +166,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "adromischu",
+   "name": "Adromischus cristatus",
+   "date": "2026-12-31",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "agaric-bois",
    "name": "Agaric des bois",
    "date": "2026-12-26",
@@ -278,6 +284,12 @@
    "name": "Alocasia",
    "date": "2026-12-22",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "alospana",
+   "name": "Aloès panaché / Gonialoe variegata",
+   "date": "2026-12-31",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "amandier",
@@ -799,6 +811,12 @@
    "slug": "cacaoyer",
    "name": "Cacaoyer",
    "date": "2026-12-20",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "cactus",
+   "name": "Cactus (espèce indéterminée)",
+   "date": "2026-12-31",
    "model": "gemini-3.8-flash"
   },
   {
@@ -1352,6 +1370,12 @@
    "name": "Cotonnier herbacé",
    "date": "2026-12-17",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "couronned",
+   "name": "Couronne du Christ",
+   "date": "2026-12-31",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "crinumde",
@@ -3328,6 +3352,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "rosedepi",
+   "name": "Rose de pierre des Canaries",
+   "date": "2026-12-31",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "rosier",
    "name": "Rosier de Damas",
    "date": "2026-12-28",
@@ -3553,6 +3583,12 @@
    "slug": "sphaigne",
    "name": "Sphaigne des marais",
    "date": "2026-12-24",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "stapeliah",
+   "name": "Stapelia hardyi (fleur-étoile de mer)",
+   "date": "2026-12-31",
    "model": "gemini-3.8-flash"
   },
   {
