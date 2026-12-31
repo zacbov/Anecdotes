@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 672,
- "reste": 133,
+ "fait": 678,
+ "reste": 127,
  "done": [
   {
    "slug": "parisette",
@@ -266,6 +266,12 @@
    "name": "Ajowan (Trachyspermum ammi)",
    "date": "2026-12-28",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "albucadu",
+   "name": "Albuca du Namaqualand",
+   "date": "2026-12-31",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "albucaen",
@@ -826,6 +832,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "cactustt",
+   "name": "Cactus tête-de-clown / Hibotan",
+   "date": "2026-12-31",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "cafe",
    "name": "Café arabica",
    "date": "2026-12-16",
@@ -1264,6 +1276,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "conophyt2",
+   "name": "Conophytum de Wettstein",
+   "date": "2026-12-31",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "conophytum",
    "name": "Conophytum en cœur",
    "date": "2026-12-31",
@@ -1676,6 +1694,12 @@
    "name": "Euphorbe des vallons",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "euphorbia",
+   "name": "Euphorbia (espèce cactiforme)",
+   "date": "2026-12-31",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "fausse",
@@ -2108,6 +2132,12 @@
    "name": "Hêtre commun",
    "date": "2026-12-27",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "hmanthe",
+   "name": "Hémanthe à peu de feuilles",
+   "date": "2026-12-31",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "houblon",
@@ -3536,6 +3566,12 @@
    "name": "Sceau-de-Salomon multiflore",
    "date": "2026-12-19",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "schizobasi",
+   "name": "Schizobasis intricata",
+   "date": "2026-12-31",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "scolopendre",
