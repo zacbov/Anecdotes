@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 694,
- "reste": 111,
+ "fait": 696,
+ "reste": 109,
  "done": [
   {
    "slug": "parisette",
@@ -494,6 +494,12 @@
    "name": "Arbre à thé",
    "date": "2026-12-18",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "arbrebout",
+   "name": "Arbre bouteille du Queensland",
+   "date": "2026-12-31",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "armillaire",
@@ -1902,6 +1908,12 @@
   {
    "slug": "gardnia",
    "name": "Gardénia",
+   "date": "2026-12-31",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "gasteral",
+   "name": "× Gasteraloe (hybride Gasteria × Aloe)",
    "date": "2026-12-31",
    "model": "gemini-4-hydrogen"
   },
