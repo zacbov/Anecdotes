@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 682,
- "reste": 123,
+ "fait": 683,
+ "reste": 122,
  "done": [
   {
    "slug": "parisette",
@@ -1291,6 +1291,12 @@
    "slug": "consoude",
    "name": "Consoude",
    "date": "2026-12-20",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "copiapoah",
+   "name": "Copiapoa hypogaea",
+   "date": "2026-12-31",
    "model": "gemini-3.8-flash"
   },
   {
