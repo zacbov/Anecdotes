@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 691,
- "reste": 114,
+ "fait": 692,
+ "reste": 113,
  "done": [
   {
    "slug": "parisette",
@@ -2312,6 +2312,12 @@
    "name": "Jujubier",
    "date": "2026-12-21",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "kalancho2",
+   "name": "Kalanchoe à fleurs tubulaires",
+   "date": "2026-12-31",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "kalanchoe",
