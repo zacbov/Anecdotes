@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 666,
- "reste": 139,
+ "fait": 672,
+ "reste": 133,
  "done": [
   {
    "slug": "parisette",
@@ -1264,6 +1264,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "conophytum",
+   "name": "Conophytum en cœur",
+   "date": "2026-12-31",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "consoude",
    "name": "Consoude",
    "date": "2026-12-20",
@@ -1516,6 +1522,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "dorstenia",
+   "name": "Dorstenia de Zanzibar",
+   "date": "2026-12-31",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "douce",
    "name": "Douce-amère",
    "date": "2026-12-20",
@@ -1694,6 +1706,12 @@
    "name": "Figuier",
    "date": "2026-12-17",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "figuier2",
+   "name": "Figuier à long pétiole",
+   "date": "2026-12-31",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "fleurdes",
@@ -2102,6 +2120,12 @@
    "name": "Houx",
    "date": "2026-12-18",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "hybrideeu",
+   "name": "Hybride Euphorbia decaryi × milii",
+   "date": "2026-12-31",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "hydrangea",
@@ -2650,6 +2674,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "monanthes",
+   "name": "Monanthes à nombreuses feuilles",
+   "date": "2026-12-31",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "monarde",
    "name": "Monarde écarlate",
    "date": "2026-12-19",
@@ -2828,6 +2858,12 @@
    "name": "Origan",
    "date": "2026-12-19",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "ornithogal",
+   "name": "Ornithogalum de Saunders",
+   "date": "2026-12-31",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "orthosiphon",
