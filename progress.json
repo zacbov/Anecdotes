@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 696,
- "reste": 109,
+ "fait": 699,
+ "reste": 106,
  "done": [
   {
    "slug": "parisette",
@@ -688,6 +688,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "boisdela",
+   "name": "Bois de lait à feuilles de peuplier",
+   "date": "2026-12-31",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "bolet-amer",
    "name": "Bolet amer",
    "date": "2026-12-26",
@@ -1148,6 +1154,12 @@
    "name": "Chondrodendron",
    "date": "2026-12-16",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "choupalmi",
+   "name": "Chou-palmiste africain",
+   "date": "2026-12-31",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "chrysantheme",
@@ -3589,6 +3601,12 @@
    "slug": "salsifis",
    "name": "Salsifis cultivé",
    "date": "2026-12-24",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "sansevie2",
+   "name": "Sansevieria de Mafinga",
+   "date": "2026-12-31",
    "model": "gemini-4-helium"
   },
   {
