@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 692,
- "reste": 113,
+ "fait": 693,
+ "reste": 112,
  "done": [
   {
    "slug": "parisette",
@@ -3522,6 +3522,12 @@
   {
    "slug": "rosedepi",
    "name": "Rose de pierre des Canaries",
+   "date": "2026-12-31",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "rosedud",
+   "name": "Rose du désert (violette)",
    "date": "2026-12-31",
    "model": "gemini-4-helium"
   },
