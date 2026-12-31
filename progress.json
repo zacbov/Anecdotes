@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 678,
- "reste": 127,
+ "fait": 682,
+ "reste": 123,
  "done": [
   {
    "slug": "parisette",
@@ -1414,6 +1414,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "crassulap",
+   "name": "Crassula plegmatoides",
+   "date": "2026-12-31",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "crinumde",
    "name": "Crinum de Moore",
    "date": "2026-12-31",
@@ -1538,6 +1544,12 @@
    "name": "Dorotheanthus (ficoïde)",
    "date": "2026-12-31",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "dorsteni2",
+   "name": "Dorstenia d'Inde",
+   "date": "2026-12-31",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "dorstenia",
@@ -2206,6 +2218,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "impatiens",
+   "name": "Impatiens de Kerr",
+   "date": "2026-12-31",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "inocybe",
    "name": "Inocybe lilas",
    "date": "2026-12-26",
@@ -2456,6 +2474,12 @@
    "name": "Lobélie siphilitique",
    "date": "2026-12-27",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "lobiviade",
+   "name": "Lobivia de Famatina",
+   "date": "2026-12-31",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "lomatia",
