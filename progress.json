@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 693,
- "reste": 112,
+ "fait": 694,
+ "reste": 111,
  "done": [
   {
    "slug": "parisette",
@@ -3691,6 +3691,12 @@
    "slug": "sene",
    "name": "Séné",
    "date": "2026-12-20",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "senecio",
+   "name": "Senecio (espèce indéterminée)",
+   "date": "2026-12-31",
    "model": "gemini-3.8-flash"
   },
   {
