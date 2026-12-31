@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 642,
- "reste": 163,
+ "fait": 648,
+ "reste": 157,
  "done": [
   {
    "slug": "parisette",
@@ -1546,6 +1546,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "espceda",
+   "name": "Espèce d'Asphodelacées (indéterminée)",
+   "date": "2026-12-31",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "estragon",
    "name": "Estragon français",
    "date": "2026-12-28",
@@ -1752,6 +1758,18 @@
   {
    "slug": "gardnia",
    "name": "Gardénia",
+   "date": "2026-12-31",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "gasteria",
+   "name": "Gasteria à feuilles courtes",
+   "date": "2026-12-31",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "gasteriaa",
+   "name": "Gasteria acinacifolia",
    "date": "2026-12-31",
    "model": "gemini-4-hydrogen"
   },
@@ -2132,6 +2150,12 @@
    "name": "Jujubier",
    "date": "2026-12-21",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "kalanchoe",
+   "name": "Kalanchoe de Delagoa",
+   "date": "2026-12-31",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "kava",
@@ -2668,6 +2692,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "neochileni",
+   "name": "Neochilenia (cactus chilien)",
+   "date": "2026-12-31",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "nielle",
    "name": "Nielle des blés",
    "date": "2026-12-24",
@@ -2846,6 +2876,12 @@
    "name": "Pensée sauvage",
    "date": "2026-12-21",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "peperomia",
+   "name": "Peperomia congona",
+   "date": "2026-12-31",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "perce",
