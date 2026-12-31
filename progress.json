@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 701,
- "reste": 104,
+ "fait": 702,
+ "reste": 103,
  "done": [
   {
    "slug": "parisette",
@@ -1075,6 +1075,12 @@
    "slug": "cerisier",
    "name": "Cerisier d'amour",
    "date": "2026-12-20",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "chamaedore",
+   "name": "Chamaedorea rustique",
+   "date": "2026-12-31",
    "model": "gemini-4-helium"
   },
   {
