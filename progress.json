@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 690,
- "reste": 115,
+ "fait": 691,
+ "reste": 114,
  "done": [
   {
    "slug": "parisette",
@@ -2990,6 +2990,12 @@
    "name": "Osmonde royale",
    "date": "2026-12-22",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "othonnadu",
+   "name": "Othonna du Cap / Petits pois succulents",
+   "date": "2026-12-31",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "pachypodium",
