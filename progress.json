@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 630,
- "reste": 175,
+ "fait": 636,
+ "reste": 169,
  "done": [
   {
    "slug": "parisette",
@@ -367,6 +367,18 @@
    "slug": "ammi",
    "name": "Ammi élevé",
    "date": "2026-12-25",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "amorphop2",
+   "name": "Amorphophallus bulbifer",
+   "date": "2026-12-31",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "amorphopha",
+   "name": "Amorphophallus du Népal",
+   "date": "2026-12-31",
    "model": "gemini-4-helium"
   },
   {
@@ -994,6 +1006,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "chanedes",
+   "name": "Chaîne des cœurs / Collier de perles",
+   "date": "2026-12-31",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "chanterelle",
    "name": "Chanterelle en tube",
    "date": "2026-12-26",
@@ -1136,6 +1154,12 @@
    "name": "Clitocybe blanchi",
    "date": "2026-12-26",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "clivia",
+   "name": "Clivia",
+   "date": "2026-12-31",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "coca",
@@ -1646,6 +1670,12 @@
    "name": "Framboisier",
    "date": "2026-12-20",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "frangipani",
+   "name": "Frangipanier",
+   "date": "2026-12-31",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "frene",
@@ -2300,6 +2330,12 @@
    "name": "Lys (genre Lilium)",
    "date": "2026-12-21",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "lysaraign",
+   "name": "Lys-araignée du littoral",
+   "date": "2026-12-31",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "lysimachia",
