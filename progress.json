@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 702,
- "reste": 103,
+ "fait": 703,
+ "reste": 102,
  "done": [
   {
    "slug": "parisette",
@@ -1430,6 +1430,12 @@
    "name": "Cotonéaster de Franchet",
    "date": "2026-12-16",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "cotonnie2",
+   "name": "Cotonnier",
+   "date": "2026-12-31",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "cotonnier",
