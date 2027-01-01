@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 707,
- "reste": 98,
+ "fait": 708,
+ "reste": 97,
  "done": [
   {
    "slug": "parisette",
@@ -656,6 +656,12 @@
    "name": "Berce commune",
    "date": "2026-12-17",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "bgoniahi",
+   "name": "Bégonia hispide",
+   "date": "2027-01-01",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "bigaradier",
