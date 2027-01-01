@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 704,
- "reste": 101,
+ "fait": 706,
+ "reste": 99,
  "done": [
   {
    "slug": "parisette",
@@ -3142,6 +3142,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "peperomi2",
+   "name": "Peperomia à feuilles de magnolia",
+   "date": "2027-01-01",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "peperomia",
    "name": "Peperomia congona",
    "date": "2026-12-31",
@@ -3254,6 +3260,12 @@
    "name": "Pieris du Japon",
    "date": "2026-12-27",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "pileamoel",
+   "name": "Pilea moelleuse / Plante artillerie",
+   "date": "2027-01-01",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "piloselle",
