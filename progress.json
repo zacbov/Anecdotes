@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 751,
- "reste": 54,
+ "fait": 756,
+ "reste": 49,
  "done": [
   {
    "slug": "parisette",
@@ -634,6 +634,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "avocatier",
+   "name": "Avocatier",
+   "date": "2027-01-01",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "ayahuasca",
    "name": "Ayahuasca",
    "date": "2026-12-15",
@@ -656,6 +662,12 @@
    "name": "Baie de saule",
    "date": "2026-12-27",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "bananier",
+   "name": "Bananier",
+   "date": "2027-01-01",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "baobabafr",
@@ -1096,6 +1108,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "cdredul",
+   "name": "Cèdre du Liban",
+   "date": "2027-01-01",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "centauree-blanchatre",
    "name": "Centaurée blanchâtre",
    "date": "2026-12-28",
@@ -1237,6 +1255,12 @@
    "slug": "chiendent",
    "name": "Chiendent commun",
    "date": "2026-12-24",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "chnepdo",
+   "name": "Chêne pédonculé",
+   "date": "2027-01-01",
    "model": "gemini-4-helium"
   },
   {
@@ -2822,6 +2846,12 @@
    "name": "Mandragore",
    "date": "2026-12-18",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "manguier",
+   "name": "Manguier",
+   "date": "2027-01-01",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "margousier",
