@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 708,
- "reste": 97,
+ "fait": 709,
+ "reste": 96,
  "done": [
   {
    "slug": "parisette",
@@ -1826,6 +1826,12 @@
    "name": "Figuier à long pétiole",
    "date": "2026-12-31",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "figuiertr",
+   "name": "Figuier triangulaire panaché",
+   "date": "2027-01-01",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "fleurdes",
