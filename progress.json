@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 715,
- "reste": 90,
+ "fait": 721,
+ "reste": 84,
  "done": [
   {
    "slug": "parisette",
@@ -466,6 +466,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "anthurium",
+   "name": "Anthurium warocqueanum",
+   "date": "2027-01-01",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "apteniaco",
    "name": "Aptenia cordifolia (ficoïde rampante)",
    "date": "2026-12-31",
@@ -646,6 +652,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "beloperone",
+   "name": "Beloperone / Plante-crevette",
+   "date": "2027-01-01",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "berce",
    "name": "Berce du Caucase",
    "date": "2026-12-17",
@@ -800,6 +812,12 @@
    "name": "Brome stérile",
    "date": "2026-12-23",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "brugmans2",
+   "name": "Brugmansia arborea / Trompette des anges blanche",
+   "date": "2027-01-01",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "brugmansia",
@@ -1339,6 +1357,12 @@
    "slug": "consoude",
    "name": "Consoude",
    "date": "2026-12-20",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "copalmed",
+   "name": "Copalme d'Amérique / Liquidambar",
+   "date": "2027-01-01",
    "model": "gemini-3.8-flash"
   },
   {
@@ -2380,6 +2404,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "justiciaf",
+   "name": "Justicia fruticosa",
+   "date": "2027-01-01",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "kalancho2",
    "name": "Kalanchoe à fleurs tubulaires",
    "date": "2026-12-31",
@@ -3284,6 +3314,12 @@
    "name": "Pholiote cylindrique",
    "date": "2026-12-26",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "phyllodium",
+   "name": "Phyllodium élégant",
+   "date": "2027-01-01",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "pied-alouette",
