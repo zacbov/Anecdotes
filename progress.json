@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 780,
- "reste": 25,
+ "fait": 782,
+ "reste": 23,
  "done": [
   {
    "slug": "parisette",
@@ -566,6 +566,12 @@
    "name": "Arnica des montagnes",
    "date": "2026-12-25",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "arquier",
+   "name": "Aréquier (bétel)",
+   "date": "2027-01-01",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "artichaut",
@@ -1790,6 +1796,12 @@
    "name": "Échinacée pourpre",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "edelweiss",
+   "name": "Edelweiss",
+   "date": "2027-01-01",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "edgeworthia",
