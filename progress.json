@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 778,
- "reste": 27,
+ "fait": 779,
+ "reste": 26,
  "done": [
   {
    "slug": "parisette",
@@ -2594,6 +2594,12 @@
    "name": "Khat",
    "date": "2026-12-21",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "kiwi",
+   "name": "Kiwi",
+   "date": "2027-01-01",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "kolatier",
