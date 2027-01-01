@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 706,
- "reste": 99,
+ "fait": 707,
+ "reste": 98,
  "done": [
   {
    "slug": "parisette",
@@ -638,6 +638,12 @@
    "name": "Baumier du Pérou",
    "date": "2026-12-19",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "baumierde",
+   "name": "Baumier de Galaad / Baume de Judée",
+   "date": "2027-01-01",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "berce",
