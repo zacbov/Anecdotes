@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 721,
- "reste": 84,
+ "fait": 727,
+ "reste": 78,
  "done": [
   {
    "slug": "parisette",
@@ -716,6 +716,12 @@
    "name": "Bois amer",
    "date": "2026-12-28",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "boisdeco",
+   "name": "Bois de condori / Graines-réglisse rouge",
+   "date": "2027-01-01",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "boisdela",
@@ -1759,6 +1765,12 @@
    "slug": "estragon",
    "name": "Estragon français",
    "date": "2026-12-28",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "etlingera",
+   "name": "Etlingera elatior / Rose de porcelaine",
+   "date": "2027-01-01",
    "model": "gemini-4-hydrogen"
   },
   {
@@ -2854,6 +2866,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "mimosaqua",
+   "name": "Mimosa quadrivalvis",
+   "date": "2027-01-01",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "mimule",
    "name": "Mimule tacheté",
    "date": "2026-12-16",
@@ -3112,6 +3130,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "ouratea",
+   "name": "Ouratea (espèce indéterminée)",
+   "date": "2027-01-01",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "pachypodium",
    "name": "Pachypodium",
    "date": "2026-12-19",
@@ -3266,6 +3290,12 @@
    "name": "Pétasite officinal",
    "date": "2026-12-27",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "petitesai",
+   "name": "Petites ailes du Brésil (Calliandra ou apparenté)",
+   "date": "2027-01-01",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "peuplierb",
@@ -4088,6 +4118,12 @@
    "name": "Tilleul à grandes feuilles",
    "date": "2026-12-20",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "tipuana",
+   "name": "Tipuana / Bois de rose d'Argentine",
+   "date": "2027-01-01",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "tolmie",
