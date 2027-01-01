@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 782,
- "reste": 23,
+ "fait": 784,
+ "reste": 21,
  "done": [
   {
    "slug": "parisette",
@@ -667,6 +667,12 @@
    "slug": "baie",
    "name": "Baie de saule",
    "date": "2026-12-27",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "bambouga",
+   "name": "Bambou géant",
+   "date": "2027-01-01",
    "model": "gemini-4-hydrogen"
   },
   {
@@ -3966,6 +3972,12 @@
   {
    "slug": "rossolis",
    "name": "Rossolis à feuilles rondes",
+   "date": "2027-01-01",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "rotin",
+   "name": "Rotin",
    "date": "2027-01-01",
    "model": "gemini-4-helium"
   },
