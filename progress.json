@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 786,
- "reste": 19,
+ "fait": 788,
+ "reste": 17,
  "done": [
   {
    "slug": "parisette",
@@ -544,6 +544,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "arbrepa",
+   "name": "Arbre à pain",
+   "date": "2027-01-01",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "armillaire",
    "name": "Armillaire couleur de miel",
    "date": "2026-12-26",
@@ -1064,6 +1070,12 @@
    "name": "Canne-de-jonc",
    "date": "2026-12-28",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "cannelie2",
+   "name": "Cannelier de Ceylan",
+   "date": "2027-01-01",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "cannelier",
