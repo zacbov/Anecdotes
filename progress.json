@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 709,
- "reste": 96,
+ "fait": 715,
+ "reste": 90,
  "done": [
   {
    "slug": "parisette",
@@ -655,6 +655,12 @@
    "slug": "berce2",
    "name": "Berce commune",
    "date": "2026-12-17",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "bgoniabi",
+   "name": "Bégonia bipennatifide",
+   "date": "2027-01-01",
    "model": "gemini-3.8-flash"
   },
   {
@@ -2308,6 +2314,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "impatien2",
+   "name": "Impatiens insignis",
+   "date": "2027-01-01",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "impatiens",
    "name": "Impatiens de Kerr",
    "date": "2026-12-31",
@@ -2860,6 +2872,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "morelle2",
+   "name": "Morelle à épines de feu",
+   "date": "2027-01-01",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "morille",
    "name": "Morille conique",
    "date": "2026-12-25",
@@ -2942,6 +2960,12 @@
    "name": "Nielle des blés",
    "date": "2026-12-24",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "nmatanthe",
+   "name": "Nématanthe / Plante-poisson-rouge",
+   "date": "2027-01-01",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "noix",
@@ -3238,6 +3262,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "philodendr",
+   "name": "Philodendron tortum",
+   "date": "2027-01-01",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "philodendron",
    "name": "Philodendron",
    "date": "2026-12-22",
@@ -3476,6 +3506,12 @@
    "name": "Radis noir",
    "date": "2026-12-19",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "rafflesia",
+   "name": "Rafflesia (ou plante-fantôme apparentée)",
+   "date": "2027-01-01",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "raifort",
