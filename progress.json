@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 745,
- "reste": 60,
+ "fait": 751,
+ "reste": 54,
  "done": [
   {
    "slug": "parisette",
@@ -2170,6 +2170,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "giroflier",
+   "name": "Giroflier",
+   "date": "2027-01-01",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "girolle",
    "name": "Girolle",
    "date": "2026-12-25",
@@ -2203,6 +2209,12 @@
    "slug": "gratiole",
    "name": "Gratiole officinale",
    "date": "2026-12-21",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "grenadier",
+   "name": "Grenadier",
+   "date": "2027-01-01",
    "model": "gemini-4-helium"
   },
   {
@@ -2356,6 +2368,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "hva",
+   "name": "Hévéa",
+   "date": "2027-01-01",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "hybrideeu",
    "name": "Hybride Euphorbia decaryi × milii",
    "date": "2026-12-31",
@@ -2420,6 +2438,12 @@
    "name": "Impatiens de Kerr",
    "date": "2026-12-31",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "indigotier",
+   "name": "Indigotier",
+   "date": "2027-01-01",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "inocybe",
@@ -2504,6 +2528,12 @@
    "name": "Khat",
    "date": "2026-12-21",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "kolatier",
+   "name": "Kolatier",
+   "date": "2027-01-01",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "kratom",
@@ -4310,6 +4340,12 @@
    "name": "Valériane",
    "date": "2026-12-20",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "vanillier",
+   "name": "Vanillier",
+   "date": "2027-01-01",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "veratre-noir",
