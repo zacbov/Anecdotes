@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 756,
- "reste": 49,
+ "fait": 759,
+ "reste": 46,
  "done": [
   {
    "slug": "parisette",
@@ -1372,6 +1372,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "cocotier",
+   "name": "Cocotier",
+   "date": "2027-01-01",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "cognassier",
    "name": "Cognassier du Japon",
    "date": "2026-12-27",
@@ -2540,6 +2546,12 @@
    "name": "Kalanchoe de Delagoa",
    "date": "2026-12-31",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "kapokier",
+   "name": "Kapokier",
+   "date": "2027-01-01",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "kava",
@@ -3788,6 +3800,12 @@
    "name": "Ricin",
    "date": "2026-12-20",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "riz",
+   "name": "Riz",
+   "date": "2027-01-01",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "robinier",
