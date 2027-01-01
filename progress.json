@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 733,
- "reste": 72,
+ "fait": 739,
+ "reste": 66,
  "done": [
   {
    "slug": "parisette",
@@ -112,9 +112,21 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "abromaaug",
+   "name": "Abroma augusta / Chanvre du diable",
+   "date": "2027-01-01",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "absinthe",
    "name": "Absinthe",
    "date": "2026-12-25",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "acalypha",
+   "name": "Acalypha 'Hamilton' / Queue de renard",
+   "date": "2027-01-01",
    "model": "gemini-3.8-flash"
   },
   {
@@ -472,6 +484,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "anthuriu2",
+   "name": "Anthurium",
+   "date": "2027-01-01",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "anthurium",
    "name": "Anthurium warocqueanum",
    "date": "2027-01-01",
@@ -494,6 +512,12 @@
    "name": "Arachide",
    "date": "2026-12-14",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "aralial",
+   "name": "Aralia élégante / Faux-aralia",
+   "date": "2027-01-01",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "arbousier",
@@ -3232,6 +3256,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "patchouli",
+   "name": "Patchouli",
+   "date": "2027-01-01",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "pavot",
    "name": "Pavot de Californie",
    "date": "2026-12-16",
@@ -4189,6 +4219,12 @@
    "slug": "troene",
    "name": "Troène commun",
    "date": "2026-12-18",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "trompett2",
+   "name": "Trompette des anges rouge",
+   "date": "2027-01-01",
    "model": "gemini-3.8-flash"
   },
   {
