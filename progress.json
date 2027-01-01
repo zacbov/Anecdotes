@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 739,
- "reste": 66,
+ "fait": 745,
+ "reste": 60,
  "done": [
   {
    "slug": "parisette",
@@ -121,6 +121,12 @@
    "slug": "absinthe",
    "name": "Absinthe",
    "date": "2026-12-25",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "acajoug",
+   "name": "Acajou à grandes feuilles",
+   "date": "2027-01-01",
    "model": "gemini-3.8-flash"
   },
   {
@@ -650,6 +656,12 @@
    "name": "Baie de saule",
    "date": "2026-12-27",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "baobabafr",
+   "name": "Baobab africain",
+   "date": "2027-01-01",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "baptisie",
@@ -1700,6 +1712,12 @@
    "name": "Douce-amère",
    "date": "2026-12-20",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "dragonnier",
+   "name": "Dragonnier de Socotra",
+   "date": "2027-01-01",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "echeveri2",
@@ -3376,6 +3394,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "philoden2",
+   "name": "Philodendron de Campos",
+   "date": "2027-01-01",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "philodendr",
    "name": "Philodendron tortum",
    "date": "2027-01-01",
@@ -4024,6 +4048,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "squoiag",
+   "name": "Séquoia géant",
+   "date": "2027-01-01",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "stapelia",
    "name": "Stapelia (fleur-étoile de mer)",
    "date": "2026-12-31",
@@ -4376,6 +4406,12 @@
    "name": "Vipérine de Russie",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "welwitschi",
+   "name": "Welwitschia",
+   "date": "2027-01-01",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "yohimbe",
