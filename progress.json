@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 763,
- "reste": 42,
+ "fait": 769,
+ "reste": 36,
  "done": [
   {
    "slug": "parisette",
@@ -769,6 +769,12 @@
    "slug": "boisamer",
    "name": "Bois amer",
    "date": "2026-12-28",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "boisdaga",
+   "name": "Bois d'agar (Oud)",
+   "date": "2027-01-01",
    "model": "gemini-4-helium"
   },
   {
@@ -1712,6 +1718,12 @@
    "name": "Digitale laineuse",
    "date": "2026-12-16",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "dioneatt",
+   "name": "Dionée attrape-mouche",
+   "date": "2027-01-01",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "disanthe",
@@ -3190,6 +3202,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "npenths",
+   "name": "Népenthès",
+   "date": "2027-01-01",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "oignon",
    "name": "Oignon",
    "date": "2026-12-24",
@@ -3206,6 +3224,12 @@
    "name": "Onagre bisannuelle",
    "date": "2026-12-19",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "ophrysabe",
+   "name": "Ophrys abeille",
+   "date": "2027-01-01",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "oranger",
@@ -3946,6 +3970,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "santalbla",
+   "name": "Santal blanc",
+   "date": "2027-01-01",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "santoline",
    "name": "Santoline petit-cyprès",
    "date": "2026-12-20",
@@ -4518,6 +4548,12 @@
   {
    "slug": "welwitschi",
    "name": "Welwitschia",
+   "date": "2027-01-01",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "ylangylan",
+   "name": "Ylang-ylang",
    "date": "2027-01-01",
    "model": "gemini-4-helium"
   },
