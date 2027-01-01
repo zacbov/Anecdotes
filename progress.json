@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 790,
- "reste": 15,
+ "fait": 791,
+ "reste": 14,
  "done": [
   {
    "slug": "parisette",
@@ -434,6 +434,12 @@
    "name": "Amorphophallus du Népal",
    "date": "2026-12-31",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "ananas",
+   "name": "Ananas",
+   "date": "2027-01-01",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "ancolie",
