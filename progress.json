@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 775,
- "reste": 30,
+ "fait": 778,
+ "reste": 27,
  "done": [
   {
    "slug": "parisette",
@@ -1768,6 +1768,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "durian",
+   "name": "Durian",
+   "date": "2027-01-01",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "echeveri2",
    "name": "Echeveria 'Vincent Catto'",
    "date": "2026-12-31",
@@ -2762,6 +2768,12 @@
    "name": "Liseron des champs",
    "date": "2026-12-24",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "litchi",
+   "name": "Litchi",
+   "date": "2027-01-01",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "liveche",
@@ -4580,6 +4592,12 @@
    "name": "Vipérine de Russie",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "wasabi",
+   "name": "Wasabi",
+   "date": "2027-01-01",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "welwitschi",
