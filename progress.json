@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 774,
- "reste": 31,
+ "fait": 775,
+ "reste": 30,
  "done": [
   {
    "slug": "parisette",
@@ -2576,6 +2576,12 @@
    "name": "Kava",
    "date": "2026-12-19",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "kelpgant",
+   "name": "Kelp géant",
+   "date": "2027-01-01",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "khat",
