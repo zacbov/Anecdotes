@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 773,
- "reste": 32,
+ "fait": 774,
+ "reste": 31,
  "done": [
   {
    "slug": "parisette",
@@ -1621,6 +1621,12 @@
    "slug": "curcuma",
    "name": "Curcuma",
    "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "cycasduj",
+   "name": "Cycas du Japon",
+   "date": "2027-01-01",
    "model": "gemini-3.8-flash"
   },
   {
