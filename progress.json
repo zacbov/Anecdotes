@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 759,
- "reste": 46,
+ "fait": 763,
+ "reste": 42,
  "done": [
   {
    "slug": "parisette",
@@ -2764,6 +2764,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "lotussacr",
+   "name": "Lotus sacré",
+   "date": "2027-01-01",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "luculia",
    "name": "Luculia",
    "date": "2026-12-23",
@@ -3150,6 +3156,12 @@
   {
    "slug": "nmatanthe",
    "name": "Nématanthe / Plante-poisson-rouge",
+   "date": "2027-01-01",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "nnupharg",
+   "name": "Nénuphar géant d'Amazonie",
    "date": "2027-01-01",
    "model": "gemini-4-hydrogen"
   },
@@ -3892,6 +3904,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "sabotdev",
+   "name": "Sabot de Vénus",
+   "date": "2027-01-01",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "safran",
    "name": "Safran",
    "date": "2026-12-16",
@@ -4123,6 +4141,12 @@
    "slug": "sphaigne",
    "name": "Sphaigne des marais",
    "date": "2026-12-24",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "squoiac",
+   "name": "Séquoia côtier",
+   "date": "2027-01-01",
    "model": "gemini-3.8-flash"
   },
   {
