@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 727,
- "reste": 78,
+ "fait": 733,
+ "reste": 72,
  "done": [
   {
    "slug": "parisette",
@@ -284,6 +284,12 @@
    "name": "Alchémille commune",
    "date": "2026-12-24",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "allamanda",
+   "name": "Allamanda / Trompette d'or",
+   "date": "2027-01-01",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "alocasia",
@@ -1216,6 +1222,12 @@
    "model": "gemini-4-hydrogen"
   },
   {
+   "slug": "chtaignie",
+   "name": "Châtaignier de Guyane / Pachira / Arbre à monnaie",
+   "date": "2027-01-01",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "ciboule-chine",
    "name": "Ciboule de Chine",
    "date": "2026-12-27",
@@ -2140,6 +2152,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "goyavier",
+   "name": "Goyavier",
+   "date": "2027-01-01",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "gratiole",
    "name": "Gratiole officinale",
    "date": "2026-12-21",
@@ -2863,6 +2881,12 @@
    "slug": "millepertuis",
    "name": "Millepertuis androsème",
    "date": "2026-12-17",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "mimosapiq",
+   "name": "Mimosa piquant / Sensitive géante",
+   "date": "2027-01-01",
    "model": "gemini-3.8-flash"
   },
   {
@@ -3922,6 +3946,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "solandrag",
+   "name": "Solandra géant / Coupe d'or",
+   "date": "2027-01-01",
+   "model": "gemini-3.8-flash"
+  },
+  {
    "slug": "sophora",
    "name": "Sophora du Japon",
    "date": "2026-12-20",
@@ -4022,6 +4052,12 @@
    "name": "Tabac",
    "date": "2026-12-19",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "tabacarbu",
+   "name": "Tabac arbustif / Arbre à tabac",
+   "date": "2027-01-01",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "tamier",
