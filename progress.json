@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 703,
- "reste": 102,
+ "fait": 704,
+ "reste": 101,
  "done": [
   {
    "slug": "parisette",
@@ -3644,6 +3644,12 @@
    "name": "Santoline petit-cyprès",
    "date": "2026-12-20",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "sapium",
+   "name": "Sapium (arbre à suif)",
+   "date": "2027-01-01",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "saponaire",
