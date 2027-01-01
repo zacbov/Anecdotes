@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 769,
- "reste": 36,
+ "fait": 773,
+ "reste": 32,
  "done": [
   {
    "slug": "parisette",
@@ -3112,6 +3112,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "mtasquoi",
+   "name": "Métaséquoia",
+   "date": "2027-01-01",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "murier",
    "name": "Mûrier noir",
    "date": "2026-12-19",
@@ -3580,6 +3586,12 @@
    "model": "gemini-3.8-flash"
   },
   {
+   "slug": "pindewol",
+   "name": "Pin de Wollemi",
+   "date": "2027-01-01",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "pissenlit",
    "name": "Pissenlit officinal",
    "date": "2026-12-23",
@@ -3907,6 +3919,12 @@
    "slug": "rosier",
    "name": "Rosier de Damas",
    "date": "2026-12-28",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "rossolis",
+   "name": "Rossolis à feuilles rondes",
+   "date": "2027-01-01",
    "model": "gemini-4-helium"
   },
   {
@@ -4435,6 +4453,12 @@
    "slug": "tylophora",
    "name": "Tylophora",
    "date": "2026-12-20",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "utriculair",
+   "name": "Utriculaire commune",
+   "date": "2027-01-01",
    "model": "gemini-3.8-flash"
   },
   {
