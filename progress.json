@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 788,
- "reste": 17,
+ "fait": 789,
+ "reste": 16,
  "done": [
   {
    "slug": "parisette",
@@ -3422,6 +3422,12 @@
    "name": "Panicaut maritime",
    "date": "2026-12-16",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "papyrus",
+   "name": "Papyrus",
+   "date": "2027-01-01",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "paquerette",
