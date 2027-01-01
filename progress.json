@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 779,
- "reste": 26,
+ "fait": 780,
+ "reste": 25,
  "done": [
   {
    "slug": "parisette",
@@ -3985,6 +3985,12 @@
    "slug": "safran",
    "name": "Safran",
    "date": "2026-12-16",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "saguaro",
+   "name": "Saguaro",
+   "date": "2027-01-01",
    "model": "gemini-3.8-flash"
   },
   {
