@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 796,
- "reste": 9,
+ "fait": 797,
+ "reste": 8,
  "done": [
   {
    "slug": "parisette",
@@ -764,6 +764,12 @@
    "name": "Berce commune",
    "date": "2026-12-17",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "bergamotie",
+   "name": "Bergamotier",
+   "date": "2027-01-02",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "bgoniabi",
