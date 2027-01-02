@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 794,
- "reste": 11,
+ "fait": 795,
+ "reste": 10,
  "done": [
   {
    "slug": "parisette",
@@ -3691,6 +3691,12 @@
    "slug": "pin",
    "name": "Pin sylvestre",
    "date": "2026-12-19",
+   "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "pindebri",
+   "name": "Pin de Bristlecone",
+   "date": "2027-01-02",
    "model": "gemini-3.8-flash"
   },
   {
