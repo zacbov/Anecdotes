@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 791,
- "reste": 14,
+ "fait": 793,
+ "reste": 12,
  "done": [
   {
    "slug": "parisette",
@@ -602,6 +602,12 @@
    "name": "Arum tacheté",
    "date": "2026-12-25",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "arumtitan",
+   "name": "Arum titan",
+   "date": "2027-01-02",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "asaret",
@@ -3667,6 +3673,12 @@
    "slug": "piloselle",
    "name": "Piloselle",
    "date": "2026-12-21",
+   "model": "gemini-4-helium"
+  },
+  {
+   "slug": "pimentde",
+   "name": "Piment de Cayenne",
+   "date": "2027-01-02",
    "model": "gemini-4-helium"
   },
   {
