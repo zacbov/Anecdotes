@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 793,
- "reste": 12,
+ "fait": 794,
+ "reste": 11,
  "done": [
   {
    "slug": "parisette",
@@ -554,6 +554,12 @@
    "name": "Arbre à pain",
    "date": "2027-01-01",
    "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "arbresa",
+   "name": "Arbre à saucisses",
+   "date": "2027-01-02",
+   "model": "gemini-4-helium"
   },
   {
    "slug": "armillaire",
