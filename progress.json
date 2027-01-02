@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 797,
- "reste": 8,
+ "fait": 803,
+ "reste": 2,
  "done": [
   {
    "slug": "parisette",
@@ -548,6 +548,12 @@
    "name": "Arbre bouteille du Queensland",
    "date": "2026-12-31",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "arbredej",
+   "name": "Arbre de Josué",
+   "date": "2027-01-02",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "arbrepa",
@@ -1168,6 +1174,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "cdratier",
+   "name": "Cédratier",
+   "date": "2027-01-02",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "cdredul",
    "name": "Cèdre du Liban",
    "date": "2027-01-01",
@@ -1316,6 +1328,12 @@
    "name": "Chiendent commun",
    "date": "2026-12-24",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "chnelig",
+   "name": "Chêne-liège",
+   "date": "2027-01-02",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "chnepdo",
@@ -3214,6 +3232,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "mrierbla",
+   "name": "Mûrier blanc",
+   "date": "2027-01-02",
+   "model": "gemini-4-hydrogen"
+  },
+  {
    "slug": "mtasquoi",
    "name": "Métaséquoia",
    "date": "2027-01-01",
@@ -4264,6 +4288,12 @@
    "model": "gemini-4-helium"
   },
   {
+   "slug": "silphiumd",
+   "name": "Silphium de Cyrène",
+   "date": "2027-01-02",
+   "model": "gemini-4-helium"
+  },
+  {
    "slug": "snduma",
    "name": "Séné du Maryland",
    "date": "2026-12-28",
@@ -4358,6 +4388,12 @@
    "name": "Strophaire vert-de-gris",
    "date": "2026-12-26",
    "model": "gemini-3.8-flash"
+  },
+  {
+   "slug": "strophantu",
+   "name": "Strophantus",
+   "date": "2027-01-02",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "sumac",
