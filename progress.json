@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 795,
- "reste": 10,
+ "fait": 796,
+ "reste": 9,
  "done": [
   {
    "slug": "parisette",
@@ -2072,6 +2072,12 @@
    "name": "Fougère aigle",
    "date": "2026-12-19",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "fougrear",
+   "name": "Fougère arborescente",
+   "date": "2027-01-02",
+   "model": "gemini-3.8-flash"
   },
   {
    "slug": "fragon",
