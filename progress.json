@@ -1,7 +1,7 @@
 {
  "total": 805,
- "fait": 803,
- "reste": 2,
+ "fait": 805,
+ "reste": 0,
  "done": [
   {
    "slug": "parisette",
@@ -552,6 +552,12 @@
   {
    "slug": "arbredej",
    "name": "Arbre de Josué",
+   "date": "2027-01-02",
+   "model": "gemini-4-hydrogen"
+  },
+  {
+   "slug": "arbrela",
+   "name": "Arbre à laque",
    "date": "2027-01-02",
    "model": "gemini-4-hydrogen"
   },
@@ -2390,6 +2396,12 @@
    "name": "Gunnera du Chili",
    "date": "2026-12-28",
    "model": "gemini-4-helium"
+  },
+  {
+   "slug": "guttaperc",
+   "name": "Gutta-percha",
+   "date": "2027-01-02",
+   "model": "gemini-4-hydrogen"
   },
   {
    "slug": "gyromitre",
